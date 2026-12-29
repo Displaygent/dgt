@@ -1,0 +1,2849 @@
+{
+ "version": "dgt/0.8-candidate",
+ "revision": "facets-r1",
+ "revisions": [
+  "facets-r1"
+ ],
+ "status": "candidate-not-official",
+ "markPrefix": "8c:",
+ "baseRegistry": {
+  "version": "dgt/0.7-candidate",
+  "revision": "domain-first-draft2",
+  "path": "../0.7-draft2/registry.json",
+  "sha256": "5f592ce63a5ccd44e8bab4f558d54e5587232fa1a5f98a70f05bb7e021166ac0",
+  "plainCodeCount": 55
+ },
+ "limits": {
+  "maxCodeLength": 96,
+  "maxFacets": 6
+ },
+ "states": {
+  "value": "asserted",
+  "?": "required key only: unknown or not expressible in this vocabulary",
+  "~": "not applicable (only if naAllowed)",
+  "omitted": "optional key only: unstated = unknown; never false",
+  "n": "asserted no (bool keys only)"
+ },
+ "completeness": {
+  "!": "the listed values are all that apply",
+  "+": "these apply; there may be others"
+ },
+ "evidenceStatusNote": "tested-candidate: covered by synthetic fixtures only, not by real-world data. HOLD: not decodable; any facet on the subtype is rejected.",
+ "newSubtypes": [
+  {
+   "dd": "gx",
+   "ssss": "dgam",
+   "form": "d",
+   "label": "digital game (non-puzzle or genre unstated)",
+   "ko": "디지털 게임(퍼즐 외·장르 미확인)",
+   "engagements": [
+    "li",
+    "su",
+    "di"
+   ],
+   "definition": "Digital game work whose asserted genres do not include puzzle. Puzzle games keep dpuz.",
+   "requiresVersionMark": true
+  },
+  {
+   "dd": "cx",
+   "ssss": "dvid",
+   "form": "d",
+   "label": "film or drama work",
+   "ko": "영화·드라마 작품",
+   "engagements": [
+    "li",
+    "su",
+    "rn",
+    "di",
+    "uk"
+   ],
+   "definition": "Recorded film or series offered as content, not a scheduled screening (eflm).",
+   "requiresVersionMark": true
+  },
+  {
+   "dd": "cx",
+   "ssss": "eprf",
+   "form": "e",
+   "label": "staged performance",
+   "ko": "무대 공연",
+   "engagements": [
+    "tk",
+    "di"
+   ],
+   "definition": "Live staged performance that is not primarily a music concert (econ).",
+   "requiresVersionMark": true
+  },
+  {
+   "dd": "px",
+   "ssss": "dwtn",
+   "form": "d",
+   "label": "webtoon",
+   "ko": "웹툰",
+   "engagements": [
+    "li",
+    "su",
+    "rn",
+    "di",
+    "uk"
+   ],
+   "definition": "Serialized digital comic.",
+   "requiresVersionMark": true
+  },
+  {
+   "dd": "px",
+   "ssss": "dwnv",
+   "form": "d",
+   "label": "web novel",
+   "ko": "웹소설",
+   "engagements": [
+    "li",
+    "su",
+    "rn",
+    "di",
+    "uk"
+   ],
+   "definition": "Serialized digital prose fiction; a completed ebook edition is dbok.",
+   "requiresVersionMark": true
+  },
+  {
+   "dd": "ax",
+   "ssss": "pclo",
+   "form": "p",
+   "label": "clothing garment",
+   "ko": "의류",
+   "engagements": [
+    "sa",
+    "rn",
+    "di",
+    "uk"
+   ],
+   "definition": "Garment as tangible goods; footwear is psho.",
+   "requiresVersionMark": true
+  },
+  {
+   "dd": "ed",
+   "ssss": "sskl",
+   "form": "s",
+   "label": "instructor-led skill or subject course",
+   "ko": "강사 진행 기술·교과 강좌",
+   "engagements": [
+    "en",
+    "di"
+   ],
+   "definition": "Instructor-led course whose subject is not a language (slng).",
+   "requiresVersionMark": true
+  },
+  {
+   "dd": "bx",
+   "ssss": "sprs",
+   "form": "s",
+   "label": "personal care service",
+   "ko": "미용·개인관리 서비스",
+   "engagements": [
+    "sv",
+    "ap",
+    "rs",
+    "di"
+   ],
+   "definition": "Non-medical personal care performed on a customer.",
+   "requiresVersionMark": true
+  }
+ ],
+ "constraints": [
+  {
+   "id": "C1",
+   "rule": "marked code must add information: a plain-code subtype needs at least one facet with a value or ~; gx dpuz with only g=puz+ (or only ? otherwise) is rejected"
+  },
+  {
+   "id": "C2",
+   "rule": "gx dpuz: g must be a list containing puz (never ?, ~)"
+  },
+  {
+   "id": "C3",
+   "rule": "gx dgam: g must not contain puz"
+  },
+  {
+   "id": "C4",
+   "rule": "px pbok/dbok: if f is essay, nonf, poem or refr then g is omitted or ~"
+  },
+  {
+   "id": "C5",
+   "rule": "px book: g=~ only when f is asserted as essay, nonf, poem or refr (not with novel, comic or f=?)"
+  },
+  {
+   "id": "C6",
+   "rule": "cx dvid/eflm: g=~ only when st includes doc"
+  },
+  {
+   "id": "C7",
+   "rule": "ex pssd: every if value must be allowed for md: ssd -> nvme,sata,usb; hdd -> sata,usb; card -> sd; udrv -> usb. if md=? no restriction"
+  }
+ ],
+ "facetSets": [
+  {
+   "id": "game",
+   "appliesTo": [
+    {
+     "dd": "gx",
+     "ssss": "dpuz"
+    },
+    {
+     "dd": "gx",
+     "ssss": "dgam"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "g",
+     "ko": "장르",
+     "en": "genre",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 8,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "act",
+       "ko": "액션",
+       "en": "action"
+      },
+      {
+       "code": "adv",
+       "ko": "어드벤처",
+       "en": "adventure"
+      },
+      {
+       "code": "puz",
+       "ko": "퍼즐",
+       "en": "puzzle"
+      },
+      {
+       "code": "rhy",
+       "ko": "리듬",
+       "en": "rhythm"
+      },
+      {
+       "code": "rpg",
+       "ko": "롤플레잉",
+       "en": "role-playing"
+      },
+      {
+       "code": "sim",
+       "ko": "시뮬레이션",
+       "en": "simulation"
+      },
+      {
+       "code": "spo",
+       "ko": "스포츠·레이싱",
+       "en": "sports and racing"
+      },
+      {
+       "code": "str",
+       "ko": "전략",
+       "en": "strategy"
+      }
+     ]
+    },
+    {
+     "key": "k",
+     "ko": "콘텐츠 종류",
+     "en": "content kind",
+     "type": "enum",
+     "required": true,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "base",
+       "ko": "본편",
+       "en": "base game"
+      },
+      {
+       "code": "demo",
+       "ko": "체험판",
+       "en": "demo"
+      },
+      {
+       "code": "dlc",
+       "ko": "추가 콘텐츠",
+       "en": "downloadable add-on"
+      }
+     ]
+    },
+    {
+     "key": "pm",
+     "ko": "플레이 방식",
+     "en": "play mode",
+     "type": "enum",
+     "required": false,
+     "multi": true,
+     "maxValues": 3,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "coop",
+       "ko": "협동",
+       "en": "cooperative"
+      },
+      {
+       "code": "solo",
+       "ko": "1인",
+       "en": "single player"
+      },
+      {
+       "code": "vs",
+       "ko": "대전",
+       "en": "competitive"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "video-work",
+   "appliesTo": [
+    {
+     "dd": "cx",
+     "ssss": "dvid"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "g",
+     "ko": "장르",
+     "en": "genre",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 9,
+     "naAllowed": true,
+     "values": [
+      {
+       "code": "act",
+       "ko": "액션",
+       "en": "action"
+      },
+      {
+       "code": "com",
+       "ko": "코미디",
+       "en": "comedy"
+      },
+      {
+       "code": "crm",
+       "ko": "범죄·수사",
+       "en": "crime"
+      },
+      {
+       "code": "dra",
+       "ko": "드라마",
+       "en": "drama"
+      },
+      {
+       "code": "fan",
+       "ko": "판타지",
+       "en": "fantasy"
+      },
+      {
+       "code": "hor",
+       "ko": "공포",
+       "en": "horror"
+      },
+      {
+       "code": "rom",
+       "ko": "로맨스",
+       "en": "romance"
+      },
+      {
+       "code": "sf",
+       "ko": "SF",
+       "en": "science fiction"
+      },
+      {
+       "code": "thr",
+       "ko": "스릴러",
+       "en": "thriller"
+      }
+     ]
+    },
+    {
+     "key": "m",
+     "ko": "매체",
+     "en": "medium",
+     "type": "enum",
+     "required": true,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "film",
+       "ko": "영화(단편 포함)",
+       "en": "film"
+      },
+      {
+       "code": "serie",
+       "ko": "드라마·시리즈",
+       "en": "series"
+      }
+     ]
+    },
+    {
+     "key": "st",
+     "ko": "표현 양식",
+     "en": "style",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 3,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "anim",
+       "ko": "애니메이션",
+       "en": "animation"
+      },
+      {
+       "code": "doc",
+       "ko": "다큐멘터리",
+       "en": "documentary"
+      },
+      {
+       "code": "live",
+       "ko": "실사 극",
+       "en": "live-action fiction"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "screening",
+   "appliesTo": [
+    {
+     "dd": "cx",
+     "ssss": "eflm"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "g",
+     "ko": "장르",
+     "en": "genre",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 9,
+     "naAllowed": true,
+     "values": [
+      {
+       "code": "act",
+       "ko": "액션",
+       "en": "action"
+      },
+      {
+       "code": "com",
+       "ko": "코미디",
+       "en": "comedy"
+      },
+      {
+       "code": "crm",
+       "ko": "범죄·수사",
+       "en": "crime"
+      },
+      {
+       "code": "dra",
+       "ko": "드라마",
+       "en": "drama"
+      },
+      {
+       "code": "fan",
+       "ko": "판타지",
+       "en": "fantasy"
+      },
+      {
+       "code": "hor",
+       "ko": "공포",
+       "en": "horror"
+      },
+      {
+       "code": "rom",
+       "ko": "로맨스",
+       "en": "romance"
+      },
+      {
+       "code": "sf",
+       "ko": "SF",
+       "en": "science fiction"
+      },
+      {
+       "code": "thr",
+       "ko": "스릴러",
+       "en": "thriller"
+      }
+     ]
+    },
+    {
+     "key": "st",
+     "ko": "표현 양식",
+     "en": "style",
+     "type": "enum",
+     "required": false,
+     "multi": true,
+     "maxValues": 3,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "anim",
+       "ko": "애니메이션",
+       "en": "animation"
+      },
+      {
+       "code": "doc",
+       "ko": "다큐멘터리",
+       "en": "documentary"
+      },
+      {
+       "code": "live",
+       "ko": "실사 극",
+       "en": "live-action fiction"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "music",
+   "appliesTo": [
+    {
+     "dd": "mx",
+     "ssss": "dmus"
+    },
+    {
+     "dd": "mx",
+     "ssss": "econ"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "g",
+     "ko": "음악 장르",
+     "en": "music genre",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 9,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "clas",
+       "ko": "클래식",
+       "en": "classical"
+      },
+      {
+       "code": "elec",
+       "ko": "일렉트로닉",
+       "en": "electronic"
+      },
+      {
+       "code": "folk",
+       "ko": "포크·국악·전통",
+       "en": "folk and traditional"
+      },
+      {
+       "code": "hiph",
+       "ko": "힙합",
+       "en": "hip-hop"
+      },
+      {
+       "code": "jazz",
+       "ko": "재즈",
+       "en": "jazz"
+      },
+      {
+       "code": "ost",
+       "ko": "OST",
+       "en": "soundtrack"
+      },
+      {
+       "code": "pop",
+       "ko": "팝·가요",
+       "en": "pop"
+      },
+      {
+       "code": "rnb",
+       "ko": "R&B",
+       "en": "R&B and soul"
+      },
+      {
+       "code": "rock",
+       "ko": "록·메탈",
+       "en": "rock and metal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stage",
+   "appliesTo": [
+    {
+     "dd": "cx",
+     "ssss": "eprf"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "f",
+     "ko": "공연 형식",
+     "en": "performance form",
+     "type": "enum",
+     "required": true,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "circ",
+       "ko": "서커스·퍼포먼스",
+       "en": "circus and physical show"
+      },
+      {
+       "code": "danc",
+       "ko": "무용",
+       "en": "dance"
+      },
+      {
+       "code": "musi",
+       "ko": "뮤지컬",
+       "en": "musical"
+      },
+      {
+       "code": "opra",
+       "ko": "오페라·창극",
+       "en": "opera"
+      },
+      {
+       "code": "play",
+       "ko": "연극",
+       "en": "play"
+      },
+      {
+       "code": "stnd",
+       "ko": "스탠드업 코미디",
+       "en": "stand-up comedy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "serial",
+   "appliesTo": [
+    {
+     "dd": "px",
+     "ssss": "dwtn"
+    },
+    {
+     "dd": "px",
+     "ssss": "dwnv"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "g",
+     "ko": "장르",
+     "en": "genre",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 9,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "act",
+       "ko": "액션·무협",
+       "en": "action and martial arts"
+      },
+      {
+       "code": "com",
+       "ko": "코미디",
+       "en": "comedy"
+      },
+      {
+       "code": "dra",
+       "ko": "드라마",
+       "en": "drama"
+      },
+      {
+       "code": "fan",
+       "ko": "판타지",
+       "en": "fantasy"
+      },
+      {
+       "code": "hor",
+       "ko": "공포",
+       "en": "horror"
+      },
+      {
+       "code": "mys",
+       "ko": "미스터리·스릴러",
+       "en": "mystery and thriller"
+      },
+      {
+       "code": "rom",
+       "ko": "로맨스",
+       "en": "romance"
+      },
+      {
+       "code": "sf",
+       "ko": "SF",
+       "en": "science fiction"
+      },
+      {
+       "code": "slif",
+       "ko": "일상",
+       "en": "slice of life"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "book",
+   "appliesTo": [
+    {
+     "dd": "px",
+     "ssss": "pbok"
+    },
+    {
+     "dd": "px",
+     "ssss": "dbok"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "f",
+     "ko": "글 형식",
+     "en": "book form",
+     "type": "enum",
+     "required": true,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "comic",
+       "ko": "만화",
+       "en": "comics"
+      },
+      {
+       "code": "essay",
+       "ko": "에세이",
+       "en": "essay"
+      },
+      {
+       "code": "nonf",
+       "ko": "교양·실용",
+       "en": "nonfiction"
+      },
+      {
+       "code": "novel",
+       "ko": "소설",
+       "en": "novel"
+      },
+      {
+       "code": "poem",
+       "ko": "시",
+       "en": "poetry"
+      },
+      {
+       "code": "refr",
+       "ko": "학습·참고서",
+       "en": "study and reference"
+      }
+     ]
+    },
+    {
+     "key": "g",
+     "ko": "서사 장르",
+     "en": "fiction genre",
+     "type": "enum",
+     "required": false,
+     "multi": true,
+     "maxValues": 9,
+     "naAllowed": true,
+     "values": [
+      {
+       "code": "act",
+       "ko": "액션·무협",
+       "en": "action and martial arts"
+      },
+      {
+       "code": "com",
+       "ko": "코미디",
+       "en": "comedy"
+      },
+      {
+       "code": "dra",
+       "ko": "드라마",
+       "en": "drama"
+      },
+      {
+       "code": "fan",
+       "ko": "판타지",
+       "en": "fantasy"
+      },
+      {
+       "code": "hor",
+       "ko": "공포",
+       "en": "horror"
+      },
+      {
+       "code": "mys",
+       "ko": "미스터리·스릴러",
+       "en": "mystery and thriller"
+      },
+      {
+       "code": "rom",
+       "ko": "로맨스",
+       "en": "romance"
+      },
+      {
+       "code": "sf",
+       "ko": "SF",
+       "en": "science fiction"
+      },
+      {
+       "code": "slif",
+       "ko": "일상",
+       "en": "slice of life"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "restaurant",
+   "appliesTo": [
+    {
+     "dd": "fx",
+     "ssss": "sdin"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "cu",
+     "ko": "요리 계열",
+     "en": "cuisine",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 8,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "chn",
+       "ko": "중식",
+       "en": "Chinese"
+      },
+      {
+       "code": "cof",
+       "ko": "카페·디저트",
+       "en": "cafe and dessert"
+      },
+      {
+       "code": "jpn",
+       "ko": "일식",
+       "en": "Japanese"
+      },
+      {
+       "code": "kor",
+       "ko": "한식",
+       "en": "Korean"
+      },
+      {
+       "code": "mex",
+       "ko": "멕시코·중남미",
+       "en": "Mexican and Latin American"
+      },
+      {
+       "code": "sas",
+       "ko": "인도·남아시아",
+       "en": "South Asian"
+      },
+      {
+       "code": "sea",
+       "ko": "동남아",
+       "en": "Southeast Asian"
+      },
+      {
+       "code": "wst",
+       "ko": "양식",
+       "en": "Western"
+      }
+     ]
+    },
+    {
+     "key": "sf",
+     "ko": "제공 형태",
+     "en": "serving form",
+     "type": "enum",
+     "required": false,
+     "multi": true,
+     "maxValues": 5,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "buf",
+       "ko": "뷔페",
+       "en": "buffet"
+      },
+      {
+       "code": "cnt",
+       "ko": "카운터·바 좌석",
+       "en": "counter seating"
+      },
+      {
+       "code": "crs",
+       "ko": "코스",
+       "en": "course meal"
+      },
+      {
+       "code": "self",
+       "ko": "셀프서비스",
+       "en": "self-service"
+      },
+      {
+       "code": "tbl",
+       "ko": "테이블 서비스",
+       "en": "table service"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prepared-meal",
+   "appliesTo": [
+    {
+     "dd": "fx",
+     "ssss": "pmea"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "cu",
+     "ko": "요리 계열",
+     "en": "cuisine",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 8,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "chn",
+       "ko": "중식",
+       "en": "Chinese"
+      },
+      {
+       "code": "cof",
+       "ko": "카페·디저트",
+       "en": "cafe and dessert"
+      },
+      {
+       "code": "jpn",
+       "ko": "일식",
+       "en": "Japanese"
+      },
+      {
+       "code": "kor",
+       "ko": "한식",
+       "en": "Korean"
+      },
+      {
+       "code": "mex",
+       "ko": "멕시코·중남미",
+       "en": "Mexican and Latin American"
+      },
+      {
+       "code": "sas",
+       "ko": "인도·남아시아",
+       "en": "South Asian"
+      },
+      {
+       "code": "sea",
+       "ko": "동남아",
+       "en": "Southeast Asian"
+      },
+      {
+       "code": "wst",
+       "ko": "양식",
+       "en": "Western"
+      }
+     ]
+    },
+    {
+     "key": "rs",
+     "ko": "섭취 준비",
+     "en": "readiness",
+     "type": "enum",
+     "required": false,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "heat",
+       "ko": "데워 먹기",
+       "en": "reheat before eating"
+      },
+      {
+       "code": "rdy",
+       "ko": "바로 먹기",
+       "en": "ready to eat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "packaged-food",
+   "appliesTo": [
+    {
+     "dd": "fx",
+     "ssss": "ppkg"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "c",
+     "ko": "식품군",
+     "en": "food group",
+     "type": "enum",
+     "required": true,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "bev",
+       "ko": "음료",
+       "en": "beverage"
+      },
+      {
+       "code": "dairy",
+       "ko": "유제품",
+       "en": "dairy"
+      },
+      {
+       "code": "grain",
+       "ko": "곡물·면·빵",
+       "en": "grain, noodle and bakery"
+      },
+      {
+       "code": "meal",
+       "ko": "간편식",
+       "en": "convenience meal"
+      },
+      {
+       "code": "prot",
+       "ko": "육류·수산·콩 가공",
+       "en": "meat, seafood and bean protein"
+      },
+      {
+       "code": "sauce",
+       "ko": "양념·소스",
+       "en": "seasoning and sauce"
+      },
+      {
+       "code": "snack",
+       "ko": "과자·간식",
+       "en": "snack"
+      },
+      {
+       "code": "vegf",
+       "ko": "과일·채소 가공",
+       "en": "fruit and vegetable"
+      }
+     ]
+    },
+    {
+     "key": "st",
+     "ko": "보관",
+     "en": "storage class",
+     "type": "enum",
+     "required": false,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "amb",
+       "ko": "상온",
+       "en": "ambient"
+      },
+      {
+       "code": "chl",
+       "ko": "냉장",
+       "en": "chilled"
+      },
+      {
+       "code": "frz",
+       "ko": "냉동",
+       "en": "frozen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shelf",
+   "appliesTo": [
+    {
+     "dd": "hx",
+     "ssss": "pshf"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "m",
+     "ko": "재질",
+     "en": "material",
+     "type": "enum",
+     "required": false,
+     "multi": true,
+     "maxValues": 4,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "glas",
+       "ko": "유리",
+       "en": "glass"
+      },
+      {
+       "code": "metal",
+       "ko": "금속",
+       "en": "metal"
+      },
+      {
+       "code": "plas",
+       "ko": "플라스틱",
+       "en": "plastic"
+      },
+      {
+       "code": "wood",
+       "ko": "목재(가공목 포함)",
+       "en": "wood"
+      }
+     ]
+    },
+    {
+     "key": "u",
+     "ko": "용도",
+     "en": "use",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 5,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "book",
+       "ko": "책장",
+       "en": "books"
+      },
+      {
+       "code": "disp",
+       "ko": "진열",
+       "en": "display"
+      },
+      {
+       "code": "kitc",
+       "ko": "주방",
+       "en": "kitchen"
+      },
+      {
+       "code": "stor",
+       "ko": "수납",
+       "en": "general storage"
+      },
+      {
+       "code": "wear",
+       "ko": "옷·신발",
+       "en": "clothes and shoes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "appliance",
+   "appliesTo": [
+    {
+     "dd": "hx",
+     "ssss": "papp"
+    },
+    {
+     "dd": "hx",
+     "ssss": "sarp"
+    }
+   ],
+   "evidenceStatus": "HOLD",
+   "keys": [
+    {
+     "key": "fn",
+     "ko": "기능군",
+     "en": "function group",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 5,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "air",
+       "ko": "공기질",
+       "en": "air quality"
+      },
+      {
+       "code": "clean",
+       "ko": "청소·세탁·세척",
+       "en": "cleaning and washing"
+      },
+      {
+       "code": "cook",
+       "ko": "조리",
+       "en": "cooking"
+      },
+      {
+       "code": "cool",
+       "ko": "냉방·냉장",
+       "en": "cooling"
+      },
+      {
+       "code": "heat",
+       "ko": "난방·온수",
+       "en": "heating"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "footwear",
+   "appliesTo": [
+    {
+     "dd": "ax",
+     "ssss": "psho"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "au",
+     "ko": "연령군",
+     "en": "age group",
+     "type": "enum",
+     "required": false,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "adult",
+       "ko": "성인",
+       "en": "adult"
+      },
+      {
+       "code": "child",
+       "ko": "아동",
+       "en": "child"
+      }
+     ]
+    },
+    {
+     "key": "ct",
+     "ko": "성별 구분",
+     "en": "cut",
+     "type": "enum",
+     "required": false,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "men",
+       "ko": "남성",
+       "en": "men"
+      },
+      {
+       "code": "uni",
+       "ko": "공용",
+       "en": "unisex"
+      },
+      {
+       "code": "wom",
+       "ko": "여성",
+       "en": "women"
+      }
+     ]
+    },
+    {
+     "key": "u",
+     "ko": "용도",
+     "en": "use",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 6,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "casu",
+       "ko": "일상",
+       "en": "casual"
+      },
+      {
+       "code": "form",
+       "ko": "정장",
+       "en": "formal"
+      },
+      {
+       "code": "hike",
+       "ko": "등산",
+       "en": "hiking"
+      },
+      {
+       "code": "run",
+       "ko": "러닝",
+       "en": "running"
+      },
+      {
+       "code": "sport",
+       "ko": "기타 운동",
+       "en": "other sports"
+      },
+      {
+       "code": "work",
+       "ko": "작업·안전",
+       "en": "work"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clothing",
+   "appliesTo": [
+    {
+     "dd": "ax",
+     "ssss": "pclo"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "au",
+     "ko": "연령군",
+     "en": "age group",
+     "type": "enum",
+     "required": false,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "adult",
+       "ko": "성인",
+       "en": "adult"
+      },
+      {
+       "code": "child",
+       "ko": "아동",
+       "en": "child"
+      }
+     ]
+    },
+    {
+     "key": "ct",
+     "ko": "성별 구분",
+     "en": "cut",
+     "type": "enum",
+     "required": false,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "men",
+       "ko": "남성",
+       "en": "men"
+      },
+      {
+       "code": "uni",
+       "ko": "공용",
+       "en": "unisex"
+      },
+      {
+       "code": "wom",
+       "ko": "여성",
+       "en": "women"
+      }
+     ]
+    },
+    {
+     "key": "gt",
+     "ko": "의류 종류",
+     "en": "garment type",
+     "type": "enum",
+     "required": true,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "btm",
+       "ko": "하의",
+       "en": "bottom"
+      },
+      {
+       "code": "dres",
+       "ko": "원피스",
+       "en": "dress"
+      },
+      {
+       "code": "innr",
+       "ko": "속옷·잠옷",
+       "en": "underwear and sleepwear"
+      },
+      {
+       "code": "outer",
+       "ko": "아우터",
+       "en": "outerwear"
+      },
+      {
+       "code": "suit",
+       "ko": "정장 세트",
+       "en": "suit"
+      },
+      {
+       "code": "top",
+       "ko": "상의",
+       "en": "top"
+      }
+     ]
+    },
+    {
+     "key": "u",
+     "ko": "용도",
+     "en": "use",
+     "type": "enum",
+     "required": false,
+     "multi": true,
+     "maxValues": 4,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "casu",
+       "ko": "일상",
+       "en": "casual"
+      },
+      {
+       "code": "form",
+       "ko": "격식",
+       "en": "formal"
+      },
+      {
+       "code": "sport",
+       "ko": "운동",
+       "en": "sports"
+      },
+      {
+       "code": "work",
+       "ko": "근무",
+       "en": "work"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alteration",
+   "appliesTo": [
+    {
+     "dd": "ax",
+     "ssss": "salt"
+    }
+   ],
+   "evidenceStatus": "HOLD",
+   "keys": [
+    {
+     "key": "op",
+     "ko": "수선 작업",
+     "en": "operation",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 4,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "hem",
+       "ko": "기장 수선",
+       "en": "hemming"
+      },
+      {
+       "code": "mend",
+       "ko": "손상 복원",
+       "en": "mending"
+      },
+      {
+       "code": "size",
+       "ko": "품·치수 조정",
+       "en": "resizing"
+      },
+      {
+       "code": "zip",
+       "ko": "지퍼·부자재",
+       "en": "zipper and hardware"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phone",
+   "appliesTo": [
+    {
+     "dd": "ex",
+     "ssss": "pphn"
+    }
+   ],
+   "evidenceStatus": "HOLD",
+   "keys": [
+    {
+     "key": "os",
+     "ko": "운영체제",
+     "en": "operating system",
+     "type": "enum",
+     "required": true,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "and",
+       "ko": "안드로이드",
+       "en": "Android"
+      },
+      {
+       "code": "ios",
+       "ko": "iOS",
+       "en": "iOS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phone-repair",
+   "appliesTo": [
+    {
+     "dd": "ex",
+     "ssss": "srep"
+    }
+   ],
+   "evidenceStatus": "HOLD",
+   "keys": [
+    {
+     "key": "os",
+     "ko": "운영체제",
+     "en": "operating system",
+     "type": "enum",
+     "required": false,
+     "multi": true,
+     "maxValues": 2,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "and",
+       "ko": "안드로이드",
+       "en": "Android"
+      },
+      {
+       "code": "ios",
+       "ko": "iOS",
+       "en": "iOS"
+      }
+     ]
+    },
+    {
+     "key": "rp",
+     "ko": "수리 부위",
+     "en": "repair area",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 6,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "batt",
+       "ko": "배터리",
+       "en": "battery"
+      },
+      {
+       "code": "board",
+       "ko": "메인보드",
+       "en": "mainboard"
+      },
+      {
+       "code": "cam",
+       "ko": "카메라",
+       "en": "camera"
+      },
+      {
+       "code": "port",
+       "ko": "충전 단자",
+       "en": "port"
+      },
+      {
+       "code": "scrn",
+       "ko": "화면",
+       "en": "screen"
+      },
+      {
+       "code": "water",
+       "ko": "침수",
+       "en": "water damage"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "storage",
+   "appliesTo": [
+    {
+     "dd": "ex",
+     "ssss": "pssd"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "if",
+     "ko": "접속 규격",
+     "en": "interface",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 4,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "nvme",
+       "ko": "NVMe",
+       "en": "NVMe"
+      },
+      {
+       "code": "sata",
+       "ko": "SATA",
+       "en": "SATA"
+      },
+      {
+       "code": "sd",
+       "ko": "SD 계열",
+       "en": "SD family"
+      },
+      {
+       "code": "usb",
+       "ko": "USB",
+       "en": "USB"
+      }
+     ]
+    },
+    {
+     "key": "md",
+     "ko": "저장 매체",
+     "en": "medium",
+     "type": "enum",
+     "required": true,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "card",
+       "ko": "메모리카드",
+       "en": "memory card"
+      },
+      {
+       "code": "hdd",
+       "ko": "HDD",
+       "en": "hard disk"
+      },
+      {
+       "code": "ssd",
+       "ko": "SSD",
+       "en": "solid state drive"
+      },
+      {
+       "code": "udrv",
+       "ko": "USB 메모리",
+       "en": "USB flash drive"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "device",
+   "appliesTo": [
+    {
+     "dd": "ex",
+     "ssss": "pdev"
+    }
+   ],
+   "evidenceStatus": "HOLD",
+   "keys": [
+    {
+     "key": "fn",
+     "ko": "기기 기능",
+     "en": "device function",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 7,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "audio",
+       "ko": "음향",
+       "en": "audio"
+      },
+      {
+       "code": "cam",
+       "ko": "촬영",
+       "en": "camera"
+      },
+      {
+       "code": "netw",
+       "ko": "네트워크",
+       "en": "networking"
+      },
+      {
+       "code": "pc",
+       "ko": "컴퓨터",
+       "en": "computer"
+      },
+      {
+       "code": "perp",
+       "ko": "주변기기",
+       "en": "peripheral"
+      },
+      {
+       "code": "tabl",
+       "ko": "태블릿",
+       "en": "tablet"
+      },
+      {
+       "code": "wear",
+       "ko": "웨어러블",
+       "en": "wearable"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cosmetic",
+   "appliesTo": [
+    {
+     "dd": "bx",
+     "ssss": "plot"
+    }
+   ],
+   "evidenceStatus": "HOLD",
+   "keys": [
+    {
+     "key": "ar",
+     "ko": "사용 부위",
+     "en": "application area",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 4,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "body",
+       "ko": "바디",
+       "en": "body"
+      },
+      {
+       "code": "face",
+       "ko": "얼굴",
+       "en": "face"
+      },
+      {
+       "code": "hair",
+       "ko": "두발",
+       "en": "hair"
+      },
+      {
+       "code": "hand",
+       "ko": "손·발",
+       "en": "hands and feet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "personal-care",
+   "appliesTo": [
+    {
+     "dd": "bx",
+     "ssss": "sprs"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "sk",
+     "ko": "서비스 종류",
+     "en": "service kind",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 6,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "hair",
+       "ko": "헤어",
+       "en": "hair"
+      },
+      {
+       "code": "lash",
+       "ko": "속눈썹·눈썹",
+       "en": "lash and brow"
+      },
+      {
+       "code": "makup",
+       "ko": "메이크업",
+       "en": "makeup"
+      },
+      {
+       "code": "mass",
+       "ko": "비의료 마사지",
+       "en": "non-medical massage"
+      },
+      {
+       "code": "nail",
+       "ko": "네일",
+       "en": "nail"
+      },
+      {
+       "code": "skin",
+       "ko": "피부 관리(비의료)",
+       "en": "non-medical skin care"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ebike",
+   "appliesTo": [
+    {
+     "dd": "tx",
+     "ssss": "pbik"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "fd",
+     "ko": "접이식",
+     "en": "foldable",
+     "type": "bool",
+     "required": false,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "n",
+       "ko": "아니오",
+       "en": "no"
+      },
+      {
+       "code": "y",
+       "ko": "예",
+       "en": "yes"
+      }
+     ]
+    },
+    {
+     "key": "u",
+     "ko": "용도",
+     "en": "use",
+     "type": "enum",
+     "required": true,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "cargo",
+       "ko": "화물",
+       "en": "cargo"
+      },
+      {
+       "code": "city",
+       "ko": "도심·출퇴근",
+       "en": "city"
+      },
+      {
+       "code": "mtb",
+       "ko": "산악",
+       "en": "mountain"
+      },
+      {
+       "code": "road",
+       "ko": "로드",
+       "en": "road"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rail",
+   "appliesTo": [
+    {
+     "dd": "tx",
+     "ssss": "srai"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "rc",
+     "ko": "철도 등급",
+     "en": "rail class",
+     "type": "enum",
+     "required": true,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "hsr",
+       "ko": "고속철",
+       "en": "high-speed"
+      },
+      {
+       "code": "intc",
+       "ko": "일반 장거리",
+       "en": "intercity"
+      },
+      {
+       "code": "urbn",
+       "ko": "도시·광역철도",
+       "en": "urban and commuter"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taxi",
+   "appliesTo": [
+    {
+     "dd": "tx",
+     "ssss": "stax"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "vc",
+     "ko": "차량 유형",
+     "en": "vehicle class",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 4,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "large",
+       "ko": "대형·승합",
+       "en": "large capacity"
+      },
+      {
+       "code": "prem",
+       "ko": "고급",
+       "en": "premium"
+      },
+      {
+       "code": "std",
+       "ko": "일반",
+       "en": "standard"
+      },
+      {
+       "code": "whch",
+       "ko": "휠체어 탑승",
+       "en": "wheelchair accessible"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "delivery",
+   "appliesTo": [
+    {
+     "dd": "tx",
+     "ssss": "sdel"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "cg",
+     "ko": "화물 종류",
+     "en": "cargo kind",
+     "type": "enum",
+     "required": false,
+     "multi": true,
+     "maxValues": 4,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "bulk",
+       "ko": "대형 화물",
+       "en": "bulky"
+      },
+      {
+       "code": "cold",
+       "ko": "냉장·냉동",
+       "en": "temperature-controlled"
+      },
+      {
+       "code": "docs",
+       "ko": "서류",
+       "en": "documents"
+      },
+      {
+       "code": "prcl",
+       "ko": "일반 소포",
+       "en": "parcel"
+      }
+     ]
+    },
+    {
+     "key": "rg",
+     "ko": "배송 범위",
+     "en": "range",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 2,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "dom",
+       "ko": "국내",
+       "en": "domestic"
+      },
+      {
+       "code": "intl",
+       "ko": "국제",
+       "en": "international"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lodging",
+   "appliesTo": [
+    {
+     "dd": "lx",
+     "ssss": "slod"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "rm",
+     "ko": "객실 유형",
+     "en": "room type",
+     "type": "enum",
+     "required": false,
+     "multi": true,
+     "maxValues": 6,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "dbl",
+       "ko": "더블",
+       "en": "double"
+      },
+      {
+       "code": "dorm",
+       "ko": "도미토리",
+       "en": "dormitory"
+      },
+      {
+       "code": "fam",
+       "ko": "가족·다인",
+       "en": "family"
+      },
+      {
+       "code": "sgl",
+       "ko": "싱글",
+       "en": "single"
+      },
+      {
+       "code": "suite",
+       "ko": "스위트",
+       "en": "suite"
+      },
+      {
+       "code": "twin",
+       "ko": "트윈",
+       "en": "twin"
+      }
+     ]
+    },
+    {
+     "key": "st",
+     "ko": "숙소 유형",
+     "en": "stay type",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 7,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "camp",
+       "ko": "캠핑·글램핑",
+       "en": "camping"
+      },
+      {
+       "code": "gsth",
+       "ko": "게스트하우스·호스텔",
+       "en": "guesthouse and hostel"
+      },
+      {
+       "code": "hanok",
+       "ko": "한옥",
+       "en": "hanok"
+      },
+      {
+       "code": "hotel",
+       "ko": "호텔",
+       "en": "hotel"
+      },
+      {
+       "code": "motel",
+       "ko": "모텔",
+       "en": "motel"
+      },
+      {
+       "code": "pens",
+       "ko": "펜션",
+       "en": "pension"
+      },
+      {
+       "code": "resrt",
+       "ko": "리조트·콘도",
+       "en": "resort"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "apartment",
+   "appliesTo": [
+    {
+     "dd": "re",
+     "ssss": "vapt"
+    }
+   ],
+   "evidenceStatus": "HOLD",
+   "keys": [
+    {
+     "key": "br",
+     "ko": "침실 구성",
+     "en": "bedrooms",
+     "type": "enum",
+     "required": true,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "br1",
+       "ko": "침실 1",
+       "en": "one bedroom"
+      },
+      {
+       "code": "br2",
+       "ko": "침실 2",
+       "en": "two bedrooms"
+      },
+      {
+       "code": "br3p",
+       "ko": "침실 3 이상",
+       "en": "three or more bedrooms"
+      },
+      {
+       "code": "stud",
+       "ko": "원룸",
+       "en": "studio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "self-storage",
+   "appliesTo": [
+    {
+     "dd": "re",
+     "ssss": "vsto"
+    }
+   ],
+   "evidenceStatus": "HOLD",
+   "keys": [
+    {
+     "key": "cc",
+     "ko": "온습도 관리",
+     "en": "climate control",
+     "type": "bool",
+     "required": false,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "n",
+       "ko": "아니오",
+       "en": "no"
+      },
+      {
+       "code": "y",
+       "ko": "예",
+       "en": "yes"
+      }
+     ]
+    },
+    {
+     "key": "ut",
+     "ko": "보관 단위",
+     "en": "unit kind",
+     "type": "enum",
+     "required": true,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "box",
+       "ko": "컨테이너",
+       "en": "container"
+      },
+      {
+       "code": "lockr",
+       "ko": "보관함",
+       "en": "locker"
+      },
+      {
+       "code": "room",
+       "ko": "개별실",
+       "en": "room"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "language-course",
+   "appliesTo": [
+    {
+     "dd": "ed",
+     "ssss": "slng"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "dl",
+     "ko": "수업 방식",
+     "en": "delivery mode",
+     "type": "enum",
+     "required": false,
+     "multi": true,
+     "maxValues": 2,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "inp",
+       "ko": "대면",
+       "en": "in person"
+      },
+      {
+       "code": "onl",
+       "ko": "온라인",
+       "en": "online"
+      }
+     ]
+    },
+    {
+     "key": "ln",
+     "ko": "학습 언어",
+     "en": "target language",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 7,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "de",
+       "ko": "독일어",
+       "en": "German"
+      },
+      {
+       "code": "en",
+       "ko": "영어",
+       "en": "English"
+      },
+      {
+       "code": "es",
+       "ko": "스페인어",
+       "en": "Spanish"
+      },
+      {
+       "code": "fr",
+       "ko": "프랑스어",
+       "en": "French"
+      },
+      {
+       "code": "ja",
+       "ko": "일본어",
+       "en": "Japanese"
+      },
+      {
+       "code": "ko",
+       "ko": "한국어",
+       "en": "Korean"
+      },
+      {
+       "code": "zh",
+       "ko": "중국어",
+       "en": "Chinese"
+      }
+     ]
+    },
+    {
+     "key": "lv",
+     "ko": "수준",
+     "en": "level",
+     "type": "enum",
+     "required": false,
+     "multi": true,
+     "maxValues": 3,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "adv",
+       "ko": "고급",
+       "en": "advanced"
+      },
+      {
+       "code": "beg",
+       "ko": "입문·초급",
+       "en": "beginner"
+      },
+      {
+       "code": "mid",
+       "ko": "중급",
+       "en": "intermediate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skill-course",
+   "appliesTo": [
+    {
+     "dd": "ed",
+     "ssss": "sskl"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "dl",
+     "ko": "수업 방식",
+     "en": "delivery mode",
+     "type": "enum",
+     "required": false,
+     "multi": true,
+     "maxValues": 2,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "inp",
+       "ko": "대면",
+       "en": "in person"
+      },
+      {
+       "code": "onl",
+       "ko": "온라인",
+       "en": "online"
+      }
+     ]
+    },
+    {
+     "key": "lv",
+     "ko": "수준",
+     "en": "level",
+     "type": "enum",
+     "required": false,
+     "multi": true,
+     "maxValues": 3,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "adv",
+       "ko": "고급",
+       "en": "advanced"
+      },
+      {
+       "code": "beg",
+       "ko": "입문·초급",
+       "en": "beginner"
+      },
+      {
+       "code": "mid",
+       "ko": "중급",
+       "en": "intermediate"
+      }
+     ]
+    },
+    {
+     "key": "sb",
+     "ko": "과목",
+     "en": "subject",
+     "type": "enum",
+     "required": true,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "acad",
+       "ko": "교과·시험",
+       "en": "academic and exam"
+      },
+      {
+       "code": "arts",
+       "ko": "미술·공예",
+       "en": "art and craft"
+      },
+      {
+       "code": "biz",
+       "ko": "직무·비즈니스",
+       "en": "business skills"
+      },
+      {
+       "code": "code",
+       "ko": "코딩·IT",
+       "en": "coding and IT"
+      },
+      {
+       "code": "cook",
+       "ko": "요리",
+       "en": "cooking"
+      },
+      {
+       "code": "musc",
+       "ko": "음악",
+       "en": "music"
+      },
+      {
+       "code": "sport",
+       "ko": "운동",
+       "en": "sports"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "health-screening",
+   "appliesTo": [
+    {
+     "dd": "hc",
+     "ssss": "shsc"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "pg",
+     "ko": "검진 범위",
+     "en": "screening program",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 4,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "dent",
+       "ko": "구강",
+       "en": "dental"
+      },
+      {
+       "code": "empl",
+       "ko": "채용·직장",
+       "en": "employment"
+      },
+      {
+       "code": "gen",
+       "ko": "일반 종합",
+       "en": "general"
+      },
+      {
+       "code": "targ",
+       "ko": "특정 항목",
+       "en": "targeted"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "software",
+   "appliesTo": [
+    {
+     "dd": "sx",
+     "ssss": "dsft"
+    }
+   ],
+   "evidenceStatus": "tested-candidate",
+   "keys": [
+    {
+     "key": "fn",
+     "ko": "업무 기능",
+     "en": "function",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 8,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "acct",
+       "ko": "회계·정산",
+       "en": "accounting"
+      },
+      {
+       "code": "colab",
+       "ko": "협업·메신저",
+       "en": "collaboration"
+      },
+      {
+       "code": "crm",
+       "ko": "고객·영업",
+       "en": "customer and sales"
+      },
+      {
+       "code": "dev",
+       "ko": "개발 도구",
+       "en": "developer tools"
+      },
+      {
+       "code": "media",
+       "ko": "콘텐츠 제작",
+       "en": "media creation"
+      },
+      {
+       "code": "ofc",
+       "ko": "문서·업무",
+       "en": "office and documents"
+      },
+      {
+       "code": "sec",
+       "ko": "보안",
+       "en": "security"
+      },
+      {
+       "code": "shop",
+       "ko": "커머스 운영",
+       "en": "commerce operations"
+      }
+     ]
+    },
+    {
+     "key": "us",
+     "ko": "대상 사용자",
+     "en": "intended user",
+     "type": "enum",
+     "required": false,
+     "multi": true,
+     "maxValues": 2,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "biz",
+       "ko": "사업자·조직",
+       "en": "business"
+      },
+      {
+       "code": "indv",
+       "ko": "개인",
+       "en": "individual"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "illustration-sw",
+   "appliesTo": [
+    {
+     "dd": "sx",
+     "ssss": "dill"
+    }
+   ],
+   "evidenceStatus": "HOLD",
+   "keys": [
+    {
+     "key": "gk",
+     "ko": "그래픽 방식",
+     "en": "graphics kind",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 3,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "rast",
+       "ko": "래스터",
+       "en": "raster"
+      },
+      {
+       "code": "td",
+       "ko": "3D",
+       "en": "3D"
+      },
+      {
+       "code": "vect",
+       "ko": "벡터",
+       "en": "vector"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "design-work",
+   "appliesTo": [
+    {
+     "dd": "dx",
+     "ssss": "sgra"
+    }
+   ],
+   "evidenceStatus": "HOLD",
+   "keys": [
+    {
+     "key": "dk",
+     "ko": "산출물",
+     "en": "deliverable",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 5,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "char",
+       "ko": "캐릭터·일러스트",
+       "en": "character and illustration"
+      },
+      {
+       "code": "logo",
+       "ko": "로고·브랜드",
+       "en": "logo and identity"
+      },
+      {
+       "code": "pack",
+       "ko": "패키지",
+       "en": "packaging"
+      },
+      {
+       "code": "prnt",
+       "ko": "인쇄물",
+       "en": "print"
+      },
+      {
+       "code": "ui",
+       "ko": "화면 UI",
+       "en": "screen UI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "poster",
+   "appliesTo": [
+    {
+     "dd": "dx",
+     "ssss": "dpos"
+    }
+   ],
+   "evidenceStatus": "HOLD",
+   "keys": [
+    {
+     "key": "u",
+     "ko": "용도",
+     "en": "use",
+     "type": "enum",
+     "required": true,
+     "multi": false,
+     "maxValues": 1,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "deco",
+       "ko": "장식",
+       "en": "decoration"
+      },
+      {
+       "code": "edu",
+       "ko": "교육",
+       "en": "education"
+      },
+      {
+       "code": "promo",
+       "ko": "홍보",
+       "en": "promotion"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "museum",
+   "appliesTo": [
+    {
+     "dd": "cx",
+     "ssss": "vmus"
+    }
+   ],
+   "evidenceStatus": "HOLD",
+   "keys": [
+    {
+     "key": "th",
+     "ko": "주제",
+     "en": "theme",
+     "type": "enum",
+     "required": true,
+     "multi": true,
+     "maxValues": 5,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "art",
+       "ko": "미술",
+       "en": "art"
+      },
+      {
+       "code": "child",
+       "ko": "어린이",
+       "en": "children"
+      },
+      {
+       "code": "hist",
+       "ko": "역사·민속",
+       "en": "history"
+      },
+      {
+       "code": "natr",
+       "ko": "자연",
+       "en": "nature"
+      },
+      {
+       "code": "sci",
+       "ko": "과학·기술",
+       "en": "science and technology"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discovery-info",
+   "appliesTo": [
+    {
+     "dd": "ix",
+     "ssss": "dinf"
+    }
+   ],
+   "evidenceStatus": "HOLD",
+   "keys": [
+    {
+     "key": "sc",
+     "ko": "정보 범위",
+     "en": "information scope",
+     "type": "enum",
+     "required": false,
+     "multi": true,
+     "maxValues": 2,
+     "naAllowed": false,
+     "values": [
+      {
+       "code": "biz",
+       "ko": "사업자 정보",
+       "en": "business information"
+      },
+      {
+       "code": "prod",
+       "ko": "상품 정보",
+       "en": "product information"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

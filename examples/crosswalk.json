@@ -1,0 +1,179 @@
+{
+ "notice": "How 29 broad record profiles relate to codes. Illustrative codes only; not real listings.",
+ "profiles": [
+  {
+   "profile": "product",
+   "coverage": "plain-code-only",
+   "code": "hx-sa-papp",
+   "note": "No facet of its own; physical-item form letter p."
+  },
+  {
+   "profile": "service",
+   "coverage": "plain-code-only",
+   "code": "ax-sv-salt",
+   "note": "No facet of its own; service form letter s."
+  },
+  {
+   "profile": "place",
+   "coverage": "plain-code-only",
+   "code": "cx-tk-vmus",
+   "note": "No facet of its own; venue form letter v."
+  },
+  {
+   "profile": "digital-content",
+   "coverage": "plain-code-only",
+   "code": "dx-uk-dpos",
+   "note": "No facet of its own; digital form letter d."
+  },
+  {
+   "profile": "provider",
+   "coverage": "not-encoded",
+   "code": null,
+   "note": "An organization is not an offered thing; codes classify offerings."
+  },
+  {
+   "profile": "component",
+   "coverage": "relation-not-encoded",
+   "code": "8c:ex-sa-pssd;if=nvme!;md=ssd",
+   "note": "The part-of relation belongs to the linked record."
+  },
+  {
+   "profile": "variant",
+   "coverage": "relation-not-encoded",
+   "code": "8c:ax-sa-pclo;gt=top",
+   "note": "Two variants of one model may share this code."
+  },
+  {
+   "profile": "offer",
+   "coverage": "engagement-only",
+   "code": "fx-sa-ppkg",
+   "note": "Engagement part only; no price or validity."
+  },
+  {
+   "profile": "game",
+   "coverage": "facet",
+   "code": "8c:gx-li-dgam;g=act.str!;k=base",
+   "note": "Game facet set."
+  },
+  {
+   "profile": "puzzle-game",
+   "coverage": "facet",
+   "code": "8c:gx-li-dpuz;g=puz.str!;k=base",
+   "note": "Game facet set on the puzzle subtype."
+  },
+  {
+   "profile": "furniture",
+   "coverage": "facet",
+   "code": "8c:hx-sa-pshf;m=metal!;u=stor!",
+   "note": "Shelf facet set only; other furniture has no subtype."
+  },
+  {
+   "profile": "apparel",
+   "coverage": "facet",
+   "code": "8c:ax-sa-pclo;au=child;gt=top;u=sport!",
+   "note": "Clothing facet set."
+  },
+  {
+   "profile": "shoes",
+   "coverage": "facet",
+   "code": "8c:ax-sa-psho;u=hike!",
+   "note": "Footwear facet set."
+  },
+  {
+   "profile": "electronics",
+   "coverage": "facet",
+   "code": "8c:ex-sa-pssd;if=usb!;md=ssd",
+   "note": "Storage facet set; other electronics facets are HOLD."
+  },
+  {
+   "profile": "technical-part",
+   "coverage": "not-expressible",
+   "code": null,
+   "note": "No general part subtype; precise specifications stay in detail records."
+  },
+  {
+   "profile": "food",
+   "coverage": "facet",
+   "code": "8c:fx-sa-ppkg;c=meal;st=frz",
+   "note": "Packaged and prepared food; no allergen or diet claims."
+  },
+  {
+   "profile": "cosmetics",
+   "coverage": "plain-code-only",
+   "code": "bx-sa-plot",
+   "note": "Cosmetic facet set is HOLD."
+  },
+  {
+   "profile": "software",
+   "coverage": "facet",
+   "code": "8c:sx-di-dsft;fn=acct!",
+   "note": "Software facet set."
+  },
+  {
+   "profile": "rental",
+   "coverage": "facet",
+   "code": "8c:tx-rn-pbik;u=city",
+   "note": "Rental is the rn engagement on the offered thing."
+  },
+  {
+   "profile": "restaurant",
+   "coverage": "facet",
+   "code": "8c:fx-sv-sdin;cu=wst!;sf=buf!",
+   "note": "Restaurant facet set."
+  },
+  {
+   "profile": "personal-service",
+   "coverage": "facet",
+   "code": "8c:bx-ap-sprs;sk=hair!",
+   "note": "Non-medical personal care only."
+  },
+  {
+   "profile": "lodging",
+   "coverage": "facet",
+   "code": "8c:lx-rs-slod;st=pens!",
+   "note": "Lodging facet set; no room availability."
+  },
+  {
+   "profile": "transport",
+   "coverage": "facet",
+   "code": "8c:tx-tr-srai;rc=intc",
+   "note": "Rail, taxi, delivery facet sets."
+  },
+  {
+   "profile": "event",
+   "coverage": "facet",
+   "code": "8c:cx-tk-eprf;f=danc",
+   "note": "Concert, screening, staged performance facet sets; no schedule."
+  },
+  {
+   "profile": "education",
+   "coverage": "facet",
+   "code": "8c:ed-en-sskl;sb=musc",
+   "note": "Language and skill course facet sets."
+  },
+  {
+   "profile": "healthcare-service",
+   "coverage": "facet",
+   "code": "8c:hc-ap-shsc;pg=dent!",
+   "note": "Screening scope only; no clinical judgement."
+  },
+  {
+   "profile": "subscription",
+   "coverage": "facet",
+   "code": "8c:sx-su-dsft;fn=sec!",
+   "note": "Subscription is the su engagement."
+  },
+  {
+   "profile": "sale",
+   "coverage": "engagement-only",
+   "code": "hx-sa-pshf",
+   "note": "Sale is the sa engagement; no stock claim."
+  },
+  {
+   "profile": "reservation",
+   "coverage": "facet",
+   "code": "8c:fx-rs-sdin;cu=chn!",
+   "note": "Reservation request is rs or ap; no slot claim."
+  }
+ ]
+}

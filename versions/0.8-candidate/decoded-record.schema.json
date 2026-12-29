@@ -1,0 +1,51 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Decoded DGT code (draft2 plain result, or 0.8-candidate marked result)",
+ "oneOf": [{ "$ref": "#/$defs/plain" }, { "$ref": "#/$defs/marked" }],
+ "$defs": {
+  "term": {
+   "type": "object", "required": ["code", "label", "ko", "definition"],
+   "properties": { "code": { "type": "string" }, "label": { "type": "string" }, "ko": { "type": "string" }, "definition": { "type": "string" } }
+  },
+  "plain": {
+   "type": "object", "additionalProperties": false,
+   "required": ["version", "revision", "code", "domain", "engagement", "form", "subtype", "unknown", "partial"],
+   "properties": {
+    "version": { "const": "dgt/0.7-candidate" }, "revision": { "const": "domain-first-draft2" },
+    "code": { "type": "string", "pattern": "^[a-z]{2}-[a-z]{2}-[a-z][a-z0-9]{3}$" },
+    "domain": { "$ref": "#/$defs/term" }, "engagement": { "$ref": "#/$defs/term" }, "form": { "$ref": "#/$defs/term" }, "subtype": { "$ref": "#/$defs/term" },
+    "unknown": {
+     "type": "object", "additionalProperties": false, "required": ["domain", "engagement", "form", "subtype"],
+     "properties": { "domain": { "type": "boolean" }, "engagement": { "type": "boolean" }, "form": { "type": "boolean" }, "subtype": { "type": "boolean" } }
+    },
+    "partial": { "type": "boolean" }
+   }
+  },
+  "marked": {
+   "type": "object", "additionalProperties": false,
+   "required": ["version", "revision", "code", "base", "facets", "engagementUnknown"],
+   "properties": {
+    "version": { "const": "dgt/0.8-candidate" }, "revision": { "type": "string", "pattern": "^facets-r[0-9]+$" },
+    "code": { "type": "string", "pattern": "^8c:" },
+    "base": {
+     "type": "object", "additionalProperties": false, "required": ["domain", "engagement", "subtype"],
+     "properties": { "domain": { "type": "string" }, "engagement": { "type": "string" }, "subtype": { "type": "string" } }
+    },
+    "facets": { "type": "object", "additionalProperties": { "$ref": "#/$defs/facet" } },
+    "engagementUnknown": { "type": "boolean" }
+   }
+  },
+  "facet": {
+   "oneOf": [
+    {
+     "type": "object", "additionalProperties": false, "required": ["state", "values", "complete"],
+     "properties": { "state": { "const": "asserted" }, "values": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string" } }, "complete": { "enum": [true, false, null] } }
+    },
+    {
+     "type": "object", "additionalProperties": false, "required": ["state", "values", "complete"],
+     "properties": { "state": { "enum": ["unknown", "na"] }, "values": { "type": "array", "maxItems": 0 }, "complete": { "enum": [null] } }
+    }
+   ]
+  }
+ }
+}

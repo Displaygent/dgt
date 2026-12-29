@@ -1,0 +1,806 @@
+{
+ "notice": "All records are invented. They describe no real product, business or service.",
+ "recordStateNote": "recordState is example metadata about review progress. It is not part of the code and says nothing about availability or release.",
+ "records": [
+  {
+   "id": "syn-001",
+   "synthetic": true,
+   "name": "Synthetic: Lantern Tiles",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:gx-li-dpuz;g=adv.puz!;k=base",
+   "facetSet": "game",
+   "summaryEn": "8c:gx-li-dpuz;g=adv.puz!;k=base: Games / usage license / digital puzzle game; genre: adventure, puzzle (complete); content kind: base game",
+   "summaryKo": "8c:gx-li-dpuz;g=adv.puz!;k=base: 게임 / 사용허락 / 디지털 퍼즐 게임; 장르: 어드벤처, 퍼즐 (전부); 콘텐츠 종류: 본편"
+  },
+  {
+   "id": "syn-002",
+   "synthetic": true,
+   "name": "Synthetic: Lantern Tiles Extra Rooms",
+   "recordState": "pending-review",
+   "code": "8c:gx-li-dpuz;g=puz+;k=dlc",
+   "facetSet": "game",
+   "summaryEn": "8c:gx-li-dpuz;g=puz+;k=dlc: Games / usage license / digital puzzle game; genre: puzzle (there may be others); content kind: downloadable add-on",
+   "summaryKo": "8c:gx-li-dpuz;g=puz+;k=dlc: 게임 / 사용허락 / 디지털 퍼즐 게임; 장르: 퍼즐 (더 있을 수 있음); 콘텐츠 종류: 추가 콘텐츠"
+  },
+  {
+   "id": "syn-003",
+   "synthetic": true,
+   "name": "Synthetic: Orbit Rally Sketch",
+   "recordState": "provisional",
+   "code": "8c:gx-su-dgam;g=act.rpg+;k=base;pm=coop.solo!",
+   "facetSet": "game",
+   "summaryEn": "8c:gx-su-dgam;g=act.rpg+;k=base;pm=coop.solo!: Games / recurring subscription / digital game (non-puzzle or genre unstated); genre: action, role-playing (there may be others); content kind: base game; play mode: cooperative, single player (complete)",
+   "summaryKo": "8c:gx-su-dgam;g=act.rpg+;k=base;pm=coop.solo!: 게임 / 정기 접근권 / 디지털 게임(퍼즐 외·장르 미확인); 장르: 액션, 롤플레잉 (더 있을 수 있음); 콘텐츠 종류: 본편; 플레이 방식: 협동, 1인 (전부)"
+  },
+  {
+   "id": "syn-004",
+   "synthetic": true,
+   "name": "Synthetic: Paper Fleet Trial",
+   "recordState": "pending-review",
+   "code": "8c:gx-di-dgam;g=?;k=demo;pm=vs+",
+   "facetSet": "game",
+   "summaryEn": "8c:gx-di-dgam;g=?;k=demo;pm=vs+: Games / promotion/discovery only / digital game (non-puzzle or genre unstated); genre: unknown; content kind: demo; play mode: competitive (there may be others)",
+   "summaryKo": "8c:gx-di-dgam;g=?;k=demo;pm=vs+: 게임 / 홍보·탐색 / 디지털 게임(퍼즐 외·장르 미확인); 장르: 미확인; 콘텐츠 종류: 체험판; 플레이 방식: 대전 (더 있을 수 있음)"
+  },
+  {
+   "id": "syn-005",
+   "synthetic": true,
+   "name": "Synthetic: The Quiet Ferry",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:cx-su-dvid;g=crm.thr!;m=serie;st=live!",
+   "facetSet": "video-work",
+   "summaryEn": "8c:cx-su-dvid;g=crm.thr!;m=serie;st=live!: Culture and exhibitions / recurring subscription / film or drama work; genre: crime, thriller (complete); medium: series; style: live-action fiction (complete)",
+   "summaryKo": "8c:cx-su-dvid;g=crm.thr!;m=serie;st=live!: 문화·전시 / 정기 접근권 / 영화·드라마 작품; 장르: 범죄·수사, 스릴러 (전부); 매체: 드라마·시리즈; 표현 양식: 실사 극 (전부)"
+  },
+  {
+   "id": "syn-006",
+   "synthetic": true,
+   "name": "Synthetic: Salt Field Notes",
+   "recordState": "pending-review",
+   "code": "8c:cx-li-dvid;g=~;m=film;st=doc!",
+   "facetSet": "video-work",
+   "summaryEn": "8c:cx-li-dvid;g=~;m=film;st=doc!: Culture and exhibitions / usage license / film or drama work; genre: not applicable; medium: film; style: documentary (complete)",
+   "summaryKo": "8c:cx-li-dvid;g=~;m=film;st=doc!: 문화·전시 / 사용허락 / 영화·드라마 작품; 장르: 해당 없음; 매체: 영화(단편 포함); 표현 양식: 다큐멘터리 (전부)"
+  },
+  {
+   "id": "syn-007",
+   "synthetic": true,
+   "name": "Synthetic: Kite Harbor",
+   "recordState": "provisional",
+   "code": "8c:cx-rn-dvid;g=fan+;m=film;st=anim.doc!",
+   "facetSet": "video-work",
+   "summaryEn": "8c:cx-rn-dvid;g=fan+;m=film;st=anim.doc!: Culture and exhibitions / temporary rental / film or drama work; genre: fantasy (there may be others); medium: film; style: animation, documentary (complete)",
+   "summaryKo": "8c:cx-rn-dvid;g=fan+;m=film;st=anim.doc!: 문화·전시 / 기간 임대 / 영화·드라마 작품; 장르: 판타지 (더 있을 수 있음); 매체: 영화(단편 포함); 표현 양식: 애니메이션, 다큐멘터리 (전부)"
+  },
+  {
+   "id": "syn-008",
+   "synthetic": true,
+   "name": "Synthetic: Untitled Pilot Reel",
+   "recordState": "provisional",
+   "code": "8c:cx-uk-dvid;g=?;m=serie;st=live!",
+   "facetSet": "video-work",
+   "summaryEn": "8c:cx-uk-dvid;g=?;m=serie;st=live!: Culture and exhibitions / UNKNOWN / film or drama work; genre: unknown; medium: series; style: live-action fiction (complete)",
+   "summaryKo": "8c:cx-uk-dvid;g=?;m=serie;st=live!: 문화·전시 / 거래형태 미확인 / 영화·드라마 작품; 장르: 미확인; 매체: 드라마·시리즈; 표현 양식: 실사 극 (전부)"
+  },
+  {
+   "id": "syn-009",
+   "synthetic": true,
+   "name": "Synthetic: Moss Lantern Night",
+   "recordState": "pending-review",
+   "code": "8c:cx-tk-eflm;g=fan.rom+",
+   "facetSet": "screening",
+   "summaryEn": "8c:cx-tk-eflm;g=fan.rom+: Culture and exhibitions / admission ticket / cinema screening; genre: fantasy, romance (there may be others)",
+   "summaryKo": "8c:cx-tk-eflm;g=fan.rom+: 문화·전시 / 입장권 / 영화 상영; 장르: 판타지, 로맨스 (더 있을 수 있음)"
+  },
+  {
+   "id": "syn-010",
+   "synthetic": true,
+   "name": "Synthetic: River Clock Matinee",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:cx-di-eflm;g=com!;st=anim!",
+   "facetSet": "screening",
+   "summaryEn": "8c:cx-di-eflm;g=com!;st=anim!: Culture and exhibitions / promotion/discovery only / cinema screening; genre: comedy (complete); style: animation (complete)",
+   "summaryKo": "8c:cx-di-eflm;g=com!;st=anim!: 문화·전시 / 홍보·탐색 / 영화 상영; 장르: 코미디 (전부); 표현 양식: 애니메이션 (전부)"
+  },
+  {
+   "id": "syn-011",
+   "synthetic": true,
+   "name": "Synthetic: Stone Archive Session",
+   "recordState": "provisional",
+   "code": "8c:cx-tk-eflm;g=~;st=doc!",
+   "facetSet": "screening",
+   "summaryEn": "8c:cx-tk-eflm;g=~;st=doc!: Culture and exhibitions / admission ticket / cinema screening; genre: not applicable; style: documentary (complete)",
+   "summaryKo": "8c:cx-tk-eflm;g=~;st=doc!: 문화·전시 / 입장권 / 영화 상영; 장르: 해당 없음; 표현 양식: 다큐멘터리 (전부)"
+  },
+  {
+   "id": "syn-012",
+   "synthetic": true,
+   "name": "Synthetic: Blue Stair Quartet",
+   "recordState": "pending-review",
+   "code": "8c:mx-tk-econ;g=jazz!",
+   "facetSet": "music",
+   "summaryEn": "8c:mx-tk-econ;g=jazz!: Music and performances / admission ticket / live concert; music genre: jazz (complete)",
+   "summaryKo": "8c:mx-tk-econ;g=jazz!: 음악·공연 / 입장권 / 라이브 콘서트; 음악 장르: 재즈 (전부)"
+  },
+  {
+   "id": "syn-013",
+   "synthetic": true,
+   "name": "Synthetic: Glass Orchard Catalog",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:mx-su-dmus;g=elec.pop+",
+   "facetSet": "music",
+   "summaryEn": "8c:mx-su-dmus;g=elec.pop+: Music and performances / recurring subscription / recorded music catalog; music genre: electronic, pop (there may be others)",
+   "summaryKo": "8c:mx-su-dmus;g=elec.pop+: 음악·공연 / 정기 접근권 / 녹음 음악 카탈로그; 음악 장르: 일렉트로닉, 팝·가요 (더 있을 수 있음)"
+  },
+  {
+   "id": "syn-014",
+   "synthetic": true,
+   "name": "Synthetic: Northwind Tapes",
+   "recordState": "provisional",
+   "code": "8c:mx-di-dmus;g=folk.rock!",
+   "facetSet": "music",
+   "summaryEn": "8c:mx-di-dmus;g=folk.rock!: Music and performances / promotion/discovery only / recorded music catalog; music genre: folk and traditional, rock and metal (complete)",
+   "summaryKo": "8c:mx-di-dmus;g=folk.rock!: 음악·공연 / 홍보·탐색 / 녹음 음악 카탈로그; 음악 장르: 포크·국악·전통, 록·메탈 (전부)"
+  },
+  {
+   "id": "syn-015",
+   "synthetic": true,
+   "name": "Synthetic: Hill Drum Ensemble",
+   "recordState": "pending-review",
+   "code": "8c:mx-di-econ;g=clas.ost+",
+   "facetSet": "music",
+   "summaryEn": "8c:mx-di-econ;g=clas.ost+: Music and performances / promotion/discovery only / live concert; music genre: classical, soundtrack (there may be others)",
+   "summaryKo": "8c:mx-di-econ;g=clas.ost+: 음악·공연 / 홍보·탐색 / 라이브 콘서트; 음악 장르: 클래식, OST (더 있을 수 있음)"
+  },
+  {
+   "id": "syn-016",
+   "synthetic": true,
+   "name": "Synthetic: The Borrowed Umbrella",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:cx-tk-eprf;f=play",
+   "facetSet": "stage",
+   "summaryEn": "8c:cx-tk-eprf;f=play: Culture and exhibitions / admission ticket / staged performance; performance form: play",
+   "summaryKo": "8c:cx-tk-eprf;f=play: 문화·전시 / 입장권 / 무대 공연; 공연 형식: 연극"
+  },
+  {
+   "id": "syn-017",
+   "synthetic": true,
+   "name": "Synthetic: Tin Moon",
+   "recordState": "pending-review",
+   "code": "8c:cx-tk-eprf;f=musi",
+   "facetSet": "stage",
+   "summaryEn": "8c:cx-tk-eprf;f=musi: Culture and exhibitions / admission ticket / staged performance; performance form: musical",
+   "summaryKo": "8c:cx-tk-eprf;f=musi: 문화·전시 / 입장권 / 무대 공연; 공연 형식: 뮤지컬"
+  },
+  {
+   "id": "syn-018",
+   "synthetic": true,
+   "name": "Synthetic: Corner Mic Hour",
+   "recordState": "provisional",
+   "code": "8c:cx-di-eprf;f=stnd",
+   "facetSet": "stage",
+   "summaryEn": "8c:cx-di-eprf;f=stnd: Culture and exhibitions / promotion/discovery only / staged performance; performance form: stand-up comedy",
+   "summaryKo": "8c:cx-di-eprf;f=stnd: 문화·전시 / 홍보·탐색 / 무대 공연; 공연 형식: 스탠드업 코미디"
+  },
+  {
+   "id": "syn-019",
+   "synthetic": true,
+   "name": "Synthetic: Second Floor Bakery",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:px-su-dwtn;g=com.slif!",
+   "facetSet": "serial",
+   "summaryEn": "8c:px-su-dwtn;g=com.slif!: Publishing and books / recurring subscription / webtoon; genre: comedy, slice of life (complete)",
+   "summaryKo": "8c:px-su-dwtn;g=com.slif!: 출판·도서 / 정기 접근권 / 웹툰; 장르: 코미디, 일상 (전부)"
+  },
+  {
+   "id": "syn-020",
+   "synthetic": true,
+   "name": "Synthetic: Ash Court Ledger",
+   "recordState": "pending-review",
+   "code": "8c:px-li-dwnv;g=fan.rom+",
+   "facetSet": "serial",
+   "summaryEn": "8c:px-li-dwnv;g=fan.rom+: Publishing and books / usage license / web novel; genre: fantasy, romance (there may be others)",
+   "summaryKo": "8c:px-li-dwnv;g=fan.rom+: 출판·도서 / 사용허락 / 웹소설; 장르: 판타지, 로맨스 (더 있을 수 있음)"
+  },
+  {
+   "id": "syn-021",
+   "synthetic": true,
+   "name": "Synthetic: Signal at Dusk",
+   "recordState": "provisional",
+   "code": "8c:px-rn-dwtn;g=mys!",
+   "facetSet": "serial",
+   "summaryEn": "8c:px-rn-dwtn;g=mys!: Publishing and books / temporary rental / webtoon; genre: mystery and thriller (complete)",
+   "summaryKo": "8c:px-rn-dwtn;g=mys!: 출판·도서 / 기간 임대 / 웹툰; 장르: 미스터리·스릴러 (전부)"
+  },
+  {
+   "id": "syn-022",
+   "synthetic": true,
+   "name": "Synthetic: Draft Serial Seven",
+   "recordState": "provisional",
+   "code": "8c:px-uk-dwnv;g=?",
+   "facetSet": "serial",
+   "summaryEn": "8c:px-uk-dwnv;g=?: Publishing and books / UNKNOWN / web novel; genre: unknown",
+   "summaryKo": "8c:px-uk-dwnv;g=?: 출판·도서 / 거래형태 미확인 / 웹소설; 장르: 미확인"
+  },
+  {
+   "id": "syn-023",
+   "synthetic": true,
+   "name": "Synthetic: A Field Guide to Invented Ferns",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:px-li-dbok;f=nonf;g=~",
+   "facetSet": "book",
+   "summaryEn": "8c:px-li-dbok;f=nonf;g=~: Publishing and books / usage license / electronic book; book form: nonfiction; fiction genre: not applicable",
+   "summaryKo": "8c:px-li-dbok;f=nonf;g=~: 출판·도서 / 사용허락 / 전자책; 글 형식: 교양·실용; 서사 장르: 해당 없음"
+  },
+  {
+   "id": "syn-024",
+   "synthetic": true,
+   "name": "Synthetic: The Cartographer of Nowhere",
+   "recordState": "pending-review",
+   "code": "8c:px-sa-pbok;f=novel;g=fan.mys+",
+   "facetSet": "book",
+   "summaryEn": "8c:px-sa-pbok;f=novel;g=fan.mys+: Publishing and books / ownership sale / printed book; book form: novel; fiction genre: fantasy, mystery and thriller (there may be others)",
+   "summaryKo": "8c:px-sa-pbok;f=novel;g=fan.mys+: 출판·도서 / 소유권 판매 / 종이책; 글 형식: 소설; 서사 장르: 판타지, 미스터리·스릴러 (더 있을 수 있음)"
+  },
+  {
+   "id": "syn-025",
+   "synthetic": true,
+   "name": "Synthetic: Margins and Mornings",
+   "recordState": "provisional",
+   "code": "8c:px-sa-pbok;f=essay",
+   "facetSet": "book",
+   "summaryEn": "8c:px-sa-pbok;f=essay: Publishing and books / ownership sale / printed book; book form: essay",
+   "summaryKo": "8c:px-sa-pbok;f=essay: 출판·도서 / 소유권 판매 / 종이책; 글 형식: 에세이"
+  },
+  {
+   "id": "syn-026",
+   "synthetic": true,
+   "name": "Synthetic: Panel Practice",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:px-li-dbok;f=comic;g=com!",
+   "facetSet": "book",
+   "summaryEn": "8c:px-li-dbok;f=comic;g=com!: Publishing and books / usage license / electronic book; book form: comics; fiction genre: comedy (complete)",
+   "summaryKo": "8c:px-li-dbok;f=comic;g=com!: 출판·도서 / 사용허락 / 전자책; 글 형식: 만화; 서사 장르: 코미디 (전부)"
+  },
+  {
+   "id": "syn-027",
+   "synthetic": true,
+   "name": "Synthetic: Juniper Table",
+   "recordState": "pending-review",
+   "code": "8c:fx-rs-sdin;cu=kor!;sf=tbl!",
+   "facetSet": "restaurant",
+   "summaryEn": "8c:fx-rs-sdin;cu=kor!;sf=tbl!: Food and dining / reservation / restaurant dining service; cuisine: Korean (complete); serving form: table service (complete)",
+   "summaryKo": "8c:fx-rs-sdin;cu=kor!;sf=tbl!: 식품·외식 / 예약 요청 / 식당 식사 제공 서비스; 요리 계열: 한식 (전부); 제공 형태: 테이블 서비스 (전부)"
+  },
+  {
+   "id": "syn-028",
+   "synthetic": true,
+   "name": "Synthetic: Amber Counter",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:fx-sv-sdin;cu=jpn+;sf=cnt.crs!",
+   "facetSet": "restaurant",
+   "summaryEn": "8c:fx-sv-sdin;cu=jpn+;sf=cnt.crs!: Food and dining / performed service / restaurant dining service; cuisine: Japanese (there may be others); serving form: counter seating, course meal (complete)",
+   "summaryKo": "8c:fx-sv-sdin;cu=jpn+;sf=cnt.crs!: 식품·외식 / 용역 제공 / 식당 식사 제공 서비스; 요리 계열: 일식 (더 있을 수 있음); 제공 형태: 카운터·바 좌석, 코스 (전부)"
+  },
+  {
+   "id": "syn-029",
+   "synthetic": true,
+   "name": "Synthetic: Harbor Spread",
+   "recordState": "provisional",
+   "code": "8c:fx-di-sdin;cu=sea.wst!;sf=buf+",
+   "facetSet": "restaurant",
+   "summaryEn": "8c:fx-di-sdin;cu=sea.wst!;sf=buf+: Food and dining / promotion/discovery only / restaurant dining service; cuisine: Southeast Asian, Western (complete); serving form: buffet (there may be others)",
+   "summaryKo": "8c:fx-di-sdin;cu=sea.wst!;sf=buf+: 식품·외식 / 홍보·탐색 / 식당 식사 제공 서비스; 요리 계열: 동남아, 양식 (전부); 제공 형태: 뷔페 (더 있을 수 있음)"
+  },
+  {
+   "id": "syn-030",
+   "synthetic": true,
+   "name": "Synthetic: Weeknight Stew Box",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:fx-sa-pmea;cu=kor!;rs=heat",
+   "facetSet": "prepared-meal",
+   "summaryEn": "8c:fx-sa-pmea;cu=kor!;rs=heat: Food and dining / ownership sale / prepared meal product; cuisine: Korean (complete); readiness: reheat before eating",
+   "summaryKo": "8c:fx-sa-pmea;cu=kor!;rs=heat: 식품·외식 / 소유권 판매 / 조리된 식사 상품; 요리 계열: 한식 (전부); 섭취 준비: 데워 먹기"
+  },
+  {
+   "id": "syn-031",
+   "synthetic": true,
+   "name": "Synthetic: Field Lunch Bowl",
+   "recordState": "pending-review",
+   "code": "8c:fx-sa-pmea;cu=mex.wst+;rs=rdy",
+   "facetSet": "prepared-meal",
+   "summaryEn": "8c:fx-sa-pmea;cu=mex.wst+;rs=rdy: Food and dining / ownership sale / prepared meal product; cuisine: Mexican and Latin American, Western (there may be others); readiness: ready to eat",
+   "summaryKo": "8c:fx-sa-pmea;cu=mex.wst+;rs=rdy: 식품·외식 / 소유권 판매 / 조리된 식사 상품; 요리 계열: 멕시코·중남미, 양식 (더 있을 수 있음); 섭취 준비: 바로 먹기"
+  },
+  {
+   "id": "syn-032",
+   "synthetic": true,
+   "name": "Synthetic: Trial Dumpling Tray",
+   "recordState": "provisional",
+   "code": "8c:fx-sa-pmea;cu=chn!",
+   "facetSet": "prepared-meal",
+   "summaryEn": "8c:fx-sa-pmea;cu=chn!: Food and dining / ownership sale / prepared meal product; cuisine: Chinese (complete)",
+   "summaryKo": "8c:fx-sa-pmea;cu=chn!: 식품·외식 / 소유권 판매 / 조리된 식사 상품; 요리 계열: 중식 (전부)"
+  },
+  {
+   "id": "syn-033",
+   "synthetic": true,
+   "name": "Synthetic: Cloud Oat Crackers",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:fx-sa-ppkg;c=snack;st=amb",
+   "facetSet": "packaged-food",
+   "summaryEn": "8c:fx-sa-ppkg;c=snack;st=amb: Food and dining / ownership sale / packaged food; food group: snack; storage class: ambient",
+   "summaryKo": "8c:fx-sa-ppkg;c=snack;st=amb: 식품·외식 / 소유권 판매 / 포장 식품; 식품군: 과자·간식; 보관: 상온"
+  },
+  {
+   "id": "syn-034",
+   "synthetic": true,
+   "name": "Synthetic: North Barn Yogurt",
+   "recordState": "pending-review",
+   "code": "8c:fx-sa-ppkg;c=dairy;st=chl",
+   "facetSet": "packaged-food",
+   "summaryEn": "8c:fx-sa-ppkg;c=dairy;st=chl: Food and dining / ownership sale / packaged food; food group: dairy; storage class: chilled",
+   "summaryKo": "8c:fx-sa-ppkg;c=dairy;st=chl: 식품·외식 / 소유권 판매 / 포장 식품; 식품군: 유제품; 보관: 냉장"
+  },
+  {
+   "id": "syn-035",
+   "synthetic": true,
+   "name": "Synthetic: Sample Sauce Jar",
+   "recordState": "provisional",
+   "code": "8c:fx-sa-ppkg;c=sauce",
+   "facetSet": "packaged-food",
+   "summaryEn": "8c:fx-sa-ppkg;c=sauce: Food and dining / ownership sale / packaged food; food group: seasoning and sauce",
+   "summaryKo": "8c:fx-sa-ppkg;c=sauce: 식품·외식 / 소유권 판매 / 포장 식품; 식품군: 양념·소스"
+  },
+  {
+   "id": "syn-036",
+   "synthetic": true,
+   "name": "Synthetic: Fold Line Bookcase",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:hx-sa-pshf;m=wood!;u=book!",
+   "facetSet": "shelf",
+   "summaryEn": "8c:hx-sa-pshf;m=wood!;u=book!: Home and furnishings / ownership sale / furniture shelf; material: wood (complete); use: books (complete)",
+   "summaryKo": "8c:hx-sa-pshf;m=wood!;u=book!: 가정·가구 / 소유권 판매 / 가구 선반; 재질: 목재(가공목 포함) (전부); 용도: 책장 (전부)"
+  },
+  {
+   "id": "syn-037",
+   "synthetic": true,
+   "name": "Synthetic: Rail Kitchen Rack",
+   "recordState": "pending-review",
+   "code": "8c:hx-sa-pshf;m=metal.plas+;u=kitc!",
+   "facetSet": "shelf",
+   "summaryEn": "8c:hx-sa-pshf;m=metal.plas+;u=kitc!: Home and furnishings / ownership sale / furniture shelf; material: metal, plastic (there may be others); use: kitchen (complete)",
+   "summaryKo": "8c:hx-sa-pshf;m=metal.plas+;u=kitc!: 가정·가구 / 소유권 판매 / 가구 선반; 재질: 금속, 플라스틱 (더 있을 수 있음); 용도: 주방 (전부)"
+  },
+  {
+   "id": "syn-038",
+   "synthetic": true,
+   "name": "Synthetic: Loan Display Stand",
+   "recordState": "provisional",
+   "code": "8c:hx-rn-pshf;u=disp.stor+",
+   "facetSet": "shelf",
+   "summaryEn": "8c:hx-rn-pshf;u=disp.stor+: Home and furnishings / temporary rental / furniture shelf; use: display, general storage (there may be others)",
+   "summaryKo": "8c:hx-rn-pshf;u=disp.stor+: 가정·가구 / 기간 임대 / 가구 선반; 용도: 진열, 수납 (더 있을 수 있음)"
+  },
+  {
+   "id": "syn-039",
+   "synthetic": true,
+   "name": "Synthetic: Meadow Runner",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:ax-sa-psho;au=adult;ct=wom;u=run!",
+   "facetSet": "footwear",
+   "summaryEn": "8c:ax-sa-psho;au=adult;ct=wom;u=run!: Apparel / ownership sale / footwear; age group: adult; cut: women; use: running (complete)",
+   "summaryKo": "8c:ax-sa-psho;au=adult;ct=wom;u=run!: 의류·신발 / 소유권 판매 / 신발; 연령군: 성인; 성별 구분: 여성; 용도: 러닝 (전부)"
+  },
+  {
+   "id": "syn-040",
+   "synthetic": true,
+   "name": "Synthetic: Ridge Step Junior",
+   "recordState": "pending-review",
+   "code": "8c:ax-sa-psho;au=child;u=hike+",
+   "facetSet": "footwear",
+   "summaryEn": "8c:ax-sa-psho;au=child;u=hike+: Apparel / ownership sale / footwear; age group: child; use: hiking (there may be others)",
+   "summaryKo": "8c:ax-sa-psho;au=child;u=hike+: 의류·신발 / 소유권 판매 / 신발; 연령군: 아동; 용도: 등산 (더 있을 수 있음)"
+  },
+  {
+   "id": "syn-041",
+   "synthetic": true,
+   "name": "Synthetic: Plain Office Lace",
+   "recordState": "provisional",
+   "code": "8c:ax-sa-psho;ct=uni;u=casu.form!",
+   "facetSet": "footwear",
+   "summaryEn": "8c:ax-sa-psho;ct=uni;u=casu.form!: Apparel / ownership sale / footwear; cut: unisex; use: casual, formal (complete)",
+   "summaryKo": "8c:ax-sa-psho;ct=uni;u=casu.form!: 의류·신발 / 소유권 판매 / 신발; 성별 구분: 공용; 용도: 일상, 정장 (전부)"
+  },
+  {
+   "id": "syn-042",
+   "synthetic": true,
+   "name": "Synthetic: Harbor Shell Jacket",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:ax-sa-pclo;au=adult;ct=uni;gt=outer;u=casu+",
+   "facetSet": "clothing",
+   "summaryEn": "8c:ax-sa-pclo;au=adult;ct=uni;gt=outer;u=casu+: Apparel / ownership sale / clothing garment; age group: adult; cut: unisex; garment type: outerwear; use: casual (there may be others)",
+   "summaryKo": "8c:ax-sa-pclo;au=adult;ct=uni;gt=outer;u=casu+: 의류·신발 / 소유권 판매 / 의류; 연령군: 성인; 성별 구분: 공용; 의류 종류: 아우터; 용도: 일상 (더 있을 수 있음)"
+  },
+  {
+   "id": "syn-043",
+   "synthetic": true,
+   "name": "Synthetic: Loop Knit Top",
+   "recordState": "pending-review",
+   "code": "8c:ax-rn-pclo;gt=top",
+   "facetSet": "clothing",
+   "summaryEn": "8c:ax-rn-pclo;gt=top: Apparel / temporary rental / clothing garment; garment type: top",
+   "summaryKo": "8c:ax-rn-pclo;gt=top: 의류·신발 / 기간 임대 / 의류; 의류 종류: 상의"
+  },
+  {
+   "id": "syn-044",
+   "synthetic": true,
+   "name": "Synthetic: Sample Sleep Set",
+   "recordState": "provisional",
+   "code": "8c:ax-uk-pclo;au=child;gt=innr",
+   "facetSet": "clothing",
+   "summaryEn": "8c:ax-uk-pclo;au=child;gt=innr: Apparel / UNKNOWN / clothing garment; age group: child; garment type: underwear and sleepwear",
+   "summaryKo": "8c:ax-uk-pclo;au=child;gt=innr: 의류·신발 / 거래형태 미확인 / 의류; 연령군: 아동; 의류 종류: 속옷·잠옷"
+  },
+  {
+   "id": "syn-045",
+   "synthetic": true,
+   "name": "Synthetic: Stage Suit Listing",
+   "recordState": "provisional",
+   "code": "8c:ax-di-pclo;gt=suit;u=form.work!",
+   "facetSet": "clothing",
+   "summaryEn": "8c:ax-di-pclo;gt=suit;u=form.work!: Apparel / promotion/discovery only / clothing garment; garment type: suit; use: formal, work (complete)",
+   "summaryKo": "8c:ax-di-pclo;gt=suit;u=form.work!: 의류·신발 / 홍보·탐색 / 의류; 의류 종류: 정장 세트; 용도: 격식, 근무 (전부)"
+  },
+  {
+   "id": "syn-046",
+   "synthetic": true,
+   "name": "Synthetic: Pebble NVMe Drive",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:ex-sa-pssd;if=nvme!;md=ssd",
+   "facetSet": "storage",
+   "summaryEn": "8c:ex-sa-pssd;if=nvme!;md=ssd: Electronics and computing hardware / ownership sale / computer storage component; interface: NVMe (complete); medium: solid state drive",
+   "summaryKo": "8c:ex-sa-pssd;if=nvme!;md=ssd: 전자·컴퓨터 하드웨어 / 소유권 판매 / 컴퓨터 저장장치; 접속 규격: NVMe (전부); 저장 매체: SSD"
+  },
+  {
+   "id": "syn-047",
+   "synthetic": true,
+   "name": "Synthetic: Archive Spinner",
+   "recordState": "pending-review",
+   "code": "8c:ex-sa-pssd;if=sata.usb!;md=hdd",
+   "facetSet": "storage",
+   "summaryEn": "8c:ex-sa-pssd;if=sata.usb!;md=hdd: Electronics and computing hardware / ownership sale / computer storage component; interface: SATA, USB (complete); medium: hard disk",
+   "summaryKo": "8c:ex-sa-pssd;if=sata.usb!;md=hdd: 전자·컴퓨터 하드웨어 / 소유권 판매 / 컴퓨터 저장장치; 접속 규격: SATA, USB (전부); 저장 매체: HDD"
+  },
+  {
+   "id": "syn-048",
+   "synthetic": true,
+   "name": "Synthetic: Camp Card",
+   "recordState": "provisional",
+   "code": "8c:ex-sa-pssd;if=sd!;md=card",
+   "facetSet": "storage",
+   "summaryEn": "8c:ex-sa-pssd;if=sd!;md=card: Electronics and computing hardware / ownership sale / computer storage component; interface: SD family (complete); medium: memory card",
+   "summaryKo": "8c:ex-sa-pssd;if=sd!;md=card: 전자·컴퓨터 하드웨어 / 소유권 판매 / 컴퓨터 저장장치; 접속 규격: SD 계열 (전부); 저장 매체: 메모리카드"
+  },
+  {
+   "id": "syn-049",
+   "synthetic": true,
+   "name": "Synthetic: Unlabeled Sample Unit",
+   "recordState": "provisional",
+   "code": "8c:ex-sa-pssd;if=usb+;md=?",
+   "facetSet": "storage",
+   "summaryEn": "8c:ex-sa-pssd;if=usb+;md=?: Electronics and computing hardware / ownership sale / computer storage component; interface: USB (there may be others); medium: unknown",
+   "summaryKo": "8c:ex-sa-pssd;if=usb+;md=?: 전자·컴퓨터 하드웨어 / 소유권 판매 / 컴퓨터 저장장치; 접속 규격: USB (더 있을 수 있음); 저장 매체: 미확인"
+  },
+  {
+   "id": "syn-050",
+   "synthetic": true,
+   "name": "Synthetic: Willow Hair Room",
+   "recordState": "pending-review",
+   "code": "8c:bx-rs-sprs;sk=hair!",
+   "facetSet": "personal-care",
+   "summaryEn": "8c:bx-rs-sprs;sk=hair!: Beauty and personal care / reservation / personal care service; service kind: hair (complete)",
+   "summaryKo": "8c:bx-rs-sprs;sk=hair!: 미용·퍼스널케어 / 예약 요청 / 미용·개인관리 서비스; 서비스 종류: 헤어 (전부)"
+  },
+  {
+   "id": "syn-051",
+   "synthetic": true,
+   "name": "Synthetic: Tidy Nail Desk",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:bx-ap-sprs;sk=lash.nail+",
+   "facetSet": "personal-care",
+   "summaryEn": "8c:bx-ap-sprs;sk=lash.nail+: Beauty and personal care / appointment / personal care service; service kind: lash and brow, nail (there may be others)",
+   "summaryKo": "8c:bx-ap-sprs;sk=lash.nail+: 미용·퍼스널케어 / 상담·방문 예약 요청 / 미용·개인관리 서비스; 서비스 종류: 속눈썹·눈썹, 네일 (더 있을 수 있음)"
+  },
+  {
+   "id": "syn-052",
+   "synthetic": true,
+   "name": "Synthetic: Calm Corner",
+   "recordState": "provisional",
+   "code": "8c:bx-sv-sprs;sk=mass.skin!",
+   "facetSet": "personal-care",
+   "summaryEn": "8c:bx-sv-sprs;sk=mass.skin!: Beauty and personal care / performed service / personal care service; service kind: non-medical massage, non-medical skin care (complete)",
+   "summaryKo": "8c:bx-sv-sprs;sk=mass.skin!: 미용·퍼스널케어 / 용역 제공 / 미용·개인관리 서비스; 서비스 종류: 비의료 마사지, 피부 관리(비의료) (전부)"
+  },
+  {
+   "id": "syn-053",
+   "synthetic": true,
+   "name": "Synthetic: Makeup Listing Draft",
+   "recordState": "provisional",
+   "code": "8c:bx-di-sprs;sk=makup+",
+   "facetSet": "personal-care",
+   "summaryEn": "8c:bx-di-sprs;sk=makup+: Beauty and personal care / promotion/discovery only / personal care service; service kind: makeup (there may be others)",
+   "summaryKo": "8c:bx-di-sprs;sk=makup+: 미용·퍼스널케어 / 홍보·탐색 / 미용·개인관리 서비스; 서비스 종류: 메이크업 (더 있을 수 있음)"
+  },
+  {
+   "id": "syn-054",
+   "synthetic": true,
+   "name": "Synthetic: Lane Commuter E1",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:tx-sa-pbik;fd=n;u=city",
+   "facetSet": "ebike",
+   "summaryEn": "8c:tx-sa-pbik;fd=n;u=city: Transport and logistics / ownership sale / electric bicycle; foldable: no; use: city",
+   "summaryKo": "8c:tx-sa-pbik;fd=n;u=city: 교통·운송 / 소유권 판매 / 전기자전거; 접이식: 아니오; 용도: 도심·출퇴근"
+  },
+  {
+   "id": "syn-055",
+   "synthetic": true,
+   "name": "Synthetic: Pocket Folder E2",
+   "recordState": "pending-review",
+   "code": "8c:tx-rn-pbik;fd=y;u=?",
+   "facetSet": "ebike",
+   "summaryEn": "8c:tx-rn-pbik;fd=y;u=?: Transport and logistics / temporary rental / electric bicycle; foldable: yes; use: unknown",
+   "summaryKo": "8c:tx-rn-pbik;fd=y;u=?: 교통·운송 / 기간 임대 / 전기자전거; 접이식: 예; 용도: 미확인"
+  },
+  {
+   "id": "syn-056",
+   "synthetic": true,
+   "name": "Synthetic: Crate Hauler E3",
+   "recordState": "provisional",
+   "code": "8c:tx-uk-pbik;u=cargo",
+   "facetSet": "ebike",
+   "summaryEn": "8c:tx-uk-pbik;u=cargo: Transport and logistics / UNKNOWN / electric bicycle; use: cargo",
+   "summaryKo": "8c:tx-uk-pbik;u=cargo: 교통·운송 / 거래형태 미확인 / 전기자전거; 용도: 화물"
+  },
+  {
+   "id": "syn-057",
+   "synthetic": true,
+   "name": "Synthetic: Fictional Coast Express",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:tx-tr-srai;rc=hsr",
+   "facetSet": "rail",
+   "summaryEn": "8c:tx-tr-srai;rc=hsr: Transport and logistics / transport ticket / rail passenger journey; rail class: high-speed",
+   "summaryKo": "8c:tx-tr-srai;rc=hsr: 교통·운송 / 이동 승차권 / 철도 여객 이동; 철도 등급: 고속철"
+  },
+  {
+   "id": "syn-058",
+   "synthetic": true,
+   "name": "Synthetic: Valley Line Service",
+   "recordState": "pending-review",
+   "code": "8c:tx-tr-srai;rc=intc",
+   "facetSet": "rail",
+   "summaryEn": "8c:tx-tr-srai;rc=intc: Transport and logistics / transport ticket / rail passenger journey; rail class: intercity",
+   "summaryKo": "8c:tx-tr-srai;rc=intc: 교통·운송 / 이동 승차권 / 철도 여객 이동; 철도 등급: 일반 장거리"
+  },
+  {
+   "id": "syn-059",
+   "synthetic": true,
+   "name": "Synthetic: Loop Metro Ride",
+   "recordState": "provisional",
+   "code": "8c:tx-tr-srai;rc=urbn",
+   "facetSet": "rail",
+   "summaryEn": "8c:tx-tr-srai;rc=urbn: Transport and logistics / transport ticket / rail passenger journey; rail class: urban and commuter",
+   "summaryKo": "8c:tx-tr-srai;rc=urbn: 교통·운송 / 이동 승차권 / 철도 여객 이동; 철도 등급: 도시·광역철도"
+  },
+  {
+   "id": "syn-060",
+   "synthetic": true,
+   "name": "Synthetic: Green Door Cab",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:tx-rs-stax;vc=std!",
+   "facetSet": "taxi",
+   "summaryEn": "8c:tx-rs-stax;vc=std!: Transport and logistics / reservation / chauffeured taxi ride; vehicle class: standard (complete)",
+   "summaryKo": "8c:tx-rs-stax;vc=std!: 교통·운송 / 예약 요청 / 택시 여객 이동; 차량 유형: 일반 (전부)"
+  },
+  {
+   "id": "syn-061",
+   "synthetic": true,
+   "name": "Synthetic: Ramp Van Service",
+   "recordState": "pending-review",
+   "code": "8c:tx-sv-stax;vc=large.whch+",
+   "facetSet": "taxi",
+   "summaryEn": "8c:tx-sv-stax;vc=large.whch+: Transport and logistics / performed service / chauffeured taxi ride; vehicle class: large capacity, wheelchair accessible (there may be others)",
+   "summaryKo": "8c:tx-sv-stax;vc=large.whch+: 교통·운송 / 용역 제공 / 택시 여객 이동; 차량 유형: 대형·승합, 휠체어 탑승 (더 있을 수 있음)"
+  },
+  {
+   "id": "syn-062",
+   "synthetic": true,
+   "name": "Synthetic: Evening Sedan Listing",
+   "recordState": "provisional",
+   "code": "8c:tx-di-stax;vc=prem+",
+   "facetSet": "taxi",
+   "summaryEn": "8c:tx-di-stax;vc=prem+: Transport and logistics / promotion/discovery only / chauffeured taxi ride; vehicle class: premium (there may be others)",
+   "summaryKo": "8c:tx-di-stax;vc=prem+: 교통·운송 / 홍보·탐색 / 택시 여객 이동; 차량 유형: 고급 (더 있을 수 있음)"
+  },
+  {
+   "id": "syn-063",
+   "synthetic": true,
+   "name": "Synthetic: Paper Crane Courier",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:tx-sv-sdel;cg=docs.prcl!;rg=dom!",
+   "facetSet": "delivery",
+   "summaryEn": "8c:tx-sv-sdel;cg=docs.prcl!;rg=dom!: Transport and logistics / performed service / parcel delivery work; cargo kind: documents, parcel (complete); range: domestic (complete)",
+   "summaryKo": "8c:tx-sv-sdel;cg=docs.prcl!;rg=dom!: 교통·운송 / 용역 제공 / 택배 배송 용역; 화물 종류: 서류, 일반 소포 (전부); 배송 범위: 국내 (전부)"
+  },
+  {
+   "id": "syn-064",
+   "synthetic": true,
+   "name": "Synthetic: Cold Route Sample",
+   "recordState": "pending-review",
+   "code": "8c:tx-sv-sdel;cg=cold+;rg=dom.intl!",
+   "facetSet": "delivery",
+   "summaryEn": "8c:tx-sv-sdel;cg=cold+;rg=dom.intl!: Transport and logistics / performed service / parcel delivery work; cargo kind: temperature-controlled (there may be others); range: domestic, international (complete)",
+   "summaryKo": "8c:tx-sv-sdel;cg=cold+;rg=dom.intl!: 교통·운송 / 용역 제공 / 택배 배송 용역; 화물 종류: 냉장·냉동 (더 있을 수 있음); 배송 범위: 국내, 국제 (전부)"
+  },
+  {
+   "id": "syn-065",
+   "synthetic": true,
+   "name": "Synthetic: Big Parcel Draft",
+   "recordState": "provisional",
+   "code": "8c:tx-sv-sdel;rg=intl+",
+   "facetSet": "delivery",
+   "summaryEn": "8c:tx-sv-sdel;rg=intl+: Transport and logistics / performed service / parcel delivery work; range: international (there may be others)",
+   "summaryKo": "8c:tx-sv-sdel;rg=intl+: 교통·운송 / 용역 제공 / 택배 배송 용역; 배송 범위: 국제 (더 있을 수 있음)"
+  },
+  {
+   "id": "syn-066",
+   "synthetic": true,
+   "name": "Synthetic: Three Pines Stay",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:lx-rs-slod;rm=dbl.twin+;st=hotel!",
+   "facetSet": "lodging",
+   "summaryEn": "8c:lx-rs-slod;rm=dbl.twin+;st=hotel!: Lodging / reservation / short-stay lodging service; room type: double, twin (there may be others); stay type: hotel (complete)",
+   "summaryKo": "8c:lx-rs-slod;rm=dbl.twin+;st=hotel!: 숙박 / 예약 요청 / 단기 숙박 서비스; 객실 유형: 더블, 트윈 (더 있을 수 있음); 숙소 유형: 호텔 (전부)"
+  },
+  {
+   "id": "syn-067",
+   "synthetic": true,
+   "name": "Synthetic: Courtyard Tile House",
+   "recordState": "pending-review",
+   "code": "8c:lx-sv-slod;rm=fam!;st=gsth.hanok!",
+   "facetSet": "lodging",
+   "summaryEn": "8c:lx-sv-slod;rm=fam!;st=gsth.hanok!: Lodging / performed service / short-stay lodging service; room type: family (complete); stay type: guesthouse and hostel, hanok (complete)",
+   "summaryKo": "8c:lx-sv-slod;rm=fam!;st=gsth.hanok!: 숙박 / 용역 제공 / 단기 숙박 서비스; 객실 유형: 가족·다인 (전부); 숙소 유형: 게스트하우스·호스텔, 한옥 (전부)"
+  },
+  {
+   "id": "syn-068",
+   "synthetic": true,
+   "name": "Synthetic: Trail Tent Field",
+   "recordState": "provisional",
+   "code": "8c:lx-di-slod;st=camp!",
+   "facetSet": "lodging",
+   "summaryEn": "8c:lx-di-slod;st=camp!: Lodging / promotion/discovery only / short-stay lodging service; stay type: camping (complete)",
+   "summaryKo": "8c:lx-di-slod;st=camp!: 숙박 / 홍보·탐색 / 단기 숙박 서비스; 숙소 유형: 캠핑·글램핑 (전부)"
+  },
+  {
+   "id": "syn-069",
+   "synthetic": true,
+   "name": "Synthetic: Morning Phrase Circle",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:ed-en-slng;dl=onl!;ln=ja!;lv=beg!",
+   "facetSet": "language-course",
+   "summaryEn": "8c:ed-en-slng;dl=onl!;ln=ja!;lv=beg!: Education and training / enrollment / instructor-led language course; delivery mode: online (complete); target language: Japanese (complete); level: beginner (complete)",
+   "summaryKo": "8c:ed-en-slng;dl=onl!;ln=ja!;lv=beg!: 교육·훈련 / 등록·수강 신청 / 강사 진행 언어 강좌; 수업 방식: 온라인 (전부); 학습 언어: 일본어 (전부); 수준: 입문·초급 (전부)"
+  },
+  {
+   "id": "syn-070",
+   "synthetic": true,
+   "name": "Synthetic: Two Tongue Workshop",
+   "recordState": "pending-review",
+   "code": "8c:ed-en-slng;ln=de.fr+",
+   "facetSet": "language-course",
+   "summaryEn": "8c:ed-en-slng;ln=de.fr+: Education and training / enrollment / instructor-led language course; target language: German, French (there may be others)",
+   "summaryKo": "8c:ed-en-slng;ln=de.fr+: 교육·훈련 / 등록·수강 신청 / 강사 진행 언어 강좌; 학습 언어: 독일어, 프랑스어 (더 있을 수 있음)"
+  },
+  {
+   "id": "syn-071",
+   "synthetic": true,
+   "name": "Synthetic: Evening Talk Room",
+   "recordState": "provisional",
+   "code": "8c:ed-en-slng;dl=inp.onl!;ln=ko!;lv=adv.mid!",
+   "facetSet": "language-course",
+   "summaryEn": "8c:ed-en-slng;dl=inp.onl!;ln=ko!;lv=adv.mid!: Education and training / enrollment / instructor-led language course; delivery mode: in person, online (complete); target language: Korean (complete); level: advanced, intermediate (complete)",
+   "summaryKo": "8c:ed-en-slng;dl=inp.onl!;ln=ko!;lv=adv.mid!: 교육·훈련 / 등록·수강 신청 / 강사 진행 언어 강좌; 수업 방식: 대면, 온라인 (전부); 학습 언어: 한국어 (전부); 수준: 고급, 중급 (전부)"
+  },
+  {
+   "id": "syn-072",
+   "synthetic": true,
+   "name": "Synthetic: Clay Bowl Weekend",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:ed-en-sskl;dl=inp!;sb=arts",
+   "facetSet": "skill-course",
+   "summaryEn": "8c:ed-en-sskl;dl=inp!;sb=arts: Education and training / enrollment / instructor-led skill or subject course; delivery mode: in person (complete); subject: art and craft",
+   "summaryKo": "8c:ed-en-sskl;dl=inp!;sb=arts: 교육·훈련 / 등록·수강 신청 / 강사 진행 기술·교과 강좌; 수업 방식: 대면 (전부); 과목: 미술·공예"
+  },
+  {
+   "id": "syn-073",
+   "synthetic": true,
+   "name": "Synthetic: First Script Lab",
+   "recordState": "pending-review",
+   "code": "8c:ed-en-sskl;lv=beg!;sb=code",
+   "facetSet": "skill-course",
+   "summaryEn": "8c:ed-en-sskl;lv=beg!;sb=code: Education and training / enrollment / instructor-led skill or subject course; level: beginner (complete); subject: coding and IT",
+   "summaryKo": "8c:ed-en-sskl;lv=beg!;sb=code: 교육·훈련 / 등록·수강 신청 / 강사 진행 기술·교과 강좌; 수준: 입문·초급 (전부); 과목: 코딩·IT"
+  },
+  {
+   "id": "syn-074",
+   "synthetic": true,
+   "name": "Synthetic: Kitchen Basics Draft",
+   "recordState": "provisional",
+   "code": "8c:ed-di-sskl;sb=cook",
+   "facetSet": "skill-course",
+   "summaryEn": "8c:ed-di-sskl;sb=cook: Education and training / promotion/discovery only / instructor-led skill or subject course; subject: cooking",
+   "summaryKo": "8c:ed-di-sskl;sb=cook: 교육·훈련 / 홍보·탐색 / 강사 진행 기술·교과 강좌; 과목: 요리"
+  },
+  {
+   "id": "syn-075",
+   "synthetic": true,
+   "name": "Synthetic: Sample Clinic General Check",
+   "recordState": "pending-review",
+   "code": "8c:hc-ap-shsc;pg=gen!",
+   "facetSet": "health-screening",
+   "summaryEn": "8c:hc-ap-shsc;pg=gen!: Healthcare / appointment / health screening service; screening program: general (complete)",
+   "summaryKo": "8c:hc-ap-shsc;pg=gen!: 보건·의료 / 상담·방문 예약 요청 / 건강검진 서비스; 검진 범위: 일반 종합 (전부)"
+  },
+  {
+   "id": "syn-076",
+   "synthetic": true,
+   "name": "Synthetic: Sample Work Entry Check",
+   "recordState": "provisional",
+   "code": "8c:hc-sv-shsc;pg=dent.empl+",
+   "facetSet": "health-screening",
+   "summaryEn": "8c:hc-sv-shsc;pg=dent.empl+: Healthcare / performed service / health screening service; screening program: dental, employment (there may be others)",
+   "summaryKo": "8c:hc-sv-shsc;pg=dent.empl+: 보건·의료 / 용역 제공 / 건강검진 서비스; 검진 범위: 구강, 채용·직장 (더 있을 수 있음)"
+  },
+  {
+   "id": "syn-077",
+   "synthetic": true,
+   "name": "Synthetic: Sample Focus Panel",
+   "recordState": "provisional",
+   "code": "8c:hc-di-shsc;pg=targ+",
+   "facetSet": "health-screening",
+   "summaryEn": "8c:hc-di-shsc;pg=targ+: Healthcare / promotion/discovery only / health screening service; screening program: targeted (there may be others)",
+   "summaryKo": "8c:hc-di-shsc;pg=targ+: 보건·의료 / 홍보·탐색 / 건강검진 서비스; 검진 범위: 특정 항목 (더 있을 수 있음)"
+  },
+  {
+   "id": "syn-078",
+   "synthetic": true,
+   "name": "Synthetic: Ledger Pebble",
+   "recordState": "synthetic-reviewed",
+   "code": "8c:sx-su-dsft;fn=acct!;us=biz!",
+   "facetSet": "software",
+   "summaryEn": "8c:sx-su-dsft;fn=acct!;us=biz!: Software and computing applications / recurring subscription / software application resource; function: accounting (complete); intended user: business (complete)",
+   "summaryKo": "8c:sx-su-dsft;fn=acct!;us=biz!: 소프트웨어·컴퓨팅 응용 / 정기 접근권 / 소프트웨어 응용 자원; 업무 기능: 회계·정산 (전부); 대상 사용자: 사업자·조직 (전부)"
+  },
+  {
+   "id": "syn-079",
+   "synthetic": true,
+   "name": "Synthetic: Room Thread",
+   "recordState": "pending-review",
+   "code": "8c:sx-su-dsft;fn=colab.ofc+",
+   "facetSet": "software",
+   "summaryEn": "8c:sx-su-dsft;fn=colab.ofc+: Software and computing applications / recurring subscription / software application resource; function: collaboration, office and documents (there may be others)",
+   "summaryKo": "8c:sx-su-dsft;fn=colab.ofc+: 소프트웨어·컴퓨팅 응용 / 정기 접근권 / 소프트웨어 응용 자원; 업무 기능: 협업·메신저, 문서·업무 (더 있을 수 있음)"
+  },
+  {
+   "id": "syn-080",
+   "synthetic": true,
+   "name": "Synthetic: Pixel Bench",
+   "recordState": "provisional",
+   "code": "8c:sx-di-dsft;fn=media!;us=biz.indv!",
+   "facetSet": "software",
+   "summaryEn": "8c:sx-di-dsft;fn=media!;us=biz.indv!: Software and computing applications / promotion/discovery only / software application resource; function: media creation (complete); intended user: business, individual (complete)",
+   "summaryKo": "8c:sx-di-dsft;fn=media!;us=biz.indv!: 소프트웨어·컴퓨팅 응용 / 홍보·탐색 / 소프트웨어 응용 자원; 업무 기능: 콘텐츠 제작 (전부); 대상 사용자: 사업자·조직, 개인 (전부)"
+  }
+ ]
+}

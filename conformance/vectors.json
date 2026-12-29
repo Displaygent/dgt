@@ -1,0 +1,5708 @@
+{
+ "version": "dgt/0.8-candidate",
+ "revision": "facets-r1",
+ "note": "plain expectations were produced by the draft2 decoder; marked expectations by this reference decoder (regression vectors, not independent proof).",
+ "plain": [
+  {
+   "code": "hx-sa-pshf",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "hx-sa-pshf",
+    "domain": {
+     "code": "hx",
+     "label": "Home and furnishings",
+     "ko": "가정·가구",
+     "definition": "Household furniture and general domestic appliances or appliance work.",
+     "includes": [
+      "Freestanding furniture, household appliances, appliance-specific repairs"
+     ],
+     "excludes": [
+      "Computing/communications equipment",
+      "real-property leases"
+     ]
+    },
+    "engagement": {
+     "code": "sa",
+     "label": "ownership sale",
+     "ko": "소유권 판매",
+     "definition": "Ownership transfer is explicitly offered, not a statement of current availability."
+    },
+    "form": {
+     "code": "p",
+     "label": "physical object",
+     "ko": "실물",
+     "definition": "Transferable tangible item."
+    },
+    "subtype": {
+     "code": "pshf",
+     "label": "furniture shelf",
+     "ko": "가구 선반",
+     "form": "p",
+     "definition": "Freestanding furniture shelf, not construction work.",
+     "engagements": [
+      "sa",
+      "rn"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "hx-rn-pshf",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "hx-rn-pshf",
+    "domain": {
+     "code": "hx",
+     "label": "Home and furnishings",
+     "ko": "가정·가구",
+     "definition": "Household furniture and general domestic appliances or appliance work.",
+     "includes": [
+      "Freestanding furniture, household appliances, appliance-specific repairs"
+     ],
+     "excludes": [
+      "Computing/communications equipment",
+      "real-property leases"
+     ]
+    },
+    "engagement": {
+     "code": "rn",
+     "label": "temporary rental",
+     "ko": "기간 임대",
+     "definition": "Time-limited use with return or expiry; ownership retained by provider."
+    },
+    "form": {
+     "code": "p",
+     "label": "physical object",
+     "ko": "실물",
+     "definition": "Transferable tangible item."
+    },
+    "subtype": {
+     "code": "pshf",
+     "label": "furniture shelf",
+     "ko": "가구 선반",
+     "form": "p",
+     "definition": "Freestanding furniture shelf, not construction work.",
+     "engagements": [
+      "sa",
+      "rn"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "hx-sa-papp",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "hx-sa-papp",
+    "domain": {
+     "code": "hx",
+     "label": "Home and furnishings",
+     "ko": "가정·가구",
+     "definition": "Household furniture and general domestic appliances or appliance work.",
+     "includes": [
+      "Freestanding furniture, household appliances, appliance-specific repairs"
+     ],
+     "excludes": [
+      "Computing/communications equipment",
+      "real-property leases"
+     ]
+    },
+    "engagement": {
+     "code": "sa",
+     "label": "ownership sale",
+     "ko": "소유권 판매",
+     "definition": "Ownership transfer is explicitly offered, not a statement of current availability."
+    },
+    "form": {
+     "code": "p",
+     "label": "physical object",
+     "ko": "실물",
+     "definition": "Transferable tangible item."
+    },
+    "subtype": {
+     "code": "papp",
+     "label": "home appliance",
+     "ko": "가전제품",
+     "form": "p",
+     "definition": "Household-function appliance as tangible good.",
+     "engagements": [
+      "sa"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "hx-sv-sarp",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "hx-sv-sarp",
+    "domain": {
+     "code": "hx",
+     "label": "Home and furnishings",
+     "ko": "가정·가구",
+     "definition": "Household furniture and general domestic appliances or appliance work.",
+     "includes": [
+      "Freestanding furniture, household appliances, appliance-specific repairs"
+     ],
+     "excludes": [
+      "Computing/communications equipment",
+      "real-property leases"
+     ]
+    },
+    "engagement": {
+     "code": "sv",
+     "label": "performed service",
+     "ko": "용역 제공",
+     "definition": "Supply of a performed service is explicitly described; neither the presence nor absence of booking, payment or availability is implied."
+    },
+    "form": {
+     "code": "s",
+     "label": "performed work or service",
+     "ko": "수행 용역",
+     "definition": "Work performed or service supplied."
+    },
+    "subtype": {
+     "code": "sarp",
+     "label": "home appliance repair work",
+     "ko": "가전제품 수리 용역",
+     "form": "s",
+     "definition": "Repair work on appliance, independent of appliance sale.",
+     "engagements": [
+      "sv"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "tx-sa-pbik",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "tx-sa-pbik",
+    "domain": {
+     "code": "tx",
+     "label": "Transport and logistics",
+     "ko": "교통·운송",
+     "definition": "Mobility objects, passenger transport and parcel logistics.",
+     "includes": [
+      "Bikes, passenger journeys, courier work"
+     ],
+     "excludes": [
+      "Storage space without transport",
+      "device electronics"
+     ]
+    },
+    "engagement": {
+     "code": "sa",
+     "label": "ownership sale",
+     "ko": "소유권 판매",
+     "definition": "Ownership transfer is explicitly offered, not a statement of current availability."
+    },
+    "form": {
+     "code": "p",
+     "label": "physical object",
+     "ko": "실물",
+     "definition": "Transferable tangible item."
+    },
+    "subtype": {
+     "code": "pbik",
+     "label": "electric bicycle",
+     "ko": "전기자전거",
+     "form": "p",
+     "definition": "Electric bicycle as tangible item, not passenger transport.",
+     "engagements": [
+      "sa",
+      "rn",
+      "uk"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "tx-rn-pbik",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "tx-rn-pbik",
+    "domain": {
+     "code": "tx",
+     "label": "Transport and logistics",
+     "ko": "교통·운송",
+     "definition": "Mobility objects, passenger transport and parcel logistics.",
+     "includes": [
+      "Bikes, passenger journeys, courier work"
+     ],
+     "excludes": [
+      "Storage space without transport",
+      "device electronics"
+     ]
+    },
+    "engagement": {
+     "code": "rn",
+     "label": "temporary rental",
+     "ko": "기간 임대",
+     "definition": "Time-limited use with return or expiry; ownership retained by provider."
+    },
+    "form": {
+     "code": "p",
+     "label": "physical object",
+     "ko": "실물",
+     "definition": "Transferable tangible item."
+    },
+    "subtype": {
+     "code": "pbik",
+     "label": "electric bicycle",
+     "ko": "전기자전거",
+     "form": "p",
+     "definition": "Electric bicycle as tangible item, not passenger transport.",
+     "engagements": [
+      "sa",
+      "rn",
+      "uk"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "tx-uk-pbik",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "tx-uk-pbik",
+    "domain": {
+     "code": "tx",
+     "label": "Transport and logistics",
+     "ko": "교통·운송",
+     "definition": "Mobility objects, passenger transport and parcel logistics.",
+     "includes": [
+      "Bikes, passenger journeys, courier work"
+     ],
+     "excludes": [
+      "Storage space without transport",
+      "device electronics"
+     ]
+    },
+    "engagement": {
+     "code": "uk",
+     "label": "UNKNOWN",
+     "ko": "거래형태 미확인",
+     "definition": "The commercial or engagement relation is not established; never default sell."
+    },
+    "form": {
+     "code": "p",
+     "label": "physical object",
+     "ko": "실물",
+     "definition": "Transferable tangible item."
+    },
+    "subtype": {
+     "code": "pbik",
+     "label": "electric bicycle",
+     "ko": "전기자전거",
+     "form": "p",
+     "definition": "Electric bicycle as tangible item, not passenger transport.",
+     "engagements": [
+      "sa",
+      "rn",
+      "uk"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": true,
+     "form": false,
+     "subtype": false
+    },
+    "partial": true
+   }
+  },
+  {
+   "code": "tx-tr-srai",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "tx-tr-srai",
+    "domain": {
+     "code": "tx",
+     "label": "Transport and logistics",
+     "ko": "교통·운송",
+     "definition": "Mobility objects, passenger transport and parcel logistics.",
+     "includes": [
+      "Bikes, passenger journeys, courier work"
+     ],
+     "excludes": [
+      "Storage space without transport",
+      "device electronics"
+     ]
+    },
+    "engagement": {
+     "code": "tr",
+     "label": "transport ticket",
+     "ko": "이동 승차권",
+     "definition": "Ticket for passenger transportation is offered; vehicle ownership is not transferred."
+    },
+    "form": {
+     "code": "s",
+     "label": "performed work or service",
+     "ko": "수행 용역",
+     "definition": "Work performed or service supplied."
+    },
+    "subtype": {
+     "code": "srai",
+     "label": "rail passenger journey",
+     "ko": "철도 여객 이동",
+     "form": "s",
+     "definition": "Carriage of passenger by rail, not sale of train.",
+     "engagements": [
+      "tr"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "tx-rs-stax",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "tx-rs-stax",
+    "domain": {
+     "code": "tx",
+     "label": "Transport and logistics",
+     "ko": "교통·운송",
+     "definition": "Mobility objects, passenger transport and parcel logistics.",
+     "includes": [
+      "Bikes, passenger journeys, courier work"
+     ],
+     "excludes": [
+      "Storage space without transport",
+      "device electronics"
+     ]
+    },
+    "engagement": {
+     "code": "rs",
+     "label": "reservation",
+     "ko": "예약 요청",
+     "definition": "Explicit advertised reservation-request route for the supplied object/service; no booking availability, confirmation, price, transfer of rights or contract is implied."
+    },
+    "form": {
+     "code": "s",
+     "label": "performed work or service",
+     "ko": "수행 용역",
+     "definition": "Work performed or service supplied."
+    },
+    "subtype": {
+     "code": "stax",
+     "label": "chauffeured taxi ride",
+     "ko": "택시 여객 이동",
+     "form": "s",
+     "definition": "Point-to-point chauffeured passenger service, irrespective of booking route.",
+     "engagements": [
+      "rs",
+      "sv",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "tx-sv-stax",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "tx-sv-stax",
+    "domain": {
+     "code": "tx",
+     "label": "Transport and logistics",
+     "ko": "교통·운송",
+     "definition": "Mobility objects, passenger transport and parcel logistics.",
+     "includes": [
+      "Bikes, passenger journeys, courier work"
+     ],
+     "excludes": [
+      "Storage space without transport",
+      "device electronics"
+     ]
+    },
+    "engagement": {
+     "code": "sv",
+     "label": "performed service",
+     "ko": "용역 제공",
+     "definition": "Supply of a performed service is explicitly described; neither the presence nor absence of booking, payment or availability is implied."
+    },
+    "form": {
+     "code": "s",
+     "label": "performed work or service",
+     "ko": "수행 용역",
+     "definition": "Work performed or service supplied."
+    },
+    "subtype": {
+     "code": "stax",
+     "label": "chauffeured taxi ride",
+     "ko": "택시 여객 이동",
+     "form": "s",
+     "definition": "Point-to-point chauffeured passenger service, irrespective of booking route.",
+     "engagements": [
+      "rs",
+      "sv",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "tx-di-stax",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "tx-di-stax",
+    "domain": {
+     "code": "tx",
+     "label": "Transport and logistics",
+     "ko": "교통·운송",
+     "definition": "Mobility objects, passenger transport and parcel logistics.",
+     "includes": [
+      "Bikes, passenger journeys, courier work"
+     ],
+     "excludes": [
+      "Storage space without transport",
+      "device electronics"
+     ]
+    },
+    "engagement": {
+     "code": "di",
+     "label": "promotion/discovery only",
+     "ko": "홍보·탐색",
+     "definition": "Public promotional/informational presentation of a supplied object/service; actual commercial or contractual relation UNKNOWN unless separate evidence establishes it. Does not describe the supplied object."
+    },
+    "form": {
+     "code": "s",
+     "label": "performed work or service",
+     "ko": "수행 용역",
+     "definition": "Work performed or service supplied."
+    },
+    "subtype": {
+     "code": "stax",
+     "label": "chauffeured taxi ride",
+     "ko": "택시 여객 이동",
+     "form": "s",
+     "definition": "Point-to-point chauffeured passenger service, irrespective of booking route.",
+     "engagements": [
+      "rs",
+      "sv",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "tx-sv-sdel",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "tx-sv-sdel",
+    "domain": {
+     "code": "tx",
+     "label": "Transport and logistics",
+     "ko": "교통·운송",
+     "definition": "Mobility objects, passenger transport and parcel logistics.",
+     "includes": [
+      "Bikes, passenger journeys, courier work"
+     ],
+     "excludes": [
+      "Storage space without transport",
+      "device electronics"
+     ]
+    },
+    "engagement": {
+     "code": "sv",
+     "label": "performed service",
+     "ko": "용역 제공",
+     "definition": "Supply of a performed service is explicitly described; neither the presence nor absence of booking, payment or availability is implied."
+    },
+    "form": {
+     "code": "s",
+     "label": "performed work or service",
+     "ko": "수행 용역",
+     "definition": "Work performed or service supplied."
+    },
+    "subtype": {
+     "code": "sdel",
+     "label": "parcel delivery work",
+     "ko": "택배 배송 용역",
+     "form": "s",
+     "definition": "Transport and delivery of customer parcels.",
+     "engagements": [
+      "sv"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "ax-sa-psho",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "ax-sa-psho",
+    "domain": {
+     "code": "ax",
+     "label": "Apparel",
+     "ko": "의류·신발",
+     "definition": "Clothing, footwear and dedicated garment modification.",
+     "includes": [
+      "Shoes and alteration labor"
+     ],
+     "excludes": [
+      "Cosmetics",
+      "non-apparel electronics"
+     ]
+    },
+    "engagement": {
+     "code": "sa",
+     "label": "ownership sale",
+     "ko": "소유권 판매",
+     "definition": "Ownership transfer is explicitly offered, not a statement of current availability."
+    },
+    "form": {
+     "code": "p",
+     "label": "physical object",
+     "ko": "실물",
+     "definition": "Transferable tangible item."
+    },
+    "subtype": {
+     "code": "psho",
+     "label": "footwear",
+     "ko": "신발",
+     "form": "p",
+     "definition": "Footwear as tangible goods.",
+     "engagements": [
+      "sa"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "ax-sv-salt",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "ax-sv-salt",
+    "domain": {
+     "code": "ax",
+     "label": "Apparel",
+     "ko": "의류·신발",
+     "definition": "Clothing, footwear and dedicated garment modification.",
+     "includes": [
+      "Shoes and alteration labor"
+     ],
+     "excludes": [
+      "Cosmetics",
+      "non-apparel electronics"
+     ]
+    },
+    "engagement": {
+     "code": "sv",
+     "label": "performed service",
+     "ko": "용역 제공",
+     "definition": "Supply of a performed service is explicitly described; neither the presence nor absence of booking, payment or availability is implied."
+    },
+    "form": {
+     "code": "s",
+     "label": "performed work or service",
+     "ko": "수행 용역",
+     "definition": "Work performed or service supplied."
+    },
+    "subtype": {
+     "code": "salt",
+     "label": "clothing alteration work",
+     "ko": "의류 수선",
+     "form": "s",
+     "definition": "Alteration performed on supplied garment.",
+     "engagements": [
+      "sv"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "ex-sa-pphn",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "ex-sa-pphn",
+    "domain": {
+     "code": "ex",
+     "label": "Electronics and computing hardware",
+     "ko": "전자·컴퓨터 하드웨어",
+     "definition": "Electronic devices, components and dedicated repair work.",
+     "includes": [
+      "Smartphones, storage drives, generic electronic devices"
+     ],
+     "excludes": [
+      "Desktop software access",
+      "household appliances where household function is primary"
+     ]
+    },
+    "engagement": {
+     "code": "sa",
+     "label": "ownership sale",
+     "ko": "소유권 판매",
+     "definition": "Ownership transfer is explicitly offered, not a statement of current availability."
+    },
+    "form": {
+     "code": "p",
+     "label": "physical object",
+     "ko": "실물",
+     "definition": "Transferable tangible item."
+    },
+    "subtype": {
+     "code": "pphn",
+     "label": "smartphone",
+     "ko": "스마트폰",
+     "form": "p",
+     "definition": "Smartphone device; not repair labor.",
+     "engagements": [
+      "sa"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "ex-sv-srep",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "ex-sv-srep",
+    "domain": {
+     "code": "ex",
+     "label": "Electronics and computing hardware",
+     "ko": "전자·컴퓨터 하드웨어",
+     "definition": "Electronic devices, components and dedicated repair work.",
+     "includes": [
+      "Smartphones, storage drives, generic electronic devices"
+     ],
+     "excludes": [
+      "Desktop software access",
+      "household appliances where household function is primary"
+     ]
+    },
+    "engagement": {
+     "code": "sv",
+     "label": "performed service",
+     "ko": "용역 제공",
+     "definition": "Supply of a performed service is explicitly described; neither the presence nor absence of booking, payment or availability is implied."
+    },
+    "form": {
+     "code": "s",
+     "label": "performed work or service",
+     "ko": "수행 용역",
+     "definition": "Work performed or service supplied."
+    },
+    "subtype": {
+     "code": "srep",
+     "label": "smartphone repair work",
+     "ko": "스마트폰 수리 용역",
+     "form": "s",
+     "definition": "Work repairing customer smartphone.",
+     "engagements": [
+      "sv"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "ex-sa-pssd",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "ex-sa-pssd",
+    "domain": {
+     "code": "ex",
+     "label": "Electronics and computing hardware",
+     "ko": "전자·컴퓨터 하드웨어",
+     "definition": "Electronic devices, components and dedicated repair work.",
+     "includes": [
+      "Smartphones, storage drives, generic electronic devices"
+     ],
+     "excludes": [
+      "Desktop software access",
+      "household appliances where household function is primary"
+     ]
+    },
+    "engagement": {
+     "code": "sa",
+     "label": "ownership sale",
+     "ko": "소유권 판매",
+     "definition": "Ownership transfer is explicitly offered, not a statement of current availability."
+    },
+    "form": {
+     "code": "p",
+     "label": "physical object",
+     "ko": "실물",
+     "definition": "Transferable tangible item."
+    },
+    "subtype": {
+     "code": "pssd",
+     "label": "computer storage component",
+     "ko": "컴퓨터 저장장치",
+     "form": "p",
+     "definition": "Standalone computer storage hardware component.",
+     "engagements": [
+      "sa"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "ex-sa-pdev",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "ex-sa-pdev",
+    "domain": {
+     "code": "ex",
+     "label": "Electronics and computing hardware",
+     "ko": "전자·컴퓨터 하드웨어",
+     "definition": "Electronic devices, components and dedicated repair work.",
+     "includes": [
+      "Smartphones, storage drives, generic electronic devices"
+     ],
+     "excludes": [
+      "Desktop software access",
+      "household appliances where household function is primary"
+     ]
+    },
+    "engagement": {
+     "code": "sa",
+     "label": "ownership sale",
+     "ko": "소유권 판매",
+     "definition": "Ownership transfer is explicitly offered, not a statement of current availability."
+    },
+    "form": {
+     "code": "p",
+     "label": "physical object",
+     "ko": "실물",
+     "definition": "Transferable tangible item."
+    },
+    "subtype": {
+     "code": "pdev",
+     "label": "electronic device",
+     "ko": "전자기기",
+     "form": "p",
+     "definition": "Generic tangible electronic device; narrower kind unspecified.",
+     "engagements": [
+      "sa"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "fx-sa-ppkg",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "fx-sa-ppkg",
+    "domain": {
+     "code": "fx",
+     "label": "Food and dining",
+     "ko": "식품·외식",
+     "definition": "Food products, prepared meal products, and restaurant meal services. Reservation/pickup/delivery are ways of obtaining a product or service, not meal subtypes.",
+     "includes": [
+      "Packaged food",
+      "Prepared meal products",
+      "Restaurant dining service"
+     ],
+     "excludes": [
+      "Hotel rooms",
+      "unrelated hospitality or entertainment"
+     ]
+    },
+    "engagement": {
+     "code": "sa",
+     "label": "ownership sale",
+     "ko": "소유권 판매",
+     "definition": "Ownership transfer is explicitly offered, not a statement of current availability."
+    },
+    "form": {
+     "code": "p",
+     "label": "physical object",
+     "ko": "실물",
+     "definition": "Transferable tangible item."
+    },
+    "subtype": {
+     "code": "ppkg",
+     "label": "packaged food",
+     "ko": "포장 식품",
+     "form": "p",
+     "definition": "Packaged food offered as an item.",
+     "engagements": [
+      "sa"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "fx-sv-sdin",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "fx-sv-sdin",
+    "domain": {
+     "code": "fx",
+     "label": "Food and dining",
+     "ko": "식품·외식",
+     "definition": "Food products, prepared meal products, and restaurant meal services. Reservation/pickup/delivery are ways of obtaining a product or service, not meal subtypes.",
+     "includes": [
+      "Packaged food",
+      "Prepared meal products",
+      "Restaurant dining service"
+     ],
+     "excludes": [
+      "Hotel rooms",
+      "unrelated hospitality or entertainment"
+     ]
+    },
+    "engagement": {
+     "code": "sv",
+     "label": "performed service",
+     "ko": "용역 제공",
+     "definition": "Supply of a performed service is explicitly described; neither the presence nor absence of booking, payment or availability is implied."
+    },
+    "form": {
+     "code": "s",
+     "label": "performed work or service",
+     "ko": "수행 용역",
+     "definition": "Work performed or service supplied."
+    },
+    "subtype": {
+     "code": "sdin",
+     "label": "restaurant dining service",
+     "ko": "식당 식사 제공 서비스",
+     "form": "s",
+     "definition": "Preparing and serving food as a restaurant dining service; booking route does not change the service type.",
+     "engagements": [
+      "sv",
+      "rs",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "fx-rs-sdin",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "fx-rs-sdin",
+    "domain": {
+     "code": "fx",
+     "label": "Food and dining",
+     "ko": "식품·외식",
+     "definition": "Food products, prepared meal products, and restaurant meal services. Reservation/pickup/delivery are ways of obtaining a product or service, not meal subtypes.",
+     "includes": [
+      "Packaged food",
+      "Prepared meal products",
+      "Restaurant dining service"
+     ],
+     "excludes": [
+      "Hotel rooms",
+      "unrelated hospitality or entertainment"
+     ]
+    },
+    "engagement": {
+     "code": "rs",
+     "label": "reservation",
+     "ko": "예약 요청",
+     "definition": "Explicit advertised reservation-request route for the supplied object/service; no booking availability, confirmation, price, transfer of rights or contract is implied."
+    },
+    "form": {
+     "code": "s",
+     "label": "performed work or service",
+     "ko": "수행 용역",
+     "definition": "Work performed or service supplied."
+    },
+    "subtype": {
+     "code": "sdin",
+     "label": "restaurant dining service",
+     "ko": "식당 식사 제공 서비스",
+     "form": "s",
+     "definition": "Preparing and serving food as a restaurant dining service; booking route does not change the service type.",
+     "engagements": [
+      "sv",
+      "rs",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "fx-di-sdin",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "fx-di-sdin",
+    "domain": {
+     "code": "fx",
+     "label": "Food and dining",
+     "ko": "식품·외식",
+     "definition": "Food products, prepared meal products, and restaurant meal services. Reservation/pickup/delivery are ways of obtaining a product or service, not meal subtypes.",
+     "includes": [
+      "Packaged food",
+      "Prepared meal products",
+      "Restaurant dining service"
+     ],
+     "excludes": [
+      "Hotel rooms",
+      "unrelated hospitality or entertainment"
+     ]
+    },
+    "engagement": {
+     "code": "di",
+     "label": "promotion/discovery only",
+     "ko": "홍보·탐색",
+     "definition": "Public promotional/informational presentation of a supplied object/service; actual commercial or contractual relation UNKNOWN unless separate evidence establishes it. Does not describe the supplied object."
+    },
+    "form": {
+     "code": "s",
+     "label": "performed work or service",
+     "ko": "수행 용역",
+     "definition": "Work performed or service supplied."
+    },
+    "subtype": {
+     "code": "sdin",
+     "label": "restaurant dining service",
+     "ko": "식당 식사 제공 서비스",
+     "form": "s",
+     "definition": "Preparing and serving food as a restaurant dining service; booking route does not change the service type.",
+     "engagements": [
+      "sv",
+      "rs",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "fx-sa-pmea",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "fx-sa-pmea",
+    "domain": {
+     "code": "fx",
+     "label": "Food and dining",
+     "ko": "식품·외식",
+     "definition": "Food products, prepared meal products, and restaurant meal services. Reservation/pickup/delivery are ways of obtaining a product or service, not meal subtypes.",
+     "includes": [
+      "Packaged food",
+      "Prepared meal products",
+      "Restaurant dining service"
+     ],
+     "excludes": [
+      "Hotel rooms",
+      "unrelated hospitality or entertainment"
+     ]
+    },
+    "engagement": {
+     "code": "sa",
+     "label": "ownership sale",
+     "ko": "소유권 판매",
+     "definition": "Ownership transfer is explicitly offered, not a statement of current availability."
+    },
+    "form": {
+     "code": "p",
+     "label": "physical object",
+     "ko": "실물",
+     "definition": "Transferable tangible item."
+    },
+    "subtype": {
+     "code": "pmea",
+     "label": "prepared meal product",
+     "ko": "조리된 식사 상품",
+     "form": "p",
+     "definition": "A prepared meal offered as an item, independent of pickup or delivery route; not a dining service, a logistics service or a reservation.",
+     "engagements": [
+      "sa"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "bx-sa-plot",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "bx-sa-plot",
+    "domain": {
+     "code": "bx",
+     "label": "Beauty and personal care",
+     "ko": "미용·퍼스널케어",
+     "definition": "Cosmetic products and dedicated personal care.",
+     "includes": [
+      "Cosmetic lotion"
+     ],
+     "excludes": [
+      "Medical treatment, therapeutic claims, apparel"
+     ]
+    },
+    "engagement": {
+     "code": "sa",
+     "label": "ownership sale",
+     "ko": "소유권 판매",
+     "definition": "Ownership transfer is explicitly offered, not a statement of current availability."
+    },
+    "form": {
+     "code": "p",
+     "label": "physical object",
+     "ko": "실물",
+     "definition": "Transferable tangible item."
+    },
+    "subtype": {
+     "code": "plot",
+     "label": "cosmetic lotion",
+     "ko": "화장품 로션",
+     "form": "p",
+     "definition": "Cosmetic lotion as tangible product, no efficacy claim.",
+     "engagements": [
+      "sa"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "px-sa-pbok",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "px-sa-pbok",
+    "domain": {
+     "code": "px",
+     "label": "Publishing and books",
+     "ko": "출판·도서",
+     "definition": "Published book works in physical or digital editions.",
+     "includes": [
+      "Printed books and ebooks"
+     ],
+     "excludes": [
+      "General design labor",
+      "software"
+     ]
+    },
+    "engagement": {
+     "code": "sa",
+     "label": "ownership sale",
+     "ko": "소유권 판매",
+     "definition": "Ownership transfer is explicitly offered, not a statement of current availability."
+    },
+    "form": {
+     "code": "p",
+     "label": "physical object",
+     "ko": "실물",
+     "definition": "Transferable tangible item."
+    },
+    "subtype": {
+     "code": "pbok",
+     "label": "printed book",
+     "ko": "종이책",
+     "form": "p",
+     "definition": "Printed book object.",
+     "engagements": [
+      "sa"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "px-li-dbok",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "px-li-dbok",
+    "domain": {
+     "code": "px",
+     "label": "Publishing and books",
+     "ko": "출판·도서",
+     "definition": "Published book works in physical or digital editions.",
+     "includes": [
+      "Printed books and ebooks"
+     ],
+     "excludes": [
+      "General design labor",
+      "software"
+     ]
+    },
+    "engagement": {
+     "code": "li",
+     "label": "usage license",
+     "ko": "사용허락",
+     "definition": "Expressly offered non-ownership usage licence for content or software."
+    },
+    "form": {
+     "code": "d",
+     "label": "digital deliverable or access",
+     "ko": "디지털 결과물·접근",
+     "definition": "Digital work, software or informational digital access."
+    },
+    "subtype": {
+     "code": "dbok",
+     "label": "electronic book",
+     "ko": "전자책",
+     "form": "d",
+     "definition": "Electronic edition; access or use licensed explicitly.",
+     "engagements": [
+      "li"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "sx-li-dill",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "sx-li-dill",
+    "domain": {
+     "code": "sx",
+     "label": "Software and computing applications",
+     "ko": "소프트웨어·컴퓨팅 응용",
+     "definition": "Software application deliverables/access, excluding gaming as primary purpose.",
+     "includes": [
+      "Illustration application, unspecified software access"
+     ],
+     "excludes": [
+      "Game software, standalone published designs, electronic hardware"
+     ]
+    },
+    "engagement": {
+     "code": "li",
+     "label": "usage license",
+     "ko": "사용허락",
+     "definition": "Expressly offered non-ownership usage licence for content or software."
+    },
+    "form": {
+     "code": "d",
+     "label": "digital deliverable or access",
+     "ko": "디지털 결과물·접근",
+     "definition": "Digital work, software or informational digital access."
+    },
+    "subtype": {
+     "code": "dill",
+     "label": "illustration software",
+     "ko": "일러스트레이션 소프트웨어",
+     "form": "d",
+     "definition": "Desktop illustration application as downloadable or access software.",
+     "engagements": [
+      "li",
+      "su",
+      "dd"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "sx-su-dill",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "sx-su-dill",
+    "domain": {
+     "code": "sx",
+     "label": "Software and computing applications",
+     "ko": "소프트웨어·컴퓨팅 응용",
+     "definition": "Software application deliverables/access, excluding gaming as primary purpose.",
+     "includes": [
+      "Illustration application, unspecified software access"
+     ],
+     "excludes": [
+      "Game software, standalone published designs, electronic hardware"
+     ]
+    },
+    "engagement": {
+     "code": "su",
+     "label": "recurring subscription",
+     "ko": "정기 접근권",
+     "definition": "Recurring subscription access is explicitly offered; price and billing schedule are not encoded."
+    },
+    "form": {
+     "code": "d",
+     "label": "digital deliverable or access",
+     "ko": "디지털 결과물·접근",
+     "definition": "Digital work, software or informational digital access."
+    },
+    "subtype": {
+     "code": "dill",
+     "label": "illustration software",
+     "ko": "일러스트레이션 소프트웨어",
+     "form": "d",
+     "definition": "Desktop illustration application as downloadable or access software.",
+     "engagements": [
+      "li",
+      "su",
+      "dd"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "sx-dd-dill",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "sx-dd-dill",
+    "domain": {
+     "code": "sx",
+     "label": "Software and computing applications",
+     "ko": "소프트웨어·컴퓨팅 응용",
+     "definition": "Software application deliverables/access, excluding gaming as primary purpose.",
+     "includes": [
+      "Illustration application, unspecified software access"
+     ],
+     "excludes": [
+      "Game software, standalone published designs, electronic hardware"
+     ]
+    },
+    "engagement": {
+     "code": "dd",
+     "label": "download distribution",
+     "ko": "다운로드 배포",
+     "definition": "Downloading/distribution is expressly offered; no price or licence form inferred."
+    },
+    "form": {
+     "code": "d",
+     "label": "digital deliverable or access",
+     "ko": "디지털 결과물·접근",
+     "definition": "Digital work, software or informational digital access."
+    },
+    "subtype": {
+     "code": "dill",
+     "label": "illustration software",
+     "ko": "일러스트레이션 소프트웨어",
+     "form": "d",
+     "definition": "Desktop illustration application as downloadable or access software.",
+     "engagements": [
+      "li",
+      "su",
+      "dd"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "sx-su-dsft",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "sx-su-dsft",
+    "domain": {
+     "code": "sx",
+     "label": "Software and computing applications",
+     "ko": "소프트웨어·컴퓨팅 응용",
+     "definition": "Software application deliverables/access, excluding gaming as primary purpose.",
+     "includes": [
+      "Illustration application, unspecified software access"
+     ],
+     "excludes": [
+      "Game software, standalone published designs, electronic hardware"
+     ]
+    },
+    "engagement": {
+     "code": "su",
+     "label": "recurring subscription",
+     "ko": "정기 접근권",
+     "definition": "Recurring subscription access is explicitly offered; price and billing schedule are not encoded."
+    },
+    "form": {
+     "code": "d",
+     "label": "digital deliverable or access",
+     "ko": "디지털 결과물·접근",
+     "definition": "Digital work, software or informational digital access."
+    },
+    "subtype": {
+     "code": "dsft",
+     "label": "software application resource",
+     "ko": "소프트웨어 응용 자원",
+     "form": "d",
+     "definition": "Software application resource where narrower software function unspecified; payment/contract/access duration not implied.",
+     "engagements": [
+      "su",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "sx-di-dsft",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "sx-di-dsft",
+    "domain": {
+     "code": "sx",
+     "label": "Software and computing applications",
+     "ko": "소프트웨어·컴퓨팅 응용",
+     "definition": "Software application deliverables/access, excluding gaming as primary purpose.",
+     "includes": [
+      "Illustration application, unspecified software access"
+     ],
+     "excludes": [
+      "Game software, standalone published designs, electronic hardware"
+     ]
+    },
+    "engagement": {
+     "code": "di",
+     "label": "promotion/discovery only",
+     "ko": "홍보·탐색",
+     "definition": "Public promotional/informational presentation of a supplied object/service; actual commercial or contractual relation UNKNOWN unless separate evidence establishes it. Does not describe the supplied object."
+    },
+    "form": {
+     "code": "d",
+     "label": "digital deliverable or access",
+     "ko": "디지털 결과물·접근",
+     "definition": "Digital work, software or informational digital access."
+    },
+    "subtype": {
+     "code": "dsft",
+     "label": "software application resource",
+     "ko": "소프트웨어 응용 자원",
+     "form": "d",
+     "definition": "Software application resource where narrower software function unspecified; payment/contract/access duration not implied.",
+     "engagements": [
+      "su",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "gx-li-dpuz",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "gx-li-dpuz",
+    "domain": {
+     "code": "gx",
+     "label": "Games",
+     "ko": "게임",
+     "definition": "Game works or game products, independent of physical or digital form.",
+     "includes": [
+      "Puzzle video games",
+      "future separate board-game subclasses"
+     ],
+     "excludes": [
+      "Illustration apps, non-game software",
+      "gambling classification requires separate review"
+     ]
+    },
+    "engagement": {
+     "code": "li",
+     "label": "usage license",
+     "ko": "사용허락",
+     "definition": "Expressly offered non-ownership usage licence for content or software."
+    },
+    "form": {
+     "code": "d",
+     "label": "digital deliverable or access",
+     "ko": "디지털 결과물·접근",
+     "definition": "Digital work, software or informational digital access."
+    },
+    "subtype": {
+     "code": "dpuz",
+     "label": "digital puzzle game",
+     "ko": "디지털 퍼즐 게임",
+     "form": "d",
+     "definition": "Puzzle game as digital work. Delivery platform or online-play vs download not entailed unless separate detail.",
+     "engagements": [
+      "li",
+      "su",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "gx-su-dpuz",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "gx-su-dpuz",
+    "domain": {
+     "code": "gx",
+     "label": "Games",
+     "ko": "게임",
+     "definition": "Game works or game products, independent of physical or digital form.",
+     "includes": [
+      "Puzzle video games",
+      "future separate board-game subclasses"
+     ],
+     "excludes": [
+      "Illustration apps, non-game software",
+      "gambling classification requires separate review"
+     ]
+    },
+    "engagement": {
+     "code": "su",
+     "label": "recurring subscription",
+     "ko": "정기 접근권",
+     "definition": "Recurring subscription access is explicitly offered; price and billing schedule are not encoded."
+    },
+    "form": {
+     "code": "d",
+     "label": "digital deliverable or access",
+     "ko": "디지털 결과물·접근",
+     "definition": "Digital work, software or informational digital access."
+    },
+    "subtype": {
+     "code": "dpuz",
+     "label": "digital puzzle game",
+     "ko": "디지털 퍼즐 게임",
+     "form": "d",
+     "definition": "Puzzle game as digital work. Delivery platform or online-play vs download not entailed unless separate detail.",
+     "engagements": [
+      "li",
+      "su",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "gx-di-dpuz",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "gx-di-dpuz",
+    "domain": {
+     "code": "gx",
+     "label": "Games",
+     "ko": "게임",
+     "definition": "Game works or game products, independent of physical or digital form.",
+     "includes": [
+      "Puzzle video games",
+      "future separate board-game subclasses"
+     ],
+     "excludes": [
+      "Illustration apps, non-game software",
+      "gambling classification requires separate review"
+     ]
+    },
+    "engagement": {
+     "code": "di",
+     "label": "promotion/discovery only",
+     "ko": "홍보·탐색",
+     "definition": "Public promotional/informational presentation of a supplied object/service; actual commercial or contractual relation UNKNOWN unless separate evidence establishes it. Does not describe the supplied object."
+    },
+    "form": {
+     "code": "d",
+     "label": "digital deliverable or access",
+     "ko": "디지털 결과물·접근",
+     "definition": "Digital work, software or informational digital access."
+    },
+    "subtype": {
+     "code": "dpuz",
+     "label": "digital puzzle game",
+     "ko": "디지털 퍼즐 게임",
+     "form": "d",
+     "definition": "Puzzle game as digital work. Delivery platform or online-play vs download not entailed unless separate detail.",
+     "engagements": [
+      "li",
+      "su",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "mx-su-dmus",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "mx-su-dmus",
+    "domain": {
+     "code": "mx",
+     "label": "Music and performances",
+     "ko": "음악·공연",
+     "definition": "Recorded music access and musical performance admissions.",
+     "includes": [
+      "Music streaming, live concerts"
+     ],
+     "excludes": [
+      "Films, videogames, museum admissions"
+     ]
+    },
+    "engagement": {
+     "code": "su",
+     "label": "recurring subscription",
+     "ko": "정기 접근권",
+     "definition": "Recurring subscription access is explicitly offered; price and billing schedule are not encoded."
+    },
+    "form": {
+     "code": "d",
+     "label": "digital deliverable or access",
+     "ko": "디지털 결과물·접근",
+     "definition": "Digital work, software or informational digital access."
+    },
+    "subtype": {
+     "code": "dmus",
+     "label": "recorded music catalog",
+     "ko": "녹음 음악 카탈로그",
+     "form": "d",
+     "definition": "Digital recorded-music catalog resource; streaming/access and subscription terms are separate engagement and detail.",
+     "engagements": [
+      "su",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "mx-di-dmus",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "mx-di-dmus",
+    "domain": {
+     "code": "mx",
+     "label": "Music and performances",
+     "ko": "음악·공연",
+     "definition": "Recorded music access and musical performance admissions.",
+     "includes": [
+      "Music streaming, live concerts"
+     ],
+     "excludes": [
+      "Films, videogames, museum admissions"
+     ]
+    },
+    "engagement": {
+     "code": "di",
+     "label": "promotion/discovery only",
+     "ko": "홍보·탐색",
+     "definition": "Public promotional/informational presentation of a supplied object/service; actual commercial or contractual relation UNKNOWN unless separate evidence establishes it. Does not describe the supplied object."
+    },
+    "form": {
+     "code": "d",
+     "label": "digital deliverable or access",
+     "ko": "디지털 결과물·접근",
+     "definition": "Digital work, software or informational digital access."
+    },
+    "subtype": {
+     "code": "dmus",
+     "label": "recorded music catalog",
+     "ko": "녹음 음악 카탈로그",
+     "form": "d",
+     "definition": "Digital recorded-music catalog resource; streaming/access and subscription terms are separate engagement and detail.",
+     "engagements": [
+      "su",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "mx-tk-econ",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "mx-tk-econ",
+    "domain": {
+     "code": "mx",
+     "label": "Music and performances",
+     "ko": "음악·공연",
+     "definition": "Recorded music access and musical performance admissions.",
+     "includes": [
+      "Music streaming, live concerts"
+     ],
+     "excludes": [
+      "Films, videogames, museum admissions"
+     ]
+    },
+    "engagement": {
+     "code": "tk",
+     "label": "admission ticket",
+     "ko": "입장권",
+     "definition": "Admission ticket to a venue/performance or screening is offered."
+    },
+    "form": {
+     "code": "e",
+     "label": "event access",
+     "ko": "행사·이벤트 접근",
+     "definition": "Scheduled performance/occurrence access."
+    },
+    "subtype": {
+     "code": "econ",
+     "label": "live concert",
+     "ko": "라이브 콘서트",
+     "form": "e",
+     "definition": "Live musical performance event, distinct from its offered admission ticket.",
+     "engagements": [
+      "tk",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "mx-di-econ",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "mx-di-econ",
+    "domain": {
+     "code": "mx",
+     "label": "Music and performances",
+     "ko": "음악·공연",
+     "definition": "Recorded music access and musical performance admissions.",
+     "includes": [
+      "Music streaming, live concerts"
+     ],
+     "excludes": [
+      "Films, videogames, museum admissions"
+     ]
+    },
+    "engagement": {
+     "code": "di",
+     "label": "promotion/discovery only",
+     "ko": "홍보·탐색",
+     "definition": "Public promotional/informational presentation of a supplied object/service; actual commercial or contractual relation UNKNOWN unless separate evidence establishes it. Does not describe the supplied object."
+    },
+    "form": {
+     "code": "e",
+     "label": "event access",
+     "ko": "행사·이벤트 접근",
+     "definition": "Scheduled performance/occurrence access."
+    },
+    "subtype": {
+     "code": "econ",
+     "label": "live concert",
+     "ko": "라이브 콘서트",
+     "form": "e",
+     "definition": "Live musical performance event, distinct from its offered admission ticket.",
+     "engagements": [
+      "tk",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "cx-tk-vmus",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "cx-tk-vmus",
+    "domain": {
+     "code": "cx",
+     "label": "Culture and exhibitions",
+     "ko": "문화·전시",
+     "definition": "Cultural venues and scheduled cultural exhibition/screening access.",
+     "includes": [
+      "Museum admission, cinema screenings"
+     ],
+     "excludes": [
+      "Concert admissions (music)",
+      "game works"
+     ]
+    },
+    "engagement": {
+     "code": "tk",
+     "label": "admission ticket",
+     "ko": "입장권",
+     "definition": "Admission ticket to a venue/performance or screening is offered."
+    },
+    "form": {
+     "code": "v",
+     "label": "place or space access",
+     "ko": "장소·공간 접근",
+     "definition": "Place/space or its occupancy/entry as offered object."
+    },
+    "subtype": {
+     "code": "vmus",
+     "label": "museum venue",
+     "ko": "박물관 장소",
+     "form": "v",
+     "definition": "Museum venue offered for visit or cultural experience, distinct from ticket/admission request as the engagement.",
+     "engagements": [
+      "tk",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "cx-di-vmus",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "cx-di-vmus",
+    "domain": {
+     "code": "cx",
+     "label": "Culture and exhibitions",
+     "ko": "문화·전시",
+     "definition": "Cultural venues and scheduled cultural exhibition/screening access.",
+     "includes": [
+      "Museum admission, cinema screenings"
+     ],
+     "excludes": [
+      "Concert admissions (music)",
+      "game works"
+     ]
+    },
+    "engagement": {
+     "code": "di",
+     "label": "promotion/discovery only",
+     "ko": "홍보·탐색",
+     "definition": "Public promotional/informational presentation of a supplied object/service; actual commercial or contractual relation UNKNOWN unless separate evidence establishes it. Does not describe the supplied object."
+    },
+    "form": {
+     "code": "v",
+     "label": "place or space access",
+     "ko": "장소·공간 접근",
+     "definition": "Place/space or its occupancy/entry as offered object."
+    },
+    "subtype": {
+     "code": "vmus",
+     "label": "museum venue",
+     "ko": "박물관 장소",
+     "form": "v",
+     "definition": "Museum venue offered for visit or cultural experience, distinct from ticket/admission request as the engagement.",
+     "engagements": [
+      "tk",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "cx-tk-eflm",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "cx-tk-eflm",
+    "domain": {
+     "code": "cx",
+     "label": "Culture and exhibitions",
+     "ko": "문화·전시",
+     "definition": "Cultural venues and scheduled cultural exhibition/screening access.",
+     "includes": [
+      "Museum admission, cinema screenings"
+     ],
+     "excludes": [
+      "Concert admissions (music)",
+      "game works"
+     ]
+    },
+    "engagement": {
+     "code": "tk",
+     "label": "admission ticket",
+     "ko": "입장권",
+     "definition": "Admission ticket to a venue/performance or screening is offered."
+    },
+    "form": {
+     "code": "e",
+     "label": "event access",
+     "ko": "행사·이벤트 접근",
+     "definition": "Scheduled performance/occurrence access."
+    },
+    "subtype": {
+     "code": "eflm",
+     "label": "cinema screening",
+     "ko": "영화 상영",
+     "form": "e",
+     "definition": "Scheduled film screening event; ticket and reservation route are engagement forms.",
+     "engagements": [
+      "tk",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "cx-di-eflm",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "cx-di-eflm",
+    "domain": {
+     "code": "cx",
+     "label": "Culture and exhibitions",
+     "ko": "문화·전시",
+     "definition": "Cultural venues and scheduled cultural exhibition/screening access.",
+     "includes": [
+      "Museum admission, cinema screenings"
+     ],
+     "excludes": [
+      "Concert admissions (music)",
+      "game works"
+     ]
+    },
+    "engagement": {
+     "code": "di",
+     "label": "promotion/discovery only",
+     "ko": "홍보·탐색",
+     "definition": "Public promotional/informational presentation of a supplied object/service; actual commercial or contractual relation UNKNOWN unless separate evidence establishes it. Does not describe the supplied object."
+    },
+    "form": {
+     "code": "e",
+     "label": "event access",
+     "ko": "행사·이벤트 접근",
+     "definition": "Scheduled performance/occurrence access."
+    },
+    "subtype": {
+     "code": "eflm",
+     "label": "cinema screening",
+     "ko": "영화 상영",
+     "form": "e",
+     "definition": "Scheduled film screening event; ticket and reservation route are engagement forms.",
+     "engagements": [
+      "tk",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "lx-rs-slod",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "lx-rs-slod",
+    "domain": {
+     "code": "lx",
+     "label": "Lodging",
+     "ko": "숙박",
+     "definition": "Short-stay guest accommodation service, rather than property ownership or long-term space lease.",
+     "includes": [
+      "Short-stay lodging service"
+     ],
+     "excludes": [
+      "Residential leases",
+      "self-storage",
+      "dining tables"
+     ]
+    },
+    "engagement": {
+     "code": "rs",
+     "label": "reservation",
+     "ko": "예약 요청",
+     "definition": "Explicit advertised reservation-request route for the supplied object/service; no booking availability, confirmation, price, transfer of rights or contract is implied."
+    },
+    "form": {
+     "code": "s",
+     "label": "performed work or service",
+     "ko": "수행 용역",
+     "definition": "Work performed or service supplied."
+    },
+    "subtype": {
+     "code": "slod",
+     "label": "short-stay lodging service",
+     "ko": "단기 숙박 서비스",
+     "form": "s",
+     "definition": "Short-stay guest accommodation as a provided service, whether booking is offered or not; not property lease.",
+     "engagements": [
+      "rs",
+      "sv",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "lx-sv-slod",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "lx-sv-slod",
+    "domain": {
+     "code": "lx",
+     "label": "Lodging",
+     "ko": "숙박",
+     "definition": "Short-stay guest accommodation service, rather than property ownership or long-term space lease.",
+     "includes": [
+      "Short-stay lodging service"
+     ],
+     "excludes": [
+      "Residential leases",
+      "self-storage",
+      "dining tables"
+     ]
+    },
+    "engagement": {
+     "code": "sv",
+     "label": "performed service",
+     "ko": "용역 제공",
+     "definition": "Supply of a performed service is explicitly described; neither the presence nor absence of booking, payment or availability is implied."
+    },
+    "form": {
+     "code": "s",
+     "label": "performed work or service",
+     "ko": "수행 용역",
+     "definition": "Work performed or service supplied."
+    },
+    "subtype": {
+     "code": "slod",
+     "label": "short-stay lodging service",
+     "ko": "단기 숙박 서비스",
+     "form": "s",
+     "definition": "Short-stay guest accommodation as a provided service, whether booking is offered or not; not property lease.",
+     "engagements": [
+      "rs",
+      "sv",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "lx-di-slod",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "lx-di-slod",
+    "domain": {
+     "code": "lx",
+     "label": "Lodging",
+     "ko": "숙박",
+     "definition": "Short-stay guest accommodation service, rather than property ownership or long-term space lease.",
+     "includes": [
+      "Short-stay lodging service"
+     ],
+     "excludes": [
+      "Residential leases",
+      "self-storage",
+      "dining tables"
+     ]
+    },
+    "engagement": {
+     "code": "di",
+     "label": "promotion/discovery only",
+     "ko": "홍보·탐색",
+     "definition": "Public promotional/informational presentation of a supplied object/service; actual commercial or contractual relation UNKNOWN unless separate evidence establishes it. Does not describe the supplied object."
+    },
+    "form": {
+     "code": "s",
+     "label": "performed work or service",
+     "ko": "수행 용역",
+     "definition": "Work performed or service supplied."
+    },
+    "subtype": {
+     "code": "slod",
+     "label": "short-stay lodging service",
+     "ko": "단기 숙박 서비스",
+     "form": "s",
+     "definition": "Short-stay guest accommodation as a provided service, whether booking is offered or not; not property lease.",
+     "engagements": [
+      "rs",
+      "sv",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "re-rn-vapt",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "re-rn-vapt",
+    "domain": {
+     "code": "re",
+     "label": "Property and space",
+     "ko": "부동산·공간",
+     "definition": "Temporary use or transfer of real-estate space, not short-stay hospitality.",
+     "includes": [
+      "Residential apartment and self-storage space"
+     ],
+     "excludes": [
+      "Hotel rooms",
+      "goods or passenger mobility"
+     ]
+    },
+    "engagement": {
+     "code": "rn",
+     "label": "temporary rental",
+     "ko": "기간 임대",
+     "definition": "Time-limited use with return or expiry; ownership retained by provider."
+    },
+    "form": {
+     "code": "v",
+     "label": "place or space access",
+     "ko": "장소·공간 접근",
+     "definition": "Place/space or its occupancy/entry as offered object."
+    },
+    "subtype": {
+     "code": "vapt",
+     "label": "residential apartment",
+     "ko": "주거 아파트",
+     "form": "v",
+     "definition": "Residential real-property space, not hotel service.",
+     "engagements": [
+      "rn"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "re-rn-vsto",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "re-rn-vsto",
+    "domain": {
+     "code": "re",
+     "label": "Property and space",
+     "ko": "부동산·공간",
+     "definition": "Temporary use or transfer of real-estate space, not short-stay hospitality.",
+     "includes": [
+      "Residential apartment and self-storage space"
+     ],
+     "excludes": [
+      "Hotel rooms",
+      "goods or passenger mobility"
+     ]
+    },
+    "engagement": {
+     "code": "rn",
+     "label": "temporary rental",
+     "ko": "기간 임대",
+     "definition": "Time-limited use with return or expiry; ownership retained by provider."
+    },
+    "form": {
+     "code": "v",
+     "label": "place or space access",
+     "ko": "장소·공간 접근",
+     "definition": "Place/space or its occupancy/entry as offered object."
+    },
+    "subtype": {
+     "code": "vsto",
+     "label": "self-storage space",
+     "ko": "셀프스토리지 공간",
+     "form": "v",
+     "definition": "Space used to store possessions temporarily.",
+     "engagements": [
+      "rn"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "ed-en-slng",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "ed-en-slng",
+    "domain": {
+     "code": "ed",
+     "label": "Education and training",
+     "ko": "교육·훈련",
+     "definition": "Instruction or educational enrollment as promoted deliverable.",
+     "includes": [
+      "Instructor-led language course"
+     ],
+     "excludes": [
+      "Digital content sold without instruction, consulting outside education"
+     ]
+    },
+    "engagement": {
+     "code": "en",
+     "label": "enrollment",
+     "ko": "등록·수강 신청",
+     "definition": "Enrollment is the explicit action; no admission/acceptance guaranteed."
+    },
+    "form": {
+     "code": "s",
+     "label": "performed work or service",
+     "ko": "수행 용역",
+     "definition": "Work performed or service supplied."
+    },
+    "subtype": {
+     "code": "slng",
+     "label": "instructor-led language course",
+     "ko": "강사 진행 언어 강좌",
+     "form": "s",
+     "definition": "Instruction by a teacher; online/offline is not implied.",
+     "engagements": [
+      "en"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "dx-co-sgra",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "dx-co-sgra",
+    "domain": {
+     "code": "dx",
+     "label": "Design and visual creative work",
+     "ko": "디자인·시각창작",
+     "definition": "Bespoke visual design work and standalone visual-design deliverables.",
+     "includes": [
+      "Commissioned graphic design",
+      "digital poster"
+     ],
+     "excludes": [
+      "Illustration software tools",
+      "published books"
+     ]
+    },
+    "engagement": {
+     "code": "co",
+     "label": "commissioned work",
+     "ko": "맞춤 의뢰",
+     "definition": "Commission to perform bespoke work is advertised, not an existing file sale."
+    },
+    "form": {
+     "code": "s",
+     "label": "performed work or service",
+     "ko": "수행 용역",
+     "definition": "Work performed or service supplied."
+    },
+    "subtype": {
+     "code": "sgra",
+     "label": "bespoke graphic design work",
+     "ko": "맞춤 그래픽 디자인 용역",
+     "form": "s",
+     "definition": "Commissioned visual design labor.",
+     "engagements": [
+      "co"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "dx-uk-dpos",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "dx-uk-dpos",
+    "domain": {
+     "code": "dx",
+     "label": "Design and visual creative work",
+     "ko": "디자인·시각창작",
+     "definition": "Bespoke visual design work and standalone visual-design deliverables.",
+     "includes": [
+      "Commissioned graphic design",
+      "digital poster"
+     ],
+     "excludes": [
+      "Illustration software tools",
+      "published books"
+     ]
+    },
+    "engagement": {
+     "code": "uk",
+     "label": "UNKNOWN",
+     "ko": "거래형태 미확인",
+     "definition": "The commercial or engagement relation is not established; never default sell."
+    },
+    "form": {
+     "code": "d",
+     "label": "digital deliverable or access",
+     "ko": "디지털 결과물·접근",
+     "definition": "Digital work, software or informational digital access."
+    },
+    "subtype": {
+     "code": "dpos",
+     "label": "digital poster",
+     "ko": "디지털 포스터",
+     "form": "d",
+     "definition": "Standalone downloadable visual design poster, engagement not established.",
+     "engagements": [
+      "uk"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": true,
+     "form": false,
+     "subtype": false
+    },
+    "partial": true
+   }
+  },
+  {
+   "code": "hc-ap-shsc",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "hc-ap-shsc",
+    "domain": {
+     "code": "hc",
+     "label": "Healthcare",
+     "ko": "보건·의료",
+     "definition": "Healthcare or health-screening services as explicitly described.",
+     "includes": [
+      "Administrative health-screening appointment"
+     ],
+     "excludes": [
+      "Cosmetic product claims",
+      "clinical advice inferred from class"
+     ]
+    },
+    "engagement": {
+     "code": "ap",
+     "label": "appointment",
+     "ko": "상담·방문 예약 요청",
+     "definition": "Explicit advertised appointment-request route for the supplied service; no availability, confirmed attendance, price, transfer of rights or clinical advice implied."
+    },
+    "form": {
+     "code": "s",
+     "label": "performed work or service",
+     "ko": "수행 용역",
+     "definition": "Work performed or service supplied."
+    },
+    "subtype": {
+     "code": "shsc",
+     "label": "health screening service",
+     "ko": "건강검진 서비스",
+     "form": "s",
+     "definition": "Health screening performed as a healthcare service; appointment route independent and actual clinical scope not inferred.",
+     "engagements": [
+      "ap",
+      "sv",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "hc-sv-shsc",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "hc-sv-shsc",
+    "domain": {
+     "code": "hc",
+     "label": "Healthcare",
+     "ko": "보건·의료",
+     "definition": "Healthcare or health-screening services as explicitly described.",
+     "includes": [
+      "Administrative health-screening appointment"
+     ],
+     "excludes": [
+      "Cosmetic product claims",
+      "clinical advice inferred from class"
+     ]
+    },
+    "engagement": {
+     "code": "sv",
+     "label": "performed service",
+     "ko": "용역 제공",
+     "definition": "Supply of a performed service is explicitly described; neither the presence nor absence of booking, payment or availability is implied."
+    },
+    "form": {
+     "code": "s",
+     "label": "performed work or service",
+     "ko": "수행 용역",
+     "definition": "Work performed or service supplied."
+    },
+    "subtype": {
+     "code": "shsc",
+     "label": "health screening service",
+     "ko": "건강검진 서비스",
+     "form": "s",
+     "definition": "Health screening performed as a healthcare service; appointment route independent and actual clinical scope not inferred.",
+     "engagements": [
+      "ap",
+      "sv",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "hc-di-shsc",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "hc-di-shsc",
+    "domain": {
+     "code": "hc",
+     "label": "Healthcare",
+     "ko": "보건·의료",
+     "definition": "Healthcare or health-screening services as explicitly described.",
+     "includes": [
+      "Administrative health-screening appointment"
+     ],
+     "excludes": [
+      "Cosmetic product claims",
+      "clinical advice inferred from class"
+     ]
+    },
+    "engagement": {
+     "code": "di",
+     "label": "promotion/discovery only",
+     "ko": "홍보·탐색",
+     "definition": "Public promotional/informational presentation of a supplied object/service; actual commercial or contractual relation UNKNOWN unless separate evidence establishes it. Does not describe the supplied object."
+    },
+    "form": {
+     "code": "s",
+     "label": "performed work or service",
+     "ko": "수행 용역",
+     "definition": "Work performed or service supplied."
+    },
+    "subtype": {
+     "code": "shsc",
+     "label": "health screening service",
+     "ko": "건강검진 서비스",
+     "form": "s",
+     "definition": "Health screening performed as a healthcare service; appointment route independent and actual clinical scope not inferred.",
+     "engagements": [
+      "ap",
+      "sv",
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "ix-di-dinf",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "ix-di-dinf",
+    "domain": {
+     "code": "ix",
+     "label": "Information and discovery",
+     "ko": "정보·검색",
+     "definition": "Business/product information and discovery functionality.",
+     "includes": [
+      "Agent-readable business/product discovery information"
+     ],
+     "excludes": [
+      "Actual advertised businesses/products",
+      "general-purpose illustration software"
+     ]
+    },
+    "engagement": {
+     "code": "di",
+     "label": "promotion/discovery only",
+     "ko": "홍보·탐색",
+     "definition": "Public promotional/informational presentation of a supplied object/service; actual commercial or contractual relation UNKNOWN unless separate evidence establishes it. Does not describe the supplied object."
+    },
+    "form": {
+     "code": "d",
+     "label": "digital deliverable or access",
+     "ko": "디지털 결과물·접근",
+     "definition": "Digital work, software or informational digital access."
+    },
+    "subtype": {
+     "code": "dinf",
+     "label": "agent-readable business/product information and discovery service",
+     "ko": "에이전트용 사업자·상품 정보 및 탐색 서비스",
+     "form": "d",
+     "definition": "Digital business/product information and discovery functionality as the supplied service, distinct from promotion of that service and its unverified commercial terms.",
+     "engagements": [
+      "di"
+     ]
+    },
+    "unknown": {
+     "domain": false,
+     "engagement": false,
+     "form": false,
+     "subtype": false
+    },
+    "partial": false
+   }
+  },
+  {
+   "code": "ux-sv-sunk",
+   "expected": {
+    "version": "dgt/0.7-candidate",
+    "revision": "domain-first-draft2",
+    "code": "ux-sv-sunk",
+    "domain": {
+     "code": "ux",
+     "label": "Unknown market domain",
+     "ko": "시장분야 미확인",
+     "definition": "The market domain is not established. Explicit abstention axis.",
+     "includes": [
+      "Known work form with unspecified field"
+     ],
+     "excludes": [
+      "Known market domains",
+      "unsupported known domains shall not be relabelled unknown if domain known"
+     ]
+    },
+    "engagement": {
+     "code": "sv",
+     "label": "performed service",
+     "ko": "용역 제공",
+     "definition": "Supply of a performed service is explicitly described; neither the presence nor absence of booking, payment or availability is implied."
+    },
+    "form": {
+     "code": "s",
+     "label": "performed work or service",
+     "ko": "수행 용역",
+     "definition": "Work performed or service supplied."
+    },
+    "subtype": {
+     "code": "sunk",
+     "label": "UNKNOWN",
+     "ko": "세부 용역 미확인",
+     "form": "s",
+     "definition": "Performed work explicitly known, market field and subtype unestablished.",
+     "engagements": [
+      "sv"
+     ]
+    },
+    "unknown": {
+     "domain": true,
+     "engagement": false,
+     "form": false,
+     "subtype": true
+    },
+    "partial": true
+   }
+  }
+ ],
+ "marked": [
+  {
+   "code": "8c:gx-li-dpuz;g=adv.puz!;k=base",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:gx-li-dpuz;g=adv.puz!;k=base",
+    "base": {
+     "domain": "gx",
+     "engagement": "li",
+     "subtype": "dpuz"
+    },
+    "facets": {
+     "g": {
+      "state": "asserted",
+      "values": [
+       "adv",
+       "puz"
+      ],
+      "complete": true
+     },
+     "k": {
+      "state": "asserted",
+      "values": [
+       "base"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:gx-li-dpuz;g=puz+;k=dlc",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:gx-li-dpuz;g=puz+;k=dlc",
+    "base": {
+     "domain": "gx",
+     "engagement": "li",
+     "subtype": "dpuz"
+    },
+    "facets": {
+     "g": {
+      "state": "asserted",
+      "values": [
+       "puz"
+      ],
+      "complete": false
+     },
+     "k": {
+      "state": "asserted",
+      "values": [
+       "dlc"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:gx-su-dgam;g=act.rpg+;k=base;pm=coop.solo!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:gx-su-dgam;g=act.rpg+;k=base;pm=coop.solo!",
+    "base": {
+     "domain": "gx",
+     "engagement": "su",
+     "subtype": "dgam"
+    },
+    "facets": {
+     "g": {
+      "state": "asserted",
+      "values": [
+       "act",
+       "rpg"
+      ],
+      "complete": false
+     },
+     "k": {
+      "state": "asserted",
+      "values": [
+       "base"
+      ],
+      "complete": null
+     },
+     "pm": {
+      "state": "asserted",
+      "values": [
+       "coop",
+       "solo"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:gx-di-dgam;g=?;k=demo;pm=vs+",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:gx-di-dgam;g=?;k=demo;pm=vs+",
+    "base": {
+     "domain": "gx",
+     "engagement": "di",
+     "subtype": "dgam"
+    },
+    "facets": {
+     "g": {
+      "state": "unknown",
+      "values": [],
+      "complete": null
+     },
+     "k": {
+      "state": "asserted",
+      "values": [
+       "demo"
+      ],
+      "complete": null
+     },
+     "pm": {
+      "state": "asserted",
+      "values": [
+       "vs"
+      ],
+      "complete": false
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:cx-su-dvid;g=crm.thr!;m=serie;st=live!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:cx-su-dvid;g=crm.thr!;m=serie;st=live!",
+    "base": {
+     "domain": "cx",
+     "engagement": "su",
+     "subtype": "dvid"
+    },
+    "facets": {
+     "g": {
+      "state": "asserted",
+      "values": [
+       "crm",
+       "thr"
+      ],
+      "complete": true
+     },
+     "m": {
+      "state": "asserted",
+      "values": [
+       "serie"
+      ],
+      "complete": null
+     },
+     "st": {
+      "state": "asserted",
+      "values": [
+       "live"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:cx-li-dvid;g=~;m=film;st=doc!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:cx-li-dvid;g=~;m=film;st=doc!",
+    "base": {
+     "domain": "cx",
+     "engagement": "li",
+     "subtype": "dvid"
+    },
+    "facets": {
+     "g": {
+      "state": "na",
+      "values": [],
+      "complete": null
+     },
+     "m": {
+      "state": "asserted",
+      "values": [
+       "film"
+      ],
+      "complete": null
+     },
+     "st": {
+      "state": "asserted",
+      "values": [
+       "doc"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:cx-rn-dvid;g=fan+;m=film;st=anim.doc!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:cx-rn-dvid;g=fan+;m=film;st=anim.doc!",
+    "base": {
+     "domain": "cx",
+     "engagement": "rn",
+     "subtype": "dvid"
+    },
+    "facets": {
+     "g": {
+      "state": "asserted",
+      "values": [
+       "fan"
+      ],
+      "complete": false
+     },
+     "m": {
+      "state": "asserted",
+      "values": [
+       "film"
+      ],
+      "complete": null
+     },
+     "st": {
+      "state": "asserted",
+      "values": [
+       "anim",
+       "doc"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:cx-uk-dvid;g=?;m=serie;st=live!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:cx-uk-dvid;g=?;m=serie;st=live!",
+    "base": {
+     "domain": "cx",
+     "engagement": "uk",
+     "subtype": "dvid"
+    },
+    "facets": {
+     "g": {
+      "state": "unknown",
+      "values": [],
+      "complete": null
+     },
+     "m": {
+      "state": "asserted",
+      "values": [
+       "serie"
+      ],
+      "complete": null
+     },
+     "st": {
+      "state": "asserted",
+      "values": [
+       "live"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": true
+   }
+  },
+  {
+   "code": "8c:cx-tk-eflm;g=fan.rom+",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:cx-tk-eflm;g=fan.rom+",
+    "base": {
+     "domain": "cx",
+     "engagement": "tk",
+     "subtype": "eflm"
+    },
+    "facets": {
+     "g": {
+      "state": "asserted",
+      "values": [
+       "fan",
+       "rom"
+      ],
+      "complete": false
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:cx-di-eflm;g=com!;st=anim!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:cx-di-eflm;g=com!;st=anim!",
+    "base": {
+     "domain": "cx",
+     "engagement": "di",
+     "subtype": "eflm"
+    },
+    "facets": {
+     "g": {
+      "state": "asserted",
+      "values": [
+       "com"
+      ],
+      "complete": true
+     },
+     "st": {
+      "state": "asserted",
+      "values": [
+       "anim"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:cx-tk-eflm;g=~;st=doc!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:cx-tk-eflm;g=~;st=doc!",
+    "base": {
+     "domain": "cx",
+     "engagement": "tk",
+     "subtype": "eflm"
+    },
+    "facets": {
+     "g": {
+      "state": "na",
+      "values": [],
+      "complete": null
+     },
+     "st": {
+      "state": "asserted",
+      "values": [
+       "doc"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:mx-tk-econ;g=jazz!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:mx-tk-econ;g=jazz!",
+    "base": {
+     "domain": "mx",
+     "engagement": "tk",
+     "subtype": "econ"
+    },
+    "facets": {
+     "g": {
+      "state": "asserted",
+      "values": [
+       "jazz"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:mx-su-dmus;g=elec.pop+",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:mx-su-dmus;g=elec.pop+",
+    "base": {
+     "domain": "mx",
+     "engagement": "su",
+     "subtype": "dmus"
+    },
+    "facets": {
+     "g": {
+      "state": "asserted",
+      "values": [
+       "elec",
+       "pop"
+      ],
+      "complete": false
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:mx-di-dmus;g=folk.rock!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:mx-di-dmus;g=folk.rock!",
+    "base": {
+     "domain": "mx",
+     "engagement": "di",
+     "subtype": "dmus"
+    },
+    "facets": {
+     "g": {
+      "state": "asserted",
+      "values": [
+       "folk",
+       "rock"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:mx-di-econ;g=clas.ost+",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:mx-di-econ;g=clas.ost+",
+    "base": {
+     "domain": "mx",
+     "engagement": "di",
+     "subtype": "econ"
+    },
+    "facets": {
+     "g": {
+      "state": "asserted",
+      "values": [
+       "clas",
+       "ost"
+      ],
+      "complete": false
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:cx-tk-eprf;f=play",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:cx-tk-eprf;f=play",
+    "base": {
+     "domain": "cx",
+     "engagement": "tk",
+     "subtype": "eprf"
+    },
+    "facets": {
+     "f": {
+      "state": "asserted",
+      "values": [
+       "play"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:cx-tk-eprf;f=musi",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:cx-tk-eprf;f=musi",
+    "base": {
+     "domain": "cx",
+     "engagement": "tk",
+     "subtype": "eprf"
+    },
+    "facets": {
+     "f": {
+      "state": "asserted",
+      "values": [
+       "musi"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:cx-di-eprf;f=stnd",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:cx-di-eprf;f=stnd",
+    "base": {
+     "domain": "cx",
+     "engagement": "di",
+     "subtype": "eprf"
+    },
+    "facets": {
+     "f": {
+      "state": "asserted",
+      "values": [
+       "stnd"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:px-su-dwtn;g=com.slif!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:px-su-dwtn;g=com.slif!",
+    "base": {
+     "domain": "px",
+     "engagement": "su",
+     "subtype": "dwtn"
+    },
+    "facets": {
+     "g": {
+      "state": "asserted",
+      "values": [
+       "com",
+       "slif"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:px-li-dwnv;g=fan.rom+",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:px-li-dwnv;g=fan.rom+",
+    "base": {
+     "domain": "px",
+     "engagement": "li",
+     "subtype": "dwnv"
+    },
+    "facets": {
+     "g": {
+      "state": "asserted",
+      "values": [
+       "fan",
+       "rom"
+      ],
+      "complete": false
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:px-rn-dwtn;g=mys!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:px-rn-dwtn;g=mys!",
+    "base": {
+     "domain": "px",
+     "engagement": "rn",
+     "subtype": "dwtn"
+    },
+    "facets": {
+     "g": {
+      "state": "asserted",
+      "values": [
+       "mys"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:px-uk-dwnv;g=?",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:px-uk-dwnv;g=?",
+    "base": {
+     "domain": "px",
+     "engagement": "uk",
+     "subtype": "dwnv"
+    },
+    "facets": {
+     "g": {
+      "state": "unknown",
+      "values": [],
+      "complete": null
+     }
+    },
+    "engagementUnknown": true
+   }
+  },
+  {
+   "code": "8c:px-li-dbok;f=nonf;g=~",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:px-li-dbok;f=nonf;g=~",
+    "base": {
+     "domain": "px",
+     "engagement": "li",
+     "subtype": "dbok"
+    },
+    "facets": {
+     "f": {
+      "state": "asserted",
+      "values": [
+       "nonf"
+      ],
+      "complete": null
+     },
+     "g": {
+      "state": "na",
+      "values": [],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:px-sa-pbok;f=novel;g=fan.mys+",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:px-sa-pbok;f=novel;g=fan.mys+",
+    "base": {
+     "domain": "px",
+     "engagement": "sa",
+     "subtype": "pbok"
+    },
+    "facets": {
+     "f": {
+      "state": "asserted",
+      "values": [
+       "novel"
+      ],
+      "complete": null
+     },
+     "g": {
+      "state": "asserted",
+      "values": [
+       "fan",
+       "mys"
+      ],
+      "complete": false
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:px-sa-pbok;f=essay",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:px-sa-pbok;f=essay",
+    "base": {
+     "domain": "px",
+     "engagement": "sa",
+     "subtype": "pbok"
+    },
+    "facets": {
+     "f": {
+      "state": "asserted",
+      "values": [
+       "essay"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:px-li-dbok;f=comic;g=com!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:px-li-dbok;f=comic;g=com!",
+    "base": {
+     "domain": "px",
+     "engagement": "li",
+     "subtype": "dbok"
+    },
+    "facets": {
+     "f": {
+      "state": "asserted",
+      "values": [
+       "comic"
+      ],
+      "complete": null
+     },
+     "g": {
+      "state": "asserted",
+      "values": [
+       "com"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:fx-rs-sdin;cu=kor!;sf=tbl!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:fx-rs-sdin;cu=kor!;sf=tbl!",
+    "base": {
+     "domain": "fx",
+     "engagement": "rs",
+     "subtype": "sdin"
+    },
+    "facets": {
+     "cu": {
+      "state": "asserted",
+      "values": [
+       "kor"
+      ],
+      "complete": true
+     },
+     "sf": {
+      "state": "asserted",
+      "values": [
+       "tbl"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:fx-sv-sdin;cu=jpn+;sf=cnt.crs!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:fx-sv-sdin;cu=jpn+;sf=cnt.crs!",
+    "base": {
+     "domain": "fx",
+     "engagement": "sv",
+     "subtype": "sdin"
+    },
+    "facets": {
+     "cu": {
+      "state": "asserted",
+      "values": [
+       "jpn"
+      ],
+      "complete": false
+     },
+     "sf": {
+      "state": "asserted",
+      "values": [
+       "cnt",
+       "crs"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:fx-di-sdin;cu=sea.wst!;sf=buf+",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:fx-di-sdin;cu=sea.wst!;sf=buf+",
+    "base": {
+     "domain": "fx",
+     "engagement": "di",
+     "subtype": "sdin"
+    },
+    "facets": {
+     "cu": {
+      "state": "asserted",
+      "values": [
+       "sea",
+       "wst"
+      ],
+      "complete": true
+     },
+     "sf": {
+      "state": "asserted",
+      "values": [
+       "buf"
+      ],
+      "complete": false
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:fx-sa-pmea;cu=kor!;rs=heat",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:fx-sa-pmea;cu=kor!;rs=heat",
+    "base": {
+     "domain": "fx",
+     "engagement": "sa",
+     "subtype": "pmea"
+    },
+    "facets": {
+     "cu": {
+      "state": "asserted",
+      "values": [
+       "kor"
+      ],
+      "complete": true
+     },
+     "rs": {
+      "state": "asserted",
+      "values": [
+       "heat"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:fx-sa-pmea;cu=mex.wst+;rs=rdy",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:fx-sa-pmea;cu=mex.wst+;rs=rdy",
+    "base": {
+     "domain": "fx",
+     "engagement": "sa",
+     "subtype": "pmea"
+    },
+    "facets": {
+     "cu": {
+      "state": "asserted",
+      "values": [
+       "mex",
+       "wst"
+      ],
+      "complete": false
+     },
+     "rs": {
+      "state": "asserted",
+      "values": [
+       "rdy"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:fx-sa-pmea;cu=chn!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:fx-sa-pmea;cu=chn!",
+    "base": {
+     "domain": "fx",
+     "engagement": "sa",
+     "subtype": "pmea"
+    },
+    "facets": {
+     "cu": {
+      "state": "asserted",
+      "values": [
+       "chn"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:fx-sa-ppkg;c=snack;st=amb",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:fx-sa-ppkg;c=snack;st=amb",
+    "base": {
+     "domain": "fx",
+     "engagement": "sa",
+     "subtype": "ppkg"
+    },
+    "facets": {
+     "c": {
+      "state": "asserted",
+      "values": [
+       "snack"
+      ],
+      "complete": null
+     },
+     "st": {
+      "state": "asserted",
+      "values": [
+       "amb"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:fx-sa-ppkg;c=dairy;st=chl",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:fx-sa-ppkg;c=dairy;st=chl",
+    "base": {
+     "domain": "fx",
+     "engagement": "sa",
+     "subtype": "ppkg"
+    },
+    "facets": {
+     "c": {
+      "state": "asserted",
+      "values": [
+       "dairy"
+      ],
+      "complete": null
+     },
+     "st": {
+      "state": "asserted",
+      "values": [
+       "chl"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:fx-sa-ppkg;c=sauce",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:fx-sa-ppkg;c=sauce",
+    "base": {
+     "domain": "fx",
+     "engagement": "sa",
+     "subtype": "ppkg"
+    },
+    "facets": {
+     "c": {
+      "state": "asserted",
+      "values": [
+       "sauce"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:hx-sa-pshf;m=wood!;u=book!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:hx-sa-pshf;m=wood!;u=book!",
+    "base": {
+     "domain": "hx",
+     "engagement": "sa",
+     "subtype": "pshf"
+    },
+    "facets": {
+     "m": {
+      "state": "asserted",
+      "values": [
+       "wood"
+      ],
+      "complete": true
+     },
+     "u": {
+      "state": "asserted",
+      "values": [
+       "book"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:hx-sa-pshf;m=metal.plas+;u=kitc!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:hx-sa-pshf;m=metal.plas+;u=kitc!",
+    "base": {
+     "domain": "hx",
+     "engagement": "sa",
+     "subtype": "pshf"
+    },
+    "facets": {
+     "m": {
+      "state": "asserted",
+      "values": [
+       "metal",
+       "plas"
+      ],
+      "complete": false
+     },
+     "u": {
+      "state": "asserted",
+      "values": [
+       "kitc"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:hx-rn-pshf;u=disp.stor+",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:hx-rn-pshf;u=disp.stor+",
+    "base": {
+     "domain": "hx",
+     "engagement": "rn",
+     "subtype": "pshf"
+    },
+    "facets": {
+     "u": {
+      "state": "asserted",
+      "values": [
+       "disp",
+       "stor"
+      ],
+      "complete": false
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:ax-sa-psho;au=adult;ct=wom;u=run!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:ax-sa-psho;au=adult;ct=wom;u=run!",
+    "base": {
+     "domain": "ax",
+     "engagement": "sa",
+     "subtype": "psho"
+    },
+    "facets": {
+     "au": {
+      "state": "asserted",
+      "values": [
+       "adult"
+      ],
+      "complete": null
+     },
+     "ct": {
+      "state": "asserted",
+      "values": [
+       "wom"
+      ],
+      "complete": null
+     },
+     "u": {
+      "state": "asserted",
+      "values": [
+       "run"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:ax-sa-psho;au=child;u=hike+",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:ax-sa-psho;au=child;u=hike+",
+    "base": {
+     "domain": "ax",
+     "engagement": "sa",
+     "subtype": "psho"
+    },
+    "facets": {
+     "au": {
+      "state": "asserted",
+      "values": [
+       "child"
+      ],
+      "complete": null
+     },
+     "u": {
+      "state": "asserted",
+      "values": [
+       "hike"
+      ],
+      "complete": false
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:ax-sa-psho;ct=uni;u=casu.form!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:ax-sa-psho;ct=uni;u=casu.form!",
+    "base": {
+     "domain": "ax",
+     "engagement": "sa",
+     "subtype": "psho"
+    },
+    "facets": {
+     "ct": {
+      "state": "asserted",
+      "values": [
+       "uni"
+      ],
+      "complete": null
+     },
+     "u": {
+      "state": "asserted",
+      "values": [
+       "casu",
+       "form"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:ax-sa-pclo;au=adult;ct=uni;gt=outer;u=casu+",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:ax-sa-pclo;au=adult;ct=uni;gt=outer;u=casu+",
+    "base": {
+     "domain": "ax",
+     "engagement": "sa",
+     "subtype": "pclo"
+    },
+    "facets": {
+     "au": {
+      "state": "asserted",
+      "values": [
+       "adult"
+      ],
+      "complete": null
+     },
+     "ct": {
+      "state": "asserted",
+      "values": [
+       "uni"
+      ],
+      "complete": null
+     },
+     "gt": {
+      "state": "asserted",
+      "values": [
+       "outer"
+      ],
+      "complete": null
+     },
+     "u": {
+      "state": "asserted",
+      "values": [
+       "casu"
+      ],
+      "complete": false
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:ax-rn-pclo;gt=top",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:ax-rn-pclo;gt=top",
+    "base": {
+     "domain": "ax",
+     "engagement": "rn",
+     "subtype": "pclo"
+    },
+    "facets": {
+     "gt": {
+      "state": "asserted",
+      "values": [
+       "top"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:ax-uk-pclo;au=child;gt=innr",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:ax-uk-pclo;au=child;gt=innr",
+    "base": {
+     "domain": "ax",
+     "engagement": "uk",
+     "subtype": "pclo"
+    },
+    "facets": {
+     "au": {
+      "state": "asserted",
+      "values": [
+       "child"
+      ],
+      "complete": null
+     },
+     "gt": {
+      "state": "asserted",
+      "values": [
+       "innr"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": true
+   }
+  },
+  {
+   "code": "8c:ax-di-pclo;gt=suit;u=form.work!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:ax-di-pclo;gt=suit;u=form.work!",
+    "base": {
+     "domain": "ax",
+     "engagement": "di",
+     "subtype": "pclo"
+    },
+    "facets": {
+     "gt": {
+      "state": "asserted",
+      "values": [
+       "suit"
+      ],
+      "complete": null
+     },
+     "u": {
+      "state": "asserted",
+      "values": [
+       "form",
+       "work"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:ex-sa-pssd;if=nvme!;md=ssd",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:ex-sa-pssd;if=nvme!;md=ssd",
+    "base": {
+     "domain": "ex",
+     "engagement": "sa",
+     "subtype": "pssd"
+    },
+    "facets": {
+     "if": {
+      "state": "asserted",
+      "values": [
+       "nvme"
+      ],
+      "complete": true
+     },
+     "md": {
+      "state": "asserted",
+      "values": [
+       "ssd"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:ex-sa-pssd;if=sata.usb!;md=hdd",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:ex-sa-pssd;if=sata.usb!;md=hdd",
+    "base": {
+     "domain": "ex",
+     "engagement": "sa",
+     "subtype": "pssd"
+    },
+    "facets": {
+     "if": {
+      "state": "asserted",
+      "values": [
+       "sata",
+       "usb"
+      ],
+      "complete": true
+     },
+     "md": {
+      "state": "asserted",
+      "values": [
+       "hdd"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:ex-sa-pssd;if=sd!;md=card",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:ex-sa-pssd;if=sd!;md=card",
+    "base": {
+     "domain": "ex",
+     "engagement": "sa",
+     "subtype": "pssd"
+    },
+    "facets": {
+     "if": {
+      "state": "asserted",
+      "values": [
+       "sd"
+      ],
+      "complete": true
+     },
+     "md": {
+      "state": "asserted",
+      "values": [
+       "card"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:ex-sa-pssd;if=usb+;md=?",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:ex-sa-pssd;if=usb+;md=?",
+    "base": {
+     "domain": "ex",
+     "engagement": "sa",
+     "subtype": "pssd"
+    },
+    "facets": {
+     "if": {
+      "state": "asserted",
+      "values": [
+       "usb"
+      ],
+      "complete": false
+     },
+     "md": {
+      "state": "unknown",
+      "values": [],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:bx-rs-sprs;sk=hair!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:bx-rs-sprs;sk=hair!",
+    "base": {
+     "domain": "bx",
+     "engagement": "rs",
+     "subtype": "sprs"
+    },
+    "facets": {
+     "sk": {
+      "state": "asserted",
+      "values": [
+       "hair"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:bx-ap-sprs;sk=lash.nail+",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:bx-ap-sprs;sk=lash.nail+",
+    "base": {
+     "domain": "bx",
+     "engagement": "ap",
+     "subtype": "sprs"
+    },
+    "facets": {
+     "sk": {
+      "state": "asserted",
+      "values": [
+       "lash",
+       "nail"
+      ],
+      "complete": false
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:bx-sv-sprs;sk=mass.skin!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:bx-sv-sprs;sk=mass.skin!",
+    "base": {
+     "domain": "bx",
+     "engagement": "sv",
+     "subtype": "sprs"
+    },
+    "facets": {
+     "sk": {
+      "state": "asserted",
+      "values": [
+       "mass",
+       "skin"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:bx-di-sprs;sk=makup+",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:bx-di-sprs;sk=makup+",
+    "base": {
+     "domain": "bx",
+     "engagement": "di",
+     "subtype": "sprs"
+    },
+    "facets": {
+     "sk": {
+      "state": "asserted",
+      "values": [
+       "makup"
+      ],
+      "complete": false
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:tx-sa-pbik;fd=n;u=city",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:tx-sa-pbik;fd=n;u=city",
+    "base": {
+     "domain": "tx",
+     "engagement": "sa",
+     "subtype": "pbik"
+    },
+    "facets": {
+     "fd": {
+      "state": "asserted",
+      "values": [
+       "n"
+      ],
+      "complete": null
+     },
+     "u": {
+      "state": "asserted",
+      "values": [
+       "city"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:tx-rn-pbik;fd=y;u=?",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:tx-rn-pbik;fd=y;u=?",
+    "base": {
+     "domain": "tx",
+     "engagement": "rn",
+     "subtype": "pbik"
+    },
+    "facets": {
+     "fd": {
+      "state": "asserted",
+      "values": [
+       "y"
+      ],
+      "complete": null
+     },
+     "u": {
+      "state": "unknown",
+      "values": [],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:tx-uk-pbik;u=cargo",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:tx-uk-pbik;u=cargo",
+    "base": {
+     "domain": "tx",
+     "engagement": "uk",
+     "subtype": "pbik"
+    },
+    "facets": {
+     "u": {
+      "state": "asserted",
+      "values": [
+       "cargo"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": true
+   }
+  },
+  {
+   "code": "8c:tx-tr-srai;rc=hsr",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:tx-tr-srai;rc=hsr",
+    "base": {
+     "domain": "tx",
+     "engagement": "tr",
+     "subtype": "srai"
+    },
+    "facets": {
+     "rc": {
+      "state": "asserted",
+      "values": [
+       "hsr"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:tx-tr-srai;rc=intc",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:tx-tr-srai;rc=intc",
+    "base": {
+     "domain": "tx",
+     "engagement": "tr",
+     "subtype": "srai"
+    },
+    "facets": {
+     "rc": {
+      "state": "asserted",
+      "values": [
+       "intc"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:tx-tr-srai;rc=urbn",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:tx-tr-srai;rc=urbn",
+    "base": {
+     "domain": "tx",
+     "engagement": "tr",
+     "subtype": "srai"
+    },
+    "facets": {
+     "rc": {
+      "state": "asserted",
+      "values": [
+       "urbn"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:tx-rs-stax;vc=std!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:tx-rs-stax;vc=std!",
+    "base": {
+     "domain": "tx",
+     "engagement": "rs",
+     "subtype": "stax"
+    },
+    "facets": {
+     "vc": {
+      "state": "asserted",
+      "values": [
+       "std"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:tx-sv-stax;vc=large.whch+",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:tx-sv-stax;vc=large.whch+",
+    "base": {
+     "domain": "tx",
+     "engagement": "sv",
+     "subtype": "stax"
+    },
+    "facets": {
+     "vc": {
+      "state": "asserted",
+      "values": [
+       "large",
+       "whch"
+      ],
+      "complete": false
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:tx-di-stax;vc=prem+",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:tx-di-stax;vc=prem+",
+    "base": {
+     "domain": "tx",
+     "engagement": "di",
+     "subtype": "stax"
+    },
+    "facets": {
+     "vc": {
+      "state": "asserted",
+      "values": [
+       "prem"
+      ],
+      "complete": false
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:tx-sv-sdel;cg=docs.prcl!;rg=dom!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:tx-sv-sdel;cg=docs.prcl!;rg=dom!",
+    "base": {
+     "domain": "tx",
+     "engagement": "sv",
+     "subtype": "sdel"
+    },
+    "facets": {
+     "cg": {
+      "state": "asserted",
+      "values": [
+       "docs",
+       "prcl"
+      ],
+      "complete": true
+     },
+     "rg": {
+      "state": "asserted",
+      "values": [
+       "dom"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:tx-sv-sdel;cg=cold+;rg=dom.intl!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:tx-sv-sdel;cg=cold+;rg=dom.intl!",
+    "base": {
+     "domain": "tx",
+     "engagement": "sv",
+     "subtype": "sdel"
+    },
+    "facets": {
+     "cg": {
+      "state": "asserted",
+      "values": [
+       "cold"
+      ],
+      "complete": false
+     },
+     "rg": {
+      "state": "asserted",
+      "values": [
+       "dom",
+       "intl"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:tx-sv-sdel;rg=intl+",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:tx-sv-sdel;rg=intl+",
+    "base": {
+     "domain": "tx",
+     "engagement": "sv",
+     "subtype": "sdel"
+    },
+    "facets": {
+     "rg": {
+      "state": "asserted",
+      "values": [
+       "intl"
+      ],
+      "complete": false
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:lx-rs-slod;rm=dbl.twin+;st=hotel!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:lx-rs-slod;rm=dbl.twin+;st=hotel!",
+    "base": {
+     "domain": "lx",
+     "engagement": "rs",
+     "subtype": "slod"
+    },
+    "facets": {
+     "rm": {
+      "state": "asserted",
+      "values": [
+       "dbl",
+       "twin"
+      ],
+      "complete": false
+     },
+     "st": {
+      "state": "asserted",
+      "values": [
+       "hotel"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:lx-sv-slod;rm=fam!;st=gsth.hanok!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:lx-sv-slod;rm=fam!;st=gsth.hanok!",
+    "base": {
+     "domain": "lx",
+     "engagement": "sv",
+     "subtype": "slod"
+    },
+    "facets": {
+     "rm": {
+      "state": "asserted",
+      "values": [
+       "fam"
+      ],
+      "complete": true
+     },
+     "st": {
+      "state": "asserted",
+      "values": [
+       "gsth",
+       "hanok"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:lx-di-slod;st=camp!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:lx-di-slod;st=camp!",
+    "base": {
+     "domain": "lx",
+     "engagement": "di",
+     "subtype": "slod"
+    },
+    "facets": {
+     "st": {
+      "state": "asserted",
+      "values": [
+       "camp"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:ed-en-slng;dl=onl!;ln=ja!;lv=beg!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:ed-en-slng;dl=onl!;ln=ja!;lv=beg!",
+    "base": {
+     "domain": "ed",
+     "engagement": "en",
+     "subtype": "slng"
+    },
+    "facets": {
+     "dl": {
+      "state": "asserted",
+      "values": [
+       "onl"
+      ],
+      "complete": true
+     },
+     "ln": {
+      "state": "asserted",
+      "values": [
+       "ja"
+      ],
+      "complete": true
+     },
+     "lv": {
+      "state": "asserted",
+      "values": [
+       "beg"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:ed-en-slng;ln=de.fr+",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:ed-en-slng;ln=de.fr+",
+    "base": {
+     "domain": "ed",
+     "engagement": "en",
+     "subtype": "slng"
+    },
+    "facets": {
+     "ln": {
+      "state": "asserted",
+      "values": [
+       "de",
+       "fr"
+      ],
+      "complete": false
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:ed-en-slng;dl=inp.onl!;ln=ko!;lv=adv.mid!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:ed-en-slng;dl=inp.onl!;ln=ko!;lv=adv.mid!",
+    "base": {
+     "domain": "ed",
+     "engagement": "en",
+     "subtype": "slng"
+    },
+    "facets": {
+     "dl": {
+      "state": "asserted",
+      "values": [
+       "inp",
+       "onl"
+      ],
+      "complete": true
+     },
+     "ln": {
+      "state": "asserted",
+      "values": [
+       "ko"
+      ],
+      "complete": true
+     },
+     "lv": {
+      "state": "asserted",
+      "values": [
+       "adv",
+       "mid"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:ed-en-sskl;dl=inp!;sb=arts",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:ed-en-sskl;dl=inp!;sb=arts",
+    "base": {
+     "domain": "ed",
+     "engagement": "en",
+     "subtype": "sskl"
+    },
+    "facets": {
+     "dl": {
+      "state": "asserted",
+      "values": [
+       "inp"
+      ],
+      "complete": true
+     },
+     "sb": {
+      "state": "asserted",
+      "values": [
+       "arts"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:ed-en-sskl;lv=beg!;sb=code",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:ed-en-sskl;lv=beg!;sb=code",
+    "base": {
+     "domain": "ed",
+     "engagement": "en",
+     "subtype": "sskl"
+    },
+    "facets": {
+     "lv": {
+      "state": "asserted",
+      "values": [
+       "beg"
+      ],
+      "complete": true
+     },
+     "sb": {
+      "state": "asserted",
+      "values": [
+       "code"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:ed-di-sskl;sb=cook",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:ed-di-sskl;sb=cook",
+    "base": {
+     "domain": "ed",
+     "engagement": "di",
+     "subtype": "sskl"
+    },
+    "facets": {
+     "sb": {
+      "state": "asserted",
+      "values": [
+       "cook"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:hc-ap-shsc;pg=gen!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:hc-ap-shsc;pg=gen!",
+    "base": {
+     "domain": "hc",
+     "engagement": "ap",
+     "subtype": "shsc"
+    },
+    "facets": {
+     "pg": {
+      "state": "asserted",
+      "values": [
+       "gen"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:hc-sv-shsc;pg=dent.empl+",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:hc-sv-shsc;pg=dent.empl+",
+    "base": {
+     "domain": "hc",
+     "engagement": "sv",
+     "subtype": "shsc"
+    },
+    "facets": {
+     "pg": {
+      "state": "asserted",
+      "values": [
+       "dent",
+       "empl"
+      ],
+      "complete": false
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:hc-di-shsc;pg=targ+",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:hc-di-shsc;pg=targ+",
+    "base": {
+     "domain": "hc",
+     "engagement": "di",
+     "subtype": "shsc"
+    },
+    "facets": {
+     "pg": {
+      "state": "asserted",
+      "values": [
+       "targ"
+      ],
+      "complete": false
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:sx-su-dsft;fn=acct!;us=biz!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:sx-su-dsft;fn=acct!;us=biz!",
+    "base": {
+     "domain": "sx",
+     "engagement": "su",
+     "subtype": "dsft"
+    },
+    "facets": {
+     "fn": {
+      "state": "asserted",
+      "values": [
+       "acct"
+      ],
+      "complete": true
+     },
+     "us": {
+      "state": "asserted",
+      "values": [
+       "biz"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:sx-su-dsft;fn=colab.ofc+",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:sx-su-dsft;fn=colab.ofc+",
+    "base": {
+     "domain": "sx",
+     "engagement": "su",
+     "subtype": "dsft"
+    },
+    "facets": {
+     "fn": {
+      "state": "asserted",
+      "values": [
+       "colab",
+       "ofc"
+      ],
+      "complete": false
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:sx-di-dsft;fn=media!;us=biz.indv!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:sx-di-dsft;fn=media!;us=biz.indv!",
+    "base": {
+     "domain": "sx",
+     "engagement": "di",
+     "subtype": "dsft"
+    },
+    "facets": {
+     "fn": {
+      "state": "asserted",
+      "values": [
+       "media"
+      ],
+      "complete": true
+     },
+     "us": {
+      "state": "asserted",
+      "values": [
+       "biz",
+       "indv"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:gx-li-dpuz;g=puz!;k=?",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:gx-li-dpuz;g=puz!;k=?",
+    "base": {
+     "domain": "gx",
+     "engagement": "li",
+     "subtype": "dpuz"
+    },
+    "facets": {
+     "g": {
+      "state": "asserted",
+      "values": [
+       "puz"
+      ],
+      "complete": true
+     },
+     "k": {
+      "state": "unknown",
+      "values": [],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:tx-sa-pbik;fd=n;u=?",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:tx-sa-pbik;fd=n;u=?",
+    "base": {
+     "domain": "tx",
+     "engagement": "sa",
+     "subtype": "pbik"
+    },
+    "facets": {
+     "fd": {
+      "state": "asserted",
+      "values": [
+       "n"
+      ],
+      "complete": null
+     },
+     "u": {
+      "state": "unknown",
+      "values": [],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:gx-li-dpuz;g=puz+;k=base",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:gx-li-dpuz;g=puz+;k=base",
+    "base": {
+     "domain": "gx",
+     "engagement": "li",
+     "subtype": "dpuz"
+    },
+    "facets": {
+     "g": {
+      "state": "asserted",
+      "values": [
+       "puz"
+      ],
+      "complete": false
+     },
+     "k": {
+      "state": "asserted",
+      "values": [
+       "base"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:gx-li-dgam;g=act!;k=base",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:gx-li-dgam;g=act!;k=base",
+    "base": {
+     "domain": "gx",
+     "engagement": "li",
+     "subtype": "dgam"
+    },
+    "facets": {
+     "g": {
+      "state": "asserted",
+      "values": [
+       "act"
+      ],
+      "complete": true
+     },
+     "k": {
+      "state": "asserted",
+      "values": [
+       "base"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:px-li-dbok;f=poem",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:px-li-dbok;f=poem",
+    "base": {
+     "domain": "px",
+     "engagement": "li",
+     "subtype": "dbok"
+    },
+    "facets": {
+     "f": {
+      "state": "asserted",
+      "values": [
+       "poem"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:px-li-dbok;f=refr;g=~",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:px-li-dbok;f=refr;g=~",
+    "base": {
+     "domain": "px",
+     "engagement": "li",
+     "subtype": "dbok"
+    },
+    "facets": {
+     "f": {
+      "state": "asserted",
+      "values": [
+       "refr"
+      ],
+      "complete": null
+     },
+     "g": {
+      "state": "na",
+      "values": [],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:px-li-dbok;f=novel",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:px-li-dbok;f=novel",
+    "base": {
+     "domain": "px",
+     "engagement": "li",
+     "subtype": "dbok"
+    },
+    "facets": {
+     "f": {
+      "state": "asserted",
+      "values": [
+       "novel"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:px-sa-pbok;f=comic;g=act!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:px-sa-pbok;f=comic;g=act!",
+    "base": {
+     "domain": "px",
+     "engagement": "sa",
+     "subtype": "pbok"
+    },
+    "facets": {
+     "f": {
+      "state": "asserted",
+      "values": [
+       "comic"
+      ],
+      "complete": null
+     },
+     "g": {
+      "state": "asserted",
+      "values": [
+       "act"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:cx-su-dvid;g=~;m=serie;st=doc!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:cx-su-dvid;g=~;m=serie;st=doc!",
+    "base": {
+     "domain": "cx",
+     "engagement": "su",
+     "subtype": "dvid"
+    },
+    "facets": {
+     "g": {
+      "state": "na",
+      "values": [],
+      "complete": null
+     },
+     "m": {
+      "state": "asserted",
+      "values": [
+       "serie"
+      ],
+      "complete": null
+     },
+     "st": {
+      "state": "asserted",
+      "values": [
+       "doc"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:cx-tk-eflm;g=~;st=doc!",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:cx-tk-eflm;g=~;st=doc!",
+    "base": {
+     "domain": "cx",
+     "engagement": "tk",
+     "subtype": "eflm"
+    },
+    "facets": {
+     "g": {
+      "state": "na",
+      "values": [],
+      "complete": null
+     },
+     "st": {
+      "state": "asserted",
+      "values": [
+       "doc"
+      ],
+      "complete": true
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:ex-sa-pssd;if=nvme.sata.usb!;md=ssd",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:ex-sa-pssd;if=nvme.sata.usb!;md=ssd",
+    "base": {
+     "domain": "ex",
+     "engagement": "sa",
+     "subtype": "pssd"
+    },
+    "facets": {
+     "if": {
+      "state": "asserted",
+      "values": [
+       "nvme",
+       "sata",
+       "usb"
+      ],
+      "complete": true
+     },
+     "md": {
+      "state": "asserted",
+      "values": [
+       "ssd"
+      ],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  },
+  {
+   "code": "8c:ex-sa-pssd;if=nvme.sd!;md=?",
+   "expected": {
+    "version": "dgt/0.8-candidate",
+    "revision": "facets-r1",
+    "code": "8c:ex-sa-pssd;if=nvme.sd!;md=?",
+    "base": {
+     "domain": "ex",
+     "engagement": "sa",
+     "subtype": "pssd"
+    },
+    "facets": {
+     "if": {
+      "state": "asserted",
+      "values": [
+       "nvme",
+       "sd"
+      ],
+      "complete": true
+     },
+     "md": {
+      "state": "unknown",
+      "values": [],
+      "complete": null
+     }
+    },
+    "engagementUnknown": false
+   }
+  }
+ ],
+ "invalid": [
+  {
+   "input": "8c:gx-li-dgam;g=puz!;k=base",
+   "error": "C3"
+  },
+  {
+   "input": "8c:gx-li-dpuz;g=adv!;k=base",
+   "error": "C2"
+  },
+  {
+   "input": "gx-li-dgam",
+   "error": "version-required"
+  },
+  {
+   "input": "8c:cx-su-dvid;g=~;m=film;st=live!",
+   "error": "C6"
+  },
+  {
+   "input": "8c:cx-su-dvid;g=dra!;m=film",
+   "error": "missing-required"
+  },
+  {
+   "input": "8c:cx-tk-eflm;g=~",
+   "error": "C6"
+  },
+  {
+   "input": "8c:cx-tk-eflm;st=doc!",
+   "error": "missing-required"
+  },
+  {
+   "input": "8c:mx-su-dmus;g=polka!",
+   "error": "value"
+  },
+  {
+   "input": "8c:mx-su-dmus;g=pop",
+   "error": "completeness"
+  },
+  {
+   "input": "8c:cx-tk-eprf;g=act!",
+   "error": "unknown-key"
+  },
+  {
+   "input": "8c:cx-tk-eprf;f=play!",
+   "error": "completeness"
+  },
+  {
+   "input": "8c:px-su-dwtn;g=~",
+   "error": "state"
+  },
+  {
+   "input": "px-su-dwtn",
+   "error": "version-required"
+  },
+  {
+   "input": "8c:px-li-dbok;f=nonf;g=dra!",
+   "error": "C4"
+  },
+  {
+   "input": "8c:px-li-dbok;f=novel;g=~",
+   "error": "C5"
+  },
+  {
+   "input": "8c:fx-rs-sdin;sf=tbl!",
+   "error": "missing-required"
+  },
+  {
+   "input": "8c:fx-sa-sdin;cu=kor!",
+   "error": "engagement"
+  },
+  {
+   "input": "8c:fx-sa-pmea;cu=?",
+   "error": "C1"
+  },
+  {
+   "input": "8c:fx-sa-pmea;cu=kor!;rs=heat!",
+   "error": "completeness"
+  },
+  {
+   "input": "8c:fx-sa-ppkg;c=?;st=?",
+   "error": "state"
+  },
+  {
+   "input": "8c:fx-sa-ppkg;c=snack;exp=amb",
+   "error": "unknown-key"
+  },
+  {
+   "input": "8c:hx-sa-pshf;m=wood!",
+   "error": "missing-required"
+  },
+  {
+   "input": "8c:hx-sa-pshf;u=stor.book!",
+   "error": "order"
+  },
+  {
+   "input": "8c:ax-sa-psho;au=adult",
+   "error": "missing-required"
+  },
+  {
+   "input": "8c:ax-sa-psho;size=240;u=run!",
+   "error": "syntax"
+  },
+  {
+   "input": "8c:ax-sa-pclo;au=adult",
+   "error": "missing-required"
+  },
+  {
+   "input": "ax-sa-pclo",
+   "error": "version-required"
+  },
+  {
+   "input": "8c:ex-sa-pssd;if=nvme!;md=hdd",
+   "error": "C7"
+  },
+  {
+   "input": "8c:ex-sa-pssd;if=sata+;md=udrv",
+   "error": "C7"
+  },
+  {
+   "input": "bx-sv-sprs",
+   "error": "version-required"
+  },
+  {
+   "input": "8c:bx-sv-sprs;sk=cure!",
+   "error": "value"
+  },
+  {
+   "input": "8c:tx-sa-pbik;u=?",
+   "error": "C1"
+  },
+  {
+   "input": "8c:tx-sa-pbik;u=?;fd=y",
+   "error": "order"
+  },
+  {
+   "input": "8c:tx-tr-srai;rc=?",
+   "error": "C1"
+  },
+  {
+   "input": "8c:tx-tr-srai;rc=hsr.intc!",
+   "error": "completeness"
+  },
+  {
+   "input": "8c:tx-rs-stax;vc=std",
+   "error": "completeness"
+  },
+  {
+   "input": "8c:tx-rs-stax;vc=std.std!",
+   "error": "duplicate"
+  },
+  {
+   "input": "8c:tx-sv-sdel;cg=docs!",
+   "error": "missing-required"
+  },
+  {
+   "input": "8c:tx-sv-sdel;rg=dom!;rg=intl!",
+   "error": "duplicate"
+  },
+  {
+   "input": "8c:lx-rs-slod;rm=dbl!",
+   "error": "missing-required"
+  },
+  {
+   "input": "8c:lx-rs-slod;st=hotel!;rm=dbl!",
+   "error": "order"
+  },
+  {
+   "input": "8c:ed-en-slng;dl=onl!",
+   "error": "missing-required"
+  },
+  {
+   "input": "8c:ed-en-slng;ln=en!;lv=?",
+   "error": "state"
+  },
+  {
+   "input": "ed-en-sskl",
+   "error": "version-required"
+  },
+  {
+   "input": "8c:ed-en-sskl;lv=beg!",
+   "error": "missing-required"
+  },
+  {
+   "input": "8c:hc-ap-shsc;pg=?",
+   "error": "C1"
+  },
+  {
+   "input": "8c:hc-ap-shsc;pg=cure!",
+   "error": "value"
+  },
+  {
+   "input": "8c:sx-su-dsft;us=biz!",
+   "error": "missing-required"
+  },
+  {
+   "input": "8c:sx-su-dsft;fn=acct!;price=0",
+   "error": "syntax"
+  },
+  {
+   "input": "8c:gx-li-dpuz;g=puz+;k=?",
+   "error": "C1"
+  },
+  {
+   "input": "8c:tx-sa-pbik;u=?",
+   "error": "C1"
+  },
+  {
+   "input": "8c:gx-li-dpuz;g=act!;k=base",
+   "error": "C2"
+  },
+  {
+   "input": "8c:gx-li-dpuz;g=?;k=base",
+   "error": "C2"
+  },
+  {
+   "input": "8c:gx-li-dpuz;k=base",
+   "error": "missing-required"
+  },
+  {
+   "input": "8c:gx-li-dgam;g=act.puz!;k=base",
+   "error": "C3"
+  },
+  {
+   "input": "8c:px-li-dbok;f=essay;g=rom!",
+   "error": "C4"
+  },
+  {
+   "input": "8c:px-sa-pbok;f=refr;g=sf+",
+   "error": "C4"
+  },
+  {
+   "input": "8c:px-li-dbok;f=comic;g=~",
+   "error": "C5"
+  },
+  {
+   "input": "8c:px-sa-pbok;f=novel;g=~",
+   "error": "C5"
+  },
+  {
+   "input": "8c:cx-su-dvid;g=~;m=film;st=anim!",
+   "error": "C6"
+  },
+  {
+   "input": "8c:cx-su-dvid;g=~;m=film;st=?",
+   "error": "C6"
+  },
+  {
+   "input": "8c:cx-di-eflm;g=~;st=live!",
+   "error": "C6"
+  },
+  {
+   "input": "8c:ex-sa-pssd;if=sd!;md=ssd",
+   "error": "C7"
+  },
+  {
+   "input": "8c:ex-sa-pssd;if=usb!;md=card",
+   "error": "C7"
+  },
+  {
+   "input": "8c:ex-sa-pssd;if=sata.usb!;md=udrv",
+   "error": "C7"
+  },
+  {
+   "input": "8c:gx-di-dpuz",
+   "error": "syntax"
+  },
+  {
+   "input": "8c:ex-sa-pphn;os=ios",
+   "error": "hold"
+  },
+  {
+   "input": "8C:gx-li-dpuz;g=puz!;k=base",
+   "error": "syntax"
+  },
+  {
+   "input": "8c:GX-li-dpuz;g=puz!;k=base",
+   "error": "syntax"
+  },
+  {
+   "input": " 8c:gx-li-dpuz;g=puz!;k=base",
+   "error": "syntax"
+  },
+  {
+   "input": "8c:gx-li-dpuz;g=puz!;k=base;",
+   "error": "syntax"
+  },
+  {
+   "input": "9:gx-li-dpuz;g=puz!;k=base",
+   "error": "syntax"
+  },
+  {
+   "input": "gx-di-dpuz+ix-di-dinf",
+   "error": "syntax"
+  },
+  {
+   "input": "fx-sv-sdin ",
+   "error": "syntax"
+  },
+  {
+   "input": "",
+   "error": "syntax"
+  }
+ ]
+}

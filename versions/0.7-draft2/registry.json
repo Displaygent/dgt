@@ -1,0 +1,720 @@
+{
+  "version": "dgt/0.7-candidate",
+  "revision": "domain-first-draft2",
+  "status": "pilot-candidate-draft2-not-official",
+  "domains": {
+    "hx": {
+      "label": "Home and furnishings",
+      "ko": "가정·가구",
+      "definition": "Household furniture and general domestic appliances or appliance work.",
+      "includes": [
+        "Freestanding furniture, household appliances, appliance-specific repairs"
+      ],
+      "excludes": [
+        "Computing/communications equipment",
+        "real-property leases"
+      ],
+      "subtypes": {
+        "pshf": {
+          "label": "furniture shelf",
+          "ko": "가구 선반",
+          "form": "p",
+          "definition": "Freestanding furniture shelf, not construction work.",
+          "engagements": [
+            "sa",
+            "rn"
+          ]
+        },
+        "papp": {
+          "label": "home appliance",
+          "ko": "가전제품",
+          "form": "p",
+          "definition": "Household-function appliance as tangible good.",
+          "engagements": [
+            "sa"
+          ]
+        },
+        "sarp": {
+          "label": "home appliance repair work",
+          "ko": "가전제품 수리 용역",
+          "form": "s",
+          "definition": "Repair work on appliance, independent of appliance sale.",
+          "engagements": [
+            "sv"
+          ]
+        }
+      }
+    },
+    "tx": {
+      "label": "Transport and logistics",
+      "ko": "교통·운송",
+      "definition": "Mobility objects, passenger transport and parcel logistics.",
+      "includes": [
+        "Bikes, passenger journeys, courier work"
+      ],
+      "excludes": [
+        "Storage space without transport",
+        "device electronics"
+      ],
+      "subtypes": {
+        "pbik": {
+          "label": "electric bicycle",
+          "ko": "전기자전거",
+          "form": "p",
+          "definition": "Electric bicycle as tangible item, not passenger transport.",
+          "engagements": [
+            "sa",
+            "rn",
+            "uk"
+          ]
+        },
+        "srai": {
+          "label": "rail passenger journey",
+          "ko": "철도 여객 이동",
+          "form": "s",
+          "definition": "Carriage of passenger by rail, not sale of train.",
+          "engagements": [
+            "tr"
+          ]
+        },
+        "stax": {
+          "label": "chauffeured taxi ride",
+          "ko": "택시 여객 이동",
+          "form": "s",
+          "definition": "Point-to-point chauffeured passenger service, irrespective of booking route.",
+          "engagements": [
+            "rs",
+            "sv",
+            "di"
+          ]
+        },
+        "sdel": {
+          "label": "parcel delivery work",
+          "ko": "택배 배송 용역",
+          "form": "s",
+          "definition": "Transport and delivery of customer parcels.",
+          "engagements": [
+            "sv"
+          ]
+        }
+      }
+    },
+    "ax": {
+      "label": "Apparel",
+      "ko": "의류·신발",
+      "definition": "Clothing, footwear and dedicated garment modification.",
+      "includes": [
+        "Shoes and alteration labor"
+      ],
+      "excludes": [
+        "Cosmetics",
+        "non-apparel electronics"
+      ],
+      "subtypes": {
+        "psho": {
+          "label": "footwear",
+          "ko": "신발",
+          "form": "p",
+          "definition": "Footwear as tangible goods.",
+          "engagements": [
+            "sa"
+          ]
+        },
+        "salt": {
+          "label": "clothing alteration work",
+          "ko": "의류 수선",
+          "form": "s",
+          "definition": "Alteration performed on supplied garment.",
+          "engagements": [
+            "sv"
+          ]
+        }
+      }
+    },
+    "ex": {
+      "label": "Electronics and computing hardware",
+      "ko": "전자·컴퓨터 하드웨어",
+      "definition": "Electronic devices, components and dedicated repair work.",
+      "includes": [
+        "Smartphones, storage drives, generic electronic devices"
+      ],
+      "excludes": [
+        "Desktop software access",
+        "household appliances where household function is primary"
+      ],
+      "subtypes": {
+        "pphn": {
+          "label": "smartphone",
+          "ko": "스마트폰",
+          "form": "p",
+          "definition": "Smartphone device; not repair labor.",
+          "engagements": [
+            "sa"
+          ]
+        },
+        "srep": {
+          "label": "smartphone repair work",
+          "ko": "스마트폰 수리 용역",
+          "form": "s",
+          "definition": "Work repairing customer smartphone.",
+          "engagements": [
+            "sv"
+          ]
+        },
+        "pssd": {
+          "label": "computer storage component",
+          "ko": "컴퓨터 저장장치",
+          "form": "p",
+          "definition": "Standalone computer storage hardware component.",
+          "engagements": [
+            "sa"
+          ]
+        },
+        "pdev": {
+          "label": "electronic device",
+          "ko": "전자기기",
+          "form": "p",
+          "definition": "Generic tangible electronic device; narrower kind unspecified.",
+          "engagements": [
+            "sa"
+          ]
+        }
+      }
+    },
+    "fx": {
+      "label": "Food and dining",
+      "ko": "식품·외식",
+      "definition": "Food products, prepared meal products, and restaurant meal services. Reservation/pickup/delivery are ways of obtaining a product or service, not meal subtypes.",
+      "includes": [
+        "Packaged food",
+        "Prepared meal products",
+        "Restaurant dining service"
+      ],
+      "excludes": [
+        "Hotel rooms",
+        "unrelated hospitality or entertainment"
+      ],
+      "subtypes": {
+        "ppkg": {
+          "label": "packaged food",
+          "ko": "포장 식품",
+          "form": "p",
+          "definition": "Packaged food offered as an item.",
+          "engagements": [
+            "sa"
+          ]
+        },
+        "sdin": {
+          "label": "restaurant dining service",
+          "ko": "식당 식사 제공 서비스",
+          "form": "s",
+          "definition": "Preparing and serving food as a restaurant dining service; booking route does not change the service type.",
+          "engagements": [
+            "sv",
+            "rs",
+            "di"
+          ]
+        },
+        "pmea": {
+          "label": "prepared meal product",
+          "ko": "조리된 식사 상품",
+          "form": "p",
+          "definition": "A prepared meal offered as an item, independent of pickup or delivery route; not a dining service, a logistics service or a reservation.",
+          "engagements": [
+            "sa"
+          ]
+        }
+      }
+    },
+    "bx": {
+      "label": "Beauty and personal care",
+      "ko": "미용·퍼스널케어",
+      "definition": "Cosmetic products and dedicated personal care.",
+      "includes": [
+        "Cosmetic lotion"
+      ],
+      "excludes": [
+        "Medical treatment, therapeutic claims, apparel"
+      ],
+      "subtypes": {
+        "plot": {
+          "label": "cosmetic lotion",
+          "ko": "화장품 로션",
+          "form": "p",
+          "definition": "Cosmetic lotion as tangible product, no efficacy claim.",
+          "engagements": [
+            "sa"
+          ]
+        }
+      }
+    },
+    "px": {
+      "label": "Publishing and books",
+      "ko": "출판·도서",
+      "definition": "Published book works in physical or digital editions.",
+      "includes": [
+        "Printed books and ebooks"
+      ],
+      "excludes": [
+        "General design labor",
+        "software"
+      ],
+      "subtypes": {
+        "pbok": {
+          "label": "printed book",
+          "ko": "종이책",
+          "form": "p",
+          "definition": "Printed book object.",
+          "engagements": [
+            "sa"
+          ]
+        },
+        "dbok": {
+          "label": "electronic book",
+          "ko": "전자책",
+          "form": "d",
+          "definition": "Electronic edition; access or use licensed explicitly.",
+          "engagements": [
+            "li"
+          ]
+        }
+      }
+    },
+    "sx": {
+      "label": "Software and computing applications",
+      "ko": "소프트웨어·컴퓨팅 응용",
+      "definition": "Software application deliverables/access, excluding gaming as primary purpose.",
+      "includes": [
+        "Illustration application, unspecified software access"
+      ],
+      "excludes": [
+        "Game software, standalone published designs, electronic hardware"
+      ],
+      "subtypes": {
+        "dill": {
+          "label": "illustration software",
+          "ko": "일러스트레이션 소프트웨어",
+          "form": "d",
+          "definition": "Desktop illustration application as downloadable or access software.",
+          "engagements": [
+            "li",
+            "su",
+            "dd"
+          ]
+        },
+        "dsft": {
+          "label": "software application resource",
+          "ko": "소프트웨어 응용 자원",
+          "form": "d",
+          "definition": "Software application resource where narrower software function unspecified; payment/contract/access duration not implied.",
+          "engagements": [
+            "su",
+            "di"
+          ]
+        }
+      }
+    },
+    "gx": {
+      "label": "Games",
+      "ko": "게임",
+      "definition": "Game works or game products, independent of physical or digital form.",
+      "includes": [
+        "Puzzle video games",
+        "future separate board-game subclasses"
+      ],
+      "excludes": [
+        "Illustration apps, non-game software",
+        "gambling classification requires separate review"
+      ],
+      "subtypes": {
+        "dpuz": {
+          "label": "digital puzzle game",
+          "ko": "디지털 퍼즐 게임",
+          "form": "d",
+          "definition": "Puzzle game as digital work. Delivery platform or online-play vs download not entailed unless separate detail.",
+          "engagements": [
+            "li",
+            "su",
+            "di"
+          ]
+        }
+      }
+    },
+    "mx": {
+      "label": "Music and performances",
+      "ko": "음악·공연",
+      "definition": "Recorded music access and musical performance admissions.",
+      "includes": [
+        "Music streaming, live concerts"
+      ],
+      "excludes": [
+        "Films, videogames, museum admissions"
+      ],
+      "subtypes": {
+        "dmus": {
+          "label": "recorded music catalog",
+          "ko": "녹음 음악 카탈로그",
+          "form": "d",
+          "definition": "Digital recorded-music catalog resource; streaming/access and subscription terms are separate engagement and detail.",
+          "engagements": [
+            "su",
+            "di"
+          ]
+        },
+        "econ": {
+          "label": "live concert",
+          "ko": "라이브 콘서트",
+          "form": "e",
+          "definition": "Live musical performance event, distinct from its offered admission ticket.",
+          "engagements": [
+            "tk",
+            "di"
+          ]
+        }
+      }
+    },
+    "cx": {
+      "label": "Culture and exhibitions",
+      "ko": "문화·전시",
+      "definition": "Cultural venues and scheduled cultural exhibition/screening access.",
+      "includes": [
+        "Museum admission, cinema screenings"
+      ],
+      "excludes": [
+        "Concert admissions (music)",
+        "game works"
+      ],
+      "subtypes": {
+        "vmus": {
+          "label": "museum venue",
+          "ko": "박물관 장소",
+          "form": "v",
+          "definition": "Museum venue offered for visit or cultural experience, distinct from ticket/admission request as the engagement.",
+          "engagements": [
+            "tk",
+            "di"
+          ]
+        },
+        "eflm": {
+          "label": "cinema screening",
+          "ko": "영화 상영",
+          "form": "e",
+          "definition": "Scheduled film screening event; ticket and reservation route are engagement forms.",
+          "engagements": [
+            "tk",
+            "di"
+          ]
+        }
+      }
+    },
+    "lx": {
+      "label": "Lodging",
+      "ko": "숙박",
+      "definition": "Short-stay guest accommodation service, rather than property ownership or long-term space lease.",
+      "includes": [
+        "Short-stay lodging service"
+      ],
+      "excludes": [
+        "Residential leases",
+        "self-storage",
+        "dining tables"
+      ],
+      "subtypes": {
+        "slod": {
+          "label": "short-stay lodging service",
+          "ko": "단기 숙박 서비스",
+          "form": "s",
+          "definition": "Short-stay guest accommodation as a provided service, whether booking is offered or not; not property lease.",
+          "engagements": [
+            "rs",
+            "sv",
+            "di"
+          ]
+        }
+      }
+    },
+    "re": {
+      "label": "Property and space",
+      "ko": "부동산·공간",
+      "definition": "Temporary use or transfer of real-estate space, not short-stay hospitality.",
+      "includes": [
+        "Residential apartment and self-storage space"
+      ],
+      "excludes": [
+        "Hotel rooms",
+        "goods or passenger mobility"
+      ],
+      "subtypes": {
+        "vapt": {
+          "label": "residential apartment",
+          "ko": "주거 아파트",
+          "form": "v",
+          "definition": "Residential real-property space, not hotel service.",
+          "engagements": [
+            "rn"
+          ]
+        },
+        "vsto": {
+          "label": "self-storage space",
+          "ko": "셀프스토리지 공간",
+          "form": "v",
+          "definition": "Space used to store possessions temporarily.",
+          "engagements": [
+            "rn"
+          ]
+        }
+      }
+    },
+    "ed": {
+      "label": "Education and training",
+      "ko": "교육·훈련",
+      "definition": "Instruction or educational enrollment as promoted deliverable.",
+      "includes": [
+        "Instructor-led language course"
+      ],
+      "excludes": [
+        "Digital content sold without instruction, consulting outside education"
+      ],
+      "subtypes": {
+        "slng": {
+          "label": "instructor-led language course",
+          "ko": "강사 진행 언어 강좌",
+          "form": "s",
+          "definition": "Instruction by a teacher; online/offline is not implied.",
+          "engagements": [
+            "en"
+          ]
+        }
+      }
+    },
+    "dx": {
+      "label": "Design and visual creative work",
+      "ko": "디자인·시각창작",
+      "definition": "Bespoke visual design work and standalone visual-design deliverables.",
+      "includes": [
+        "Commissioned graphic design",
+        "digital poster"
+      ],
+      "excludes": [
+        "Illustration software tools",
+        "published books"
+      ],
+      "subtypes": {
+        "sgra": {
+          "label": "bespoke graphic design work",
+          "ko": "맞춤 그래픽 디자인 용역",
+          "form": "s",
+          "definition": "Commissioned visual design labor.",
+          "engagements": [
+            "co"
+          ]
+        },
+        "dpos": {
+          "label": "digital poster",
+          "ko": "디지털 포스터",
+          "form": "d",
+          "definition": "Standalone downloadable visual design poster, engagement not established.",
+          "engagements": [
+            "uk"
+          ]
+        }
+      }
+    },
+    "hc": {
+      "label": "Healthcare",
+      "ko": "보건·의료",
+      "definition": "Healthcare or health-screening services as explicitly described.",
+      "includes": [
+        "Administrative health-screening appointment"
+      ],
+      "excludes": [
+        "Cosmetic product claims",
+        "clinical advice inferred from class"
+      ],
+      "subtypes": {
+        "shsc": {
+          "label": "health screening service",
+          "ko": "건강검진 서비스",
+          "form": "s",
+          "definition": "Health screening performed as a healthcare service; appointment route independent and actual clinical scope not inferred.",
+          "engagements": [
+            "ap",
+            "sv",
+            "di"
+          ]
+        }
+      }
+    },
+    "ix": {
+      "label": "Information and discovery",
+      "ko": "정보·검색",
+      "definition": "Business/product information and discovery functionality.",
+      "includes": [
+        "Agent-readable business/product discovery information"
+      ],
+      "excludes": [
+        "Actual advertised businesses/products",
+        "general-purpose illustration software"
+      ],
+      "subtypes": {
+        "dinf": {
+          "label": "agent-readable business/product information and discovery service",
+          "ko": "에이전트용 사업자·상품 정보 및 탐색 서비스",
+          "form": "d",
+          "definition": "Digital business/product information and discovery functionality as the supplied service, distinct from promotion of that service and its unverified commercial terms.",
+          "engagements": [
+            "di"
+          ]
+        }
+      }
+    },
+    "ux": {
+      "label": "Unknown market domain",
+      "ko": "시장분야 미확인",
+      "definition": "The market domain is not established. Explicit abstention axis.",
+      "includes": [
+        "Known work form with unspecified field"
+      ],
+      "excludes": [
+        "Known market domains",
+        "unsupported known domains shall not be relabelled unknown if domain known"
+      ],
+      "subtypes": {
+        "sunk": {
+          "label": "UNKNOWN",
+          "ko": "세부 용역 미확인",
+          "form": "s",
+          "definition": "Performed work explicitly known, market field and subtype unestablished.",
+          "engagements": [
+            "sv"
+          ]
+        }
+      }
+    }
+  },
+  "engagements": {
+    "sa": {
+      "label": "ownership sale",
+      "ko": "소유권 판매",
+      "definition": "Ownership transfer is explicitly offered, not a statement of current availability."
+    },
+    "rn": {
+      "label": "temporary rental",
+      "ko": "기간 임대",
+      "definition": "Time-limited use with return or expiry; ownership retained by provider."
+    },
+    "li": {
+      "label": "usage license",
+      "ko": "사용허락",
+      "definition": "Expressly offered non-ownership usage licence for content or software."
+    },
+    "su": {
+      "label": "recurring subscription",
+      "ko": "정기 접근권",
+      "definition": "Recurring subscription access is explicitly offered; price and billing schedule are not encoded."
+    },
+    "dd": {
+      "label": "download distribution",
+      "ko": "다운로드 배포",
+      "definition": "Downloading/distribution is expressly offered; no price or licence form inferred."
+    },
+    "sv": {
+      "label": "performed service",
+      "ko": "용역 제공",
+      "definition": "Supply of a performed service is explicitly described; neither the presence nor absence of booking, payment or availability is implied."
+    },
+    "rs": {
+      "label": "reservation",
+      "ko": "예약 요청",
+      "definition": "Explicit advertised reservation-request route for the supplied object/service; no booking availability, confirmation, price, transfer of rights or contract is implied."
+    },
+    "ap": {
+      "label": "appointment",
+      "ko": "상담·방문 예약 요청",
+      "definition": "Explicit advertised appointment-request route for the supplied service; no availability, confirmed attendance, price, transfer of rights or clinical advice implied."
+    },
+    "tk": {
+      "label": "admission ticket",
+      "ko": "입장권",
+      "definition": "Admission ticket to a venue/performance or screening is offered."
+    },
+    "tr": {
+      "label": "transport ticket",
+      "ko": "이동 승차권",
+      "definition": "Ticket for passenger transportation is offered; vehicle ownership is not transferred."
+    },
+    "en": {
+      "label": "enrollment",
+      "ko": "등록·수강 신청",
+      "definition": "Enrollment is the explicit action; no admission/acceptance guaranteed."
+    },
+    "co": {
+      "label": "commissioned work",
+      "ko": "맞춤 의뢰",
+      "definition": "Commission to perform bespoke work is advertised, not an existing file sale."
+    },
+    "di": {
+      "label": "promotion/discovery only",
+      "ko": "홍보·탐색",
+      "definition": "Public promotional/informational presentation of a supplied object/service; actual commercial or contractual relation UNKNOWN unless separate evidence establishes it. Does not describe the supplied object."
+    },
+    "uk": {
+      "label": "UNKNOWN",
+      "ko": "거래형태 미확인",
+      "definition": "The commercial or engagement relation is not established; never default sell."
+    }
+  },
+  "forms": {
+    "p": {
+      "label": "physical object",
+      "ko": "실물",
+      "definition": "Transferable tangible item."
+    },
+    "d": {
+      "label": "digital deliverable or access",
+      "ko": "디지털 결과물·접근",
+      "definition": "Digital work, software or informational digital access."
+    },
+    "s": {
+      "label": "performed work or service",
+      "ko": "수행 용역",
+      "definition": "Work performed or service supplied."
+    },
+    "v": {
+      "label": "place or space access",
+      "ko": "장소·공간 접근",
+      "definition": "Place/space or its occupancy/entry as offered object."
+    },
+    "e": {
+      "label": "event access",
+      "ko": "행사·이벤트 접근",
+      "definition": "Scheduled performance/occurrence access."
+    },
+    "r": {
+      "label": "right or entitlement",
+      "ko": "권리·자격",
+      "definition": "Intangible entitlement as marketed deliverable independent of underlying object."
+    },
+    "b": {
+      "label": "organization or brand",
+      "ko": "조직·브랜드",
+      "definition": "Organization/brand itself promoted."
+    },
+    "u": {
+      "label": "UNKNOWN",
+      "ko": "형태 미확인",
+      "definition": "No reliable object form."
+    }
+  },
+  "controls": {
+    "codePattern": "^[a-z]{2}-[a-z]{2}-[a-z][a-z0-9]{3}$",
+    "unknownDomain": "ux",
+    "unknownEngagement": "uk",
+    "unknownSubtype": "uunk",
+    "knownServiceUnknownSubtype": "sunk",
+    "compound": "no single code; separately listed component codes are not complete classification",
+    "ambiguous": "no code until clarified",
+    "legacy": "fx/rx/gx1 legacy names must not trigger new decoder",
+    "matching": "exact domain-local subtype and engagement allowlist only"
+  }
+}

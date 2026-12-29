@@ -1,0 +1,39 @@
+; DGT v0.7-candidate hybrid semantic class-code grammar (draft2; same lexical syntax, revised registry)
+; This is an illustrative pilot syntax, NOT an official public codebook.
+; Version/revision registry context is pinned separately in header/API/envelope.
+; Lexical grammar only. A tuple is valid only if the selected versioned
+; registry contains the exact (domain,subtype) and engagement allowlist.
+; Subtype first character is an explicit form; remaining three are a
+; domain/form-local mnemonic, not a unique item ID or fact value.
+tag = tuple 0*7("+" tuple)
+tuple = market-domain "-" engagement "-" form subtype-leaf
+market-domain = 2LOWER
+engagement = 2LOWER
+form = %s"p" / %s"d" / %s"s" / %s"v" / %s"e" / %s"r" / %s"b" / %s"u"
+subtype-leaf = 3(LOWER / DIGIT)
+LOWER = %x61-7A
+; Canonical multi tag is sorted lexically on complete tuples, no duplicate,
+; no Cartesian axis list; max 8. Reserve unassigned tokens and reject unknown
+; inputs; only explicitly registered partial unknown tuples are valid.
+; A known route plus uk/di fallback for identical domain/subtype, or known
+; subtype plus unknown same domain/engagement/form, is not a separable offer.
+; No bundle completeness or price/availability/action authority implied.
+row = name SP %x7C SP tag SP %x7C SP description-url
+name = 1*(%x20-7B / %x7D-7E / UTF8-NONASCII)
+description-url = %s"https://" 1*(ALPHA / DIGIT / "." / "-" / "_" / "~" /
+                    ":" / "/" / "%" / "!" / "$" / "&" / "'" / "(" / ")" /
+                    "*" / "+" / "," / ";" / "=" / "@" / "[" / "]")
+; URL validated as exact canonical HTTPS URL without userinfo/query/fragment;
+; malformed escapes/decoded controls/backslash rejected. Name NFC, no
+; leading/trailing whitespace/control/format chars, raw pipe forbidden.
+; Semantic UTF-8 caps: name256, URL1024 bytes. Exact 3 columns.
+UTF8-NONASCII = UTF8-2 / UTF8-3 / UTF8-4
+UTF8-tail = %x80-BF
+UTF8-2 = %xC2-DF UTF8-tail
+UTF8-3 = (%xE0 %xA0-BF UTF8-tail) /
+         (%xE1-EC 2UTF8-tail) /
+         (%xED %x80-9F UTF8-tail) /
+         (%xEE-EF 2UTF8-tail)
+UTF8-4 = (%xF0 %x90-BF 2UTF8-tail) /
+         (%xF1-F3 3UTF8-tail) /
+         (%xF4 %x80-8F 2UTF8-tail)

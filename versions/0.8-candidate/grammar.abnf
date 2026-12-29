@@ -1,0 +1,17 @@
+; dgt/0.8-candidate. Syntax only; registry whitelist + the constraints in ../../spec also apply.
+; Input is ASCII, case-sensitive, no surrounding or inner whitespace, max 96 octets.
+code        = plain / marked
+plain       = domain "-" engagement "-" subtype      ; unmarked: exact 55-code draft2 whitelist. marked: registry subtypes
+marked      = %s"8c:" plain 1*6(";" facet)
+domain      = 2LOWER
+engagement  = 2LOWER
+subtype     = LOWER 3(LOWER / DIGIT)
+facet       = key "=" state
+key         = 1*3LOWER
+state       = "?" / "~" / single / list
+single      = token                                  ; single-valued key
+list        = token *("." token) completeness        ; multi-valued key
+completeness = "!" / "+"                             ; complete / partial
+token       = LOWER *4(LOWER / DIGIT)
+LOWER       = %x61-7A
+DIGIT       = %x30-39
