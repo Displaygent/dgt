@@ -1,0 +1,114 @@
+{
+  "profile": "urn:displaygent:unit-offer",
+  "version": "r1",
+  "format": "D",
+  "reviewer": "review.example",
+  "reader": "reader.example",
+  "at": 1700000000,
+  "source": [
+    "store.example",
+    "gb",
+    1,
+    1700000000,
+    1700000060,
+    1700003600,
+    [
+      [
+        "cost",
+        "p"
+      ],
+      [
+        "label",
+        "t"
+      ],
+      [
+        "extra",
+        "f"
+      ],
+      [
+        "available",
+        "s"
+      ],
+      [
+        "money",
+        "c"
+      ],
+      [
+        "style",
+        "v"
+      ]
+    ],
+    [
+      [
+        "P-7",
+        1700000000,
+        "urn:example:listing:7",
+        [
+          "One ceramic cup"
+        ],
+        [
+          1200,
+          "Blue cup",
+          300,
+          1,
+          "GBP",
+          "blue"
+        ]
+      ]
+    ],
+    "urn:example:shipping:gb"
+  ],
+  "approved": "a3f82077d68e77cd2b7c10a3fd670fe586db3b2c9aa8626b149e4195284dcb64",
+  "heads": {
+    "native": [
+      "D",
+      "store.example",
+      "gb",
+      1,
+      "da41443e842cce56cefd5db131925abfb70f564be1d1bb1e98a26cdd645dbd62",
+      "",
+      "2e105acc62e6ed7574c0fe1a9037da728d447afcc0554a291345bb6aead054dd",
+      1700000060,
+      0
+    ],
+    "mapped": [
+      "D",
+      "store.example",
+      "gb",
+      1,
+      "da41443e842cce56cefd5db131925abfb70f564be1d1bb1e98a26cdd645dbd62",
+      "0fe7c1727a6808a63803a27861cad7a82ff4efc3e22f11fb402543174bb4a1dc",
+      "c37ca30fb62d8cc29f538bc33bea3c9f692848388b779288cbf243c9c50f3484",
+      1700000060,
+      0
+    ]
+  },
+  "query": [
+    "P-7",
+    "blue",
+    1500
+  ],
+  "expected": [
+    "store.example",
+    "gb",
+    1,
+    "P-7",
+    1700000000,
+    "urn:example:listing:7",
+    "urn:example:shipping:gb",
+    [
+      "One ceramic cup"
+    ],
+    [
+      "Blue cup",
+      "blue",
+      "GBP",
+      1200,
+      300,
+      1
+    ],
+    1500,
+    "yes",
+    0
+  ]
+}

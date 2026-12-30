@@ -1,0 +1,48 @@
+[
+ "urn:displaygent:unit-offer-kr",
+ "r1",
+ [
+  [
+   "t",
+   "The original listing title. Never evidence of a missing amount or stock level.",
+   [
+    "title"
+   ]
+  ],
+  [
+   "v",
+   "The exact observed option or seller selection key. No sibling inherits it.",
+   [
+    "variant"
+   ]
+  ],
+  [
+   "c",
+   "ISO 4217 currency for all amounts of one unit in this destination.",
+   [
+    "currency"
+   ]
+  ],
+  [
+   "p",
+   "Tax-inclusive price for one unit in integer minor units. Excludes f.",
+   [
+    "price"
+   ]
+  ],
+  [
+   "f",
+   "All other unavoidable charges for one unit delivered to this scenario in minor units. Zero is known free.",
+   [
+    "fee"
+   ]
+  ],
+  [
+   "s",
+   "Observation for one item. One is listed available, zero explicitly unavailable. No quantity guarantee.",
+   [
+    "stock"
+   ]
+  ]
+ ]
+]

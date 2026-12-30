@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Read-only unit offer r1 (D) · decoded values",
+  "description": "Select the expected definition by role. Full validation requires the contract, the original bytes and a trusted host.",
+  "oneOf": [
+    { "$ref": "#/$defs/head" },
+    { "$ref": "#/$defs/body" },
+    { "$ref": "#/$defs/binding" },
+    { "$ref": "#/$defs/result" }
+  ],
+  "$defs": {
+    "uint": { "type": "integer", "minimum": 0, "maximum": 4294967295 },
+    "positive": { "type": "integer", "minimum": 1, "maximum": 4294967295 },
+    "atom": {
+      "type": "string", "maxLength": 48, "pattern": "^[A-Za-z0-9]",
+      "not": { "pattern": "[^A-Za-z0-9._/-]" }
+    },
+    "digest": { "type": "string", "maxLength": 64, "pattern": "^[0-9a-f]{64}$" },
+    "pin": { "const": "da41443e842cce56cefd5db131925abfb70f564be1d1bb1e98a26cdd645dbd62" },
+    "zone": { "enum": ["gb", "jp", "au"] },
+    "currency": { "enum": ["GBP", "JPY", "AUD"] },
+    "reference": {
+      "type": "string", "minLength": 1, "maxLength": 512,
+      "not": { "pattern": "^ | $|[|\\u0000-\\u001f\\u007f-\\u009f\\u2028\\u2029]" }
+    },
+    "text": { "$ref": "#/$defs/reference", "type": "string", "maxLength": 256 },
+    "details": {
+      "type": "array", "maxItems": 8, "uniqueItems": true,
+      "items": { "$ref": "#/$defs/text" }
+    },
+    "marker": { "enum": ["_", "?", "~", "!"] },
+    "amount": { "anyOf": [{ "$ref": "#/$defs/uint" }, { "$ref": "#/$defs/marker" }] },
+    "stock": { "anyOf": [{ "enum": [0, 1] }, { "$ref": "#/$defs/marker" }] },
+    "head": {
+      "description": "Authenticated separately. The final zero grants no authority.",
+      "oneOf": [{ "$ref": "#/$defs/snapshotHead" }, { "$ref": "#/$defs/tombstone" }]
+    },
+    "snapshotHead": {
+      "type": "array", "minItems": 9, "items": false,
+      "prefixItems": [
+        { "const": "D" }, { "$ref": "#/$defs/atom" }, { "$ref": "#/$defs/zone" },
+        { "$ref": "#/$defs/positive" }, { "$ref": "#/$defs/pin" },
+        { "anyOf": [{ "const": "" }, { "$ref": "#/$defs/digest" }] },
+        { "$ref": "#/$defs/digest" }, { "$ref": "#/$defs/positive" }, { "const": 0 }
+      ]
+    },
+    "tombstone": {
+      "type": "array", "minItems": 9, "items": false,
+      "prefixItems": [
+        { "const": "D" }, { "$ref": "#/$defs/atom" }, { "$ref": "#/$defs/zone" },
+        { "$ref": "#/$defs/positive" }, { "$ref": "#/$defs/pin" },
+        { "const": "" }, { "const": "" }, { "const": 0 }, { "const": 0 }
+      ]
+    },
+    "body": {
+      "description": "Issued time, shipping reference and complete list of items.",
+      "type": "array", "minItems": 3, "items": false,
+      "prefixItems": [
+        { "$ref": "#/$defs/uint" }, { "$ref": "#/$defs/reference" },
+        { "type": "array", "minItems": 1, "maxItems": 24, "items": { "$ref": "#/$defs/item" } }
+      ]
+    },
+    "item": {
+      "type": "array", "minItems": 5, "items": false,
+      "prefixItems": [
+        { "$ref": "#/$defs/atom" }, { "$ref": "#/$defs/uint" },
+        { "$ref": "#/$defs/reference" }, { "$ref": "#/$defs/details" },
+        { "$ref": "#/$defs/localValues" }
+      ]
+    },
+    "localValues": {
+      "description": "Necessary counts in any column order. Also validate canonicalValues after applying the approved permutation.",
+      "type": "array", "minItems": 6, "maxItems": 6,
+      "items": { "anyOf": [{ "$ref": "#/$defs/text" }, { "$ref": "#/$defs/uint" }] },
+      "allOf": [
+        { "contains": { "$ref": "#/$defs/text" }, "minContains": 3 },
+        { "contains": { "$ref": "#/$defs/atom" }, "minContains": 2 },
+        { "contains": { "$ref": "#/$defs/currency" } },
+        { "contains": { "$ref": "#/$defs/amount" }, "minContains": 3 },
+        { "contains": { "$ref": "#/$defs/stock" } }
+      ]
+    },
+    "canonicalValues": {
+      "description": "Book order t, v, c, p, f, s.",
+      "type": "array", "minItems": 6, "items": false,
+      "prefixItems": [
+        { "$ref": "#/$defs/text" }, { "$ref": "#/$defs/atom" }, { "$ref": "#/$defs/currency" },
+        { "$ref": "#/$defs/amount" }, { "$ref": "#/$defs/amount" }, { "$ref": "#/$defs/stock" }
+      ]
+    },
+    "binding": {
+      "description": "Only for a nonempty binding. Run the DGT shared-meanings validator on the original bytes.",
+      "type": "object", "additionalProperties": false,
+      "required": ["issuer", "domain", "book", "version", "until", "authority", "terms"],
+      "properties": {
+        "issuer": { "$ref": "#/$defs/atom" },
+        "domain": { "const": "unit-offer.field" },
+        "book": { "$ref": "#/$defs/pin" },
+        "version": { "const": "r1" },
+        "until": { "$ref": "#/$defs/positive" },
+        "authority": { "const": 0 },
+        "terms": {
+          "type": "array", "minItems": 6, "maxItems": 6,
+          "items": {
+            "type": "array", "minItems": 5, "items": false,
+            "prefixItems": [
+              { "const": "zxx" }, { "$ref": "#/$defs/atom" },
+              { "enum": ["t", "v", "c", "p", "f", "s"] },
+              { "$ref": "#/$defs/atom" }, { "$ref": "#/$defs/digest" }
+            ]
+          }
+        }
+      }
+    },
+    "result": {
+      "type": "array", "minItems": 12, "items": false,
+      "prefixItems": [
+        { "$ref": "#/$defs/atom" }, { "$ref": "#/$defs/zone" }, { "$ref": "#/$defs/positive" },
+        { "$ref": "#/$defs/atom" }, { "$ref": "#/$defs/uint" },
+        { "$ref": "#/$defs/reference" }, { "$ref": "#/$defs/reference" },
+        { "$ref": "#/$defs/details" }, { "$ref": "#/$defs/canonicalValues" },
+        { "anyOf": [{ "type": "integer", "minimum": 0, "maximum": 8589934590 }, { "const": "?" }] },
+        { "enum": ["no", "hold", "yes"] }, { "const": 0 }
+      ]
+    }
+  }
+}

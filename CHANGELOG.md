@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.8.0-candidate.3 · 2026-12-30
+
+- Add a [read-only application draft](applications/unit-offer-r1/README.md) for one unit of a specific offer. It includes Node.js and Python examples, synthetic tests, a local host and optional tools.
+- Preserve the `unit-offer-r1-local.1` example bundle under `applications/unit-offer-r1/` with profile `urn:displaygent:unit-offer` revision `r1`.
+- Add a [separate KRW example](applications/unit-offer-kr-r1/README.md) for one standard residential delivery in Seoul, with profile `urn:displaygent:unit-offer-kr` revision `r1` and its own pinned book.
+- Existing 0.7 and 0.8 classifications and the seven-field shared meanings message remain unchanged from `v0.8.0-candidate.2`.
+- No migration is required. To opt in, agree on the [book and trust rules](applications/unit-offer-r1/CONTRACT.md) and follow the [migration guide](applications/unit-offer-r1/MIGRATION.md). Each read requires current approval.
+
 ## v0.8.0-candidate.2
 
 - Introduce the optional `dgt.shared-meanings/1-candidate.1` profile, its message schema and independent Node.js and Python encoders and validators.

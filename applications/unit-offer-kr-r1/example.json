@@ -1,0 +1,67 @@
+{
+  "owner": "reader.example",
+  "now": 1700000000,
+  "input": [
+    "shop.example",
+    "kr",
+    1,
+    1700000000,
+    1700003600,
+    0,
+    [],
+    [
+      [
+        "cup-1",
+        1699999940,
+        "urn:example:cup:blue",
+        [],
+        [
+          "파란 컵",
+          "blue",
+          "KRW",
+          12000,
+          3000,
+          1
+        ]
+      ]
+    ],
+    "urn:example:delivery:seoul"
+  ],
+  "approved": [
+    "D",
+    "shop.example",
+    "kr",
+    1,
+    "c9235ceccdf1c867bb5894540e2a8efe9ff503136b482a0bbb32e7bce2f524ab",
+    "",
+    "e3a7e853ffbf1bb653b3f103c07623ee9f0966f24f6c36e58315f39096e6772a",
+    1700003600,
+    0
+  ],
+  "query": [
+    "cup-1",
+    "blue",
+    15000
+  ],
+  "expected": [
+    "shop.example",
+    "kr",
+    1,
+    "cup-1",
+    1699999940,
+    "urn:example:cup:blue",
+    "urn:example:delivery:seoul",
+    [],
+    [
+      "파란 컵",
+      "blue",
+      "KRW",
+      12000,
+      3000,
+      1
+    ],
+    15000,
+    "yes",
+    0
+  ]
+}
