@@ -1,0 +1,47 @@
+{
+  "book": [
+    "urn:example:electronics",
+    "r1",
+    [
+      [
+        "k1",
+        "Explicit title mention of cable in electronics",
+        [
+          "cable"
+        ]
+      ],
+      [
+        "k2",
+        "Explicit title mention of sensor in electronics",
+        [
+          "sensor"
+        ]
+      ]
+    ]
+  ],
+  "context": {
+    "owner": "b",
+    "issuer": "a",
+    "domain": "electronics.title",
+    "book": "288c235b10e250626f4fbf92b086faa489edcab80f48ac2eafe46ec43ecfa88b",
+    "version": "r1",
+    "at": 1,
+    "until": 100,
+    "hash": "b6872cca1fca9532db89dfb3268ef375b4d87ccd6e067813908db8ebedf4bb5b",
+    "sources": {
+      "C": [
+        "ja-JP"
+      ]
+    },
+    "seen": [],
+    "known": []
+  },
+  "wire": "{\"issuer\":\"a\",\"domain\":\"electronics.title\",\"book\":\"288c235b10e250626f4fbf92b086faa489edcab80f48ac2eafe46ec43ecfa88b\",\"version\":\"r1\",\"until\":100,\"authority\":0,\"terms\":[[\"ja-JP\",\"ケーブル\",\"k1\",\"C\",\"604b6e8f6a7fce195e2e48820a043801dfcdb0278ab949519f1b9e943a2c22ec\"]]}",
+  "expected": [
+    [
+      "ja-JP",
+      "ケーブル",
+      "k1"
+    ]
+  ]
+}

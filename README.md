@@ -1,36 +1,42 @@
-# DGT code (candidate)
+# DGT — Displaygent Tag
 
-A small, versioned classification code for things that are offered, with the registry, grammar, schemas, synthetic examples and a reference decoder.
+**A proposal for agent-to-agent communication** · `v0.8.0-candidate.2` · [한국어 규약](spec/SHARED-MEANINGS.ko.md)
 
-**Status: candidate.** This is not an official, external or established standard. The original specification is CC BY 4.0; original examples/reference code are MIT. See LICENSE.md.
+DGT lets independent agents agree on what a code means and reuse that meaning in a specific context. No Displaygent server, account or model is required. This is an open candidate from Displaygent. External adoption and real-world ranking effects are unverified.
+
+Consider `violet probe lead`. An author can establish that the offered item is a cable and register the complete phrase in that relation. A different agent can then resolve the approved expression by lookup. This does not make `lead` a universal synonym, turn a request for a cable into an offer or grant permission to buy anything.
+
+## Start here
+
+| Use | Specification | Working example |
+|---|---|---|
+| Reuse a reviewed expression | [Shared meanings](spec/SHARED-MEANINGS.en.md) · [한국어](spec/SHARED-MEANINGS.ko.md) | [Offered item](examples/shared-context.json) · [Title mention](examples/shared-offer.json) |
+| Connect agents | [Same message rules](spec/SHARED-MEANINGS.en.md) | [Discover a capability](examples/shared-discovery.json) · [Acknowledge a request](examples/shared-status.json) |
+| Classify an offer | [Existing classification](spec/SPEC.en.md) · [한국어](spec/SPEC.ko.md) | [Synthetic records](examples/synthetic-records.json) |
+
+## Try it offline
+
+Run from this directory with Node.js 24.16 and Python 3.14, or compatible versions. Use `py` for `python3` on Windows.
+
+```sh
+node conformance/shared-meanings.mjs examples/shared-context.json
+python3 -I -B conformance/shared_meanings.py examples/shared-context.json
+node --test conformance/conformance.test.mjs conformance/shared-meanings.test.mjs
+```
+
+Both commands for the context example return `[["en-GB","violet probe lead","cable"]]`. The wrapper contains a test dictionary, simulated receiver state, the JSON message and an expected answer. Send only the inner `wire` bytes. Obtain trusted state separately. See the [API and test instructions](conformance/README.md) and [structural schema](spec/shared-meanings.schema.json).
+
+## Existing classification
 
 ```
 gx-di-dpuz                              plain code (0.7 draft2), unchanged
-8c:gx-li-dpuz;g=adv.puz!;k=base         0.8-candidate: puzzle and adventure (nothing else), base game
+8c:gx-li-dpuz;g=adv.puz!;k=base         0.8-candidate, puzzle and adventure only, base game
 ```
 
-A code is a publisher's claim about stable selection criteria. It does not state price, stock, time, availability or whether something can be bought.
+The [plain registry](versions/0.7-draft2/) and [marked registry](versions/0.8-candidate/) are unchanged. A code describes stable selection criteria. Price, required fees, stock, timing and permission to act need separate evidence. Shared meanings is optional and has no effect on classification decoding.
 
-## Contents
+## Results and reuse
 
-| Path | What it is |
-|---|---|
-| `spec/SPEC.en.md`, `spec/SPEC.ko.md` | specification |
-| `versions/0.7-draft2/` | preserved prior registry (55 plain codes) and grammar |
-| `versions/0.8-candidate/` | registry, ABNF, JSON Schemas, readable summary |
-| `examples/` | invented records and a profile crosswalk |
-| `conformance/` | test vectors and a dependency-free reference decoder |
-| `MANIFEST.sha256` | SHA-256 of every other file |
+The [exploratory comparison](EVIDENCE.md) found some lower registration costs. The number of distinct eligible products returned stayed the same. An optimized JSON implementation sharing names matched or exceeded the observed DGT hit counts. The [changelog](CHANGELOG.md) separates the two profiles.
 
-This repository is a specification and its test material, not a product implementation.
-
-## Try it
-
-```
-node --test conformance/conformance.test.mjs
-node conformance/decoder.mjs "8c:tx-sa-pbik;fd=y;u=?"
-```
-
-## Evidence and limits
-
-Behaviour is checked with invented fixtures only: 33 local tests passed and a post-fix 300,110-case differential grammar/decoder comparison found zero disagreements. 24 facet sets tested on synthetic records and 13 held; several domains remain unsupported. There is no validation against real catalogs or search demand, no measurement of human or language-model understanding, and no token-count measurement.
+Original specifications and documentation are [CC BY 4.0](LICENSE.md). Original examples, vectors and executable code are [MIT](LICENSE.md). See [third-party references](THIRD-PARTY.md), [handling untrusted data](SECURITY.md) and the [SHA-256 file inventory](MANIFEST.sha256).

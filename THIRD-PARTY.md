@@ -11,4 +11,4 @@ The vocabulary here was written for this project. No external classification or 
 - Google product taxonomy: https://support.google.com/merchants/answer/6324436
 - W3C SKOS mapping properties: https://www.w3.org/TR/skos-reference/#mapping
 
-The schemas declare the JSON Schema 2020-12 dialect (https://json-schema.org/). The reference decoder uses only Node.js built-in modules.
+The schemas declare the JSON Schema 2020-12 dialect (https://json-schema.org/). The classification decoder uses Node.js built-in modules. The shared meanings implementations use only the Node.js and Python standard libraries. Their wire rules refer to [RFC 8259](https://www.rfc-editor.org/rfc/rfc8259.html) and [RFC 8949](https://www.rfc-editor.org/rfc/rfc8949.html#section-4.2.1). No external implementation or catalog is bundled.

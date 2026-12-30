@@ -1,0 +1,47 @@
+{
+  "book": [
+    "urn:example:work",
+    "r1",
+    [
+      [
+        "accepted",
+        "The request was acknowledged, with no claim of completion",
+        [
+          "accepted"
+        ]
+      ],
+      [
+        "completed",
+        "A final result was reported",
+        [
+          "completed"
+        ]
+      ]
+    ]
+  ],
+  "context": {
+    "owner": "caller",
+    "issuer": "delegate",
+    "domain": "work.status",
+    "book": "1a4d79dd282ba85c42ec40cd7b6334c69fe67dbdb0969f903c8ecdf3f5284b10",
+    "version": "r1",
+    "at": 1,
+    "until": 100,
+    "hash": "61c2f30429571e9cf5a3870c872e101317115d07cb03b28c1c6c2408aa1b2ae4",
+    "sources": {
+      "demo-queue": [
+        "ko-KR"
+      ]
+    },
+    "seen": [],
+    "known": []
+  },
+  "wire": "{\"issuer\":\"delegate\",\"domain\":\"work.status\",\"book\":\"1a4d79dd282ba85c42ec40cd7b6334c69fe67dbdb0969f903c8ecdf3f5284b10\",\"version\":\"r1\",\"until\":100,\"authority\":0,\"terms\":[[\"ko-KR\",\"접수됨\",\"accepted\",\"demo-queue\",\"181676eeb004045b15dfbcdf0412791f3edc5d7d5fabfe329fec7915338bad03\"]]}",
+  "expected": [
+    [
+      "ko-KR",
+      "접수됨",
+      "accepted"
+    ]
+  ]
+}

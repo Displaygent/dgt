@@ -1,0 +1,47 @@
+{
+  "book": [
+    "urn:example:parts",
+    "r1",
+    [
+      [
+        "cable",
+        "A cable is the offered item",
+        [
+          "cable"
+        ]
+      ],
+      [
+        "terminal",
+        "A component terminal is the offered item",
+        [
+          "terminal"
+        ]
+      ]
+    ]
+  ],
+  "context": {
+    "owner": "indexer",
+    "issuer": "editor",
+    "domain": "electronics.offered-kind",
+    "book": "ff3222be6625eb8072f98687fb8e2cfbb3ee8bf27942899d979d2050aae1c8b7",
+    "version": "r1",
+    "at": 1,
+    "until": 100,
+    "hash": "88ec41c52d78af7ce6fb1267339e25626ea954701848329fb90e41149d68135e",
+    "sources": {
+      "demo-store": [
+        "en-GB"
+      ]
+    },
+    "seen": [],
+    "known": []
+  },
+  "wire": "{\"issuer\":\"editor\",\"domain\":\"electronics.offered-kind\",\"book\":\"ff3222be6625eb8072f98687fb8e2cfbb3ee8bf27942899d979d2050aae1c8b7\",\"version\":\"r1\",\"until\":100,\"authority\":0,\"terms\":[[\"en-GB\",\"violet probe lead\",\"cable\",\"demo-store\",\"9c58e0ff91a6f6205f5c3b681b4b0ad423898608f3b1263d16bc141ea2d8cacd\"]]}",
+  "expected": [
+    [
+      "en-GB",
+      "violet probe lead",
+      "cable"
+    ]
+  ]
+}

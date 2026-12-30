@@ -1,0 +1,47 @@
+{
+  "book": [
+    "urn:example:documents",
+    "r1",
+    [
+      [
+        "extract",
+        "Advertised capability to extract text from a document",
+        [
+          "text extraction"
+        ]
+      ],
+      [
+        "translate",
+        "Advertised capability to translate text",
+        [
+          "translation"
+        ]
+      ]
+    ]
+  ],
+  "context": {
+    "owner": "reader",
+    "issuer": "provider",
+    "domain": "agent.capability",
+    "book": "1bd39824fba2dfc7105d3aba8ac6196b58eaa140d096e274449a2c9e0337b195",
+    "version": "r1",
+    "at": 1,
+    "until": 100,
+    "hash": "52b16dc006c2f6089ab9b6e30d6b5d7103d8133a59a1c4516ebcc9daa1096703",
+    "sources": {
+      "demo-tools": [
+        "ko-KR"
+      ]
+    },
+    "seen": [],
+    "known": []
+  },
+  "wire": "{\"issuer\":\"provider\",\"domain\":\"agent.capability\",\"book\":\"1bd39824fba2dfc7105d3aba8ac6196b58eaa140d096e274449a2c9e0337b195\",\"version\":\"r1\",\"until\":100,\"authority\":0,\"terms\":[[\"ko-KR\",\"텍스트 추출\",\"extract\",\"demo-tools\",\"71f421639a9bc4e840189dd3693c444ec7795f40e3fe7ac041ec67edb1d94e0c\"]]}",
+  "expected": [
+    [
+      "ko-KR",
+      "텍스트 추출",
+      "extract"
+    ]
+  ]
+}

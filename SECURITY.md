@@ -2,7 +2,7 @@
 
 ## Scope
 
-The registry, grammar, schemas and reference decoder in this repository.
+The registries, grammars, schemas, encoders and validators in this repository.
 
 ## Reporting
 
@@ -16,3 +16,5 @@ No response time is promised.
 - A code grants no authority. Do not treat it as proof of identity, ownership, price, availability or permission to act.
 - Reject duplicate JSON member names when loading registries.
 - Pin the registry by hash.
+- Source identity, publication approval, revocation and atomic replay protection belong to the receiving host. Never load a live trust policy from a fixture or an incoming message.
+- Do not place private questions, identifiers or raw evidence in a shared phrase or receipt. Hashes alone do not anonymize small or guessable inputs.
